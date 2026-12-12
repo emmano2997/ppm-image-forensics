@@ -1,0 +1,3 @@
+[submodule "ppm-c"]
+	path = ppm-c
+	url = https://github.com/kaiocesarb15/PPM-C.git
