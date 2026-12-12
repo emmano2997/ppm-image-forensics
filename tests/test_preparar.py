@@ -1,0 +1,110 @@
+"""Testes do preparar.py com um RAISE/Synthbuster falso em miniatura."""
+import csv
+import sys
+from pathlib import Path
+
+import numpy as np
+import pytest
+from PIL import Image
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+import config      # noqa: E402
+import preparar    # noqa: E402
+
+N_CENAS = 14
+PASTAS = {"sdxl": "stable-diffusion-xl", "dalle2": "dalle2", "midjourney_v5": "midjourney-v5"}
+
+
+@pytest.fixture
+def mundo(tmp_path, monkeypatch):
+    rng = np.random.default_rng(0)
+    ids = [f"r{i:08x}t" for i in range(N_CENAS)]
+    raise_csv = tmp_path / "RAISE_1k.csv"
+    with open(raise_csv, "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["File", "NEF", "Image Size", "Device"])
+        for i in ids:
+            w.writerow([i, f"http://x/{i}.NEF", "L (4288 x 2848)", "Nikon D90"])
+    synth = tmp_path / "synthbuster"
+    for g, pasta in PASTAS.items():
+        (synth / pasta).mkdir(parents=True)
+        for n, i in enumerate(ids):
+            if g == "dalle2" and n == 0:
+                continue                                      # cena sem DALL·E 2 -> excluída
+            lado = 200 if (g == "sdxl" and n == 1) else 300   # pequena demais -> excluída
+            arr = rng.integers(0, 256, (lado, lado + 20, 3), dtype=np.uint8)
+            Image.fromarray(arr).save(synth / pasta / f"{i}.png")
+    (synth / "prompts.csv").write_text("method,prompt\nx,y\n")
+    monkeypatch.setattr(config, "RAIZ", tmp_path)
+    monkeypatch.setattr(config, "DATA", tmp_path)
+    monkeypatch.setattr(config, "RAISE_NEF", tmp_path / "nef")
+    monkeypatch.setattr(config, "N_PILOTO", 2)
+    monkeypatch.setattr(config, "PARTICOES", {"treino": 4, "validacao": 2, "teste": 2})
+    return dict(tmp=tmp_path, raise_csv=raise_csv, synth=synth, ids=ids)
+
+
+def _sortear(m):
+    return preparar.sortear(raise_csv=m["raise_csv"], synth=m["synth"],
+                            manifesto=m["tmp"] / "manifesto.csv", exclusoes=m["tmp"] / "exclusoes.csv",
+                            n_piloto=2, particoes={"treino": 4, "validacao": 2, "teste": 2})
+
+
+def test_sorteio(mundo):
+    linhas = _sortear(mundo)
+    excl = {r["id_cena"]: r["motivo"] for r in preparar.ler_csv(mundo["tmp"] / "exclusoes.csv")}
+    assert set(excl) == {mundo["ids"][0], mundo["ids"][1]}
+
+    cenas = {}
+    for r in linhas:
+        cenas.setdefault(r["id_cena"], set()).add(r["particao"])
+    assert all(len(p) == 1 for p in cenas.values())                    # sem vazamento
+    fotos = [r for r in linhas if r["classe"] == "foto"]
+    assert len(fotos) == 10
+    treino_ia = [r["fonte"] for r in linhas if r["particao"] == "treino" and r["classe"] == "ia"]
+    assert sorted(treino_ia) == ["dalle2", "dalle2", "sdxl", "sdxl"]   # balanceado
+    externos = [r for r in linhas if r["cenario"] == "externo"]
+    assert {r["particao"] for r in externos} == {"teste", "piloto"} and len(externos) == 4
+    assert all(r["sha256"] for r in linhas if r["classe"] == "ia")
+
+
+def test_sorteio_reprodutivel(mundo):
+    a = [r["id_imagem"] + r["particao"] for r in _sortear(mundo)]
+    b = [r["id_imagem"] + r["particao"] for r in _sortear(mundo)]
+    assert a == b
+
+
+def test_derivados_sinteticos(mundo):
+    _sortear(mundo)
+    erros = preparar.derivados(manifesto=mundo["tmp"] / "manifesto.csv", saida=mundo["tmp"] / "der",
+                               derivados_csv=mundo["tmp"] / "derivados.csv", trabalhadores=1)
+    assert all("ausente" in e for _, e in erros)                       # só os NEF faltam
+    der = preparar.ler_csv(mundo["tmp"] / "derivados.csv")
+    assert {r["condicao"] for r in der} == {"ref", "q95", "q85", "q70"}
+    for r in der:
+        with Image.open(mundo["tmp"] / r["caminho"]) as im:
+            assert im.size == (256, 256) and im.mode == "RGB"
+    r0 = next(r for r in der if r["condicao"] == "ref")
+    assert (int(r0["x0"]), int(r0["y0"])) == ((320 - 256) // 2, (300 - 256) // 2)
+
+
+def test_recorte_central_rejeita_pequena():
+    with pytest.raises(ValueError):
+        preparar.recorte_central(Image.new("RGB", (255, 400)))
+
+
+def test_icc_e_alfa_viram_rgb(tmp_path):
+    from PIL import ImageCms
+    im = Image.new("RGBA", (300, 300), (10, 20, 30, 128))
+    perfil = ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes()
+    im.save(tmp_path / "a.png", icc_profile=perfil)
+    out = preparar.abrir_sintetica(tmp_path / "a.png")
+    assert out.mode == "RGB" and out.size == (300, 300)
+
+
+def test_id_pelo_prompts_csv(tmp_path):
+    (tmp_path / "g").mkdir()
+    Image.new("RGB", (300, 300)).save(tmp_path / "g" / "img_0001.png")
+    (tmp_path / "prompts.csv").write_text("image,raise_id\nimg_0001.png,r0abc1234t\n")
+    idx, sem = preparar.indexar_gerador(tmp_path / "g", preparar.mapa_prompts(tmp_path))
+    assert list(idx) == ["r0abc1234t"] and not sem

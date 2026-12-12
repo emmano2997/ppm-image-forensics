@@ -1,0 +1,17 @@
+data/raw/
+data/derivados/
+*.zip
+*.NEF
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+build/
+*.o
+*.so
+*.pyd
+*.dll
+resultados/cache/
+data/derivados.csv
+data/amostra_pareamento.png
+_to_delete/

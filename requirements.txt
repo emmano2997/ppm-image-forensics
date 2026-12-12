@@ -1,0 +1,6 @@
+numpy
+pillow
+rawpy
+scikit-learn
+matplotlib
+pytest

@@ -1,0 +1,203 @@
+# Fotografia ou imagem de IA? — Classificação por compressão PPM
+
+Projeto final da disciplina **Introdução à Teoria da Informação** (dez/2026).
+
+Investiga se um modelo PPM (*Prediction by Partial Matching*) treinado por classe distingue
+fotografias de câmera de imagens geradas por IA, comparando três representações
+(pixels, histograma de resíduos e PPM de resíduos) sob diferentes qualidades JPEG.
+O protocolo completo está em [`docs/Projeto_PPM_Imagens_e_JPEG.pdf`](docs/Projeto_PPM_Imagens_e_JPEG.pdf).
+
+## Ideia em uma linha
+
+Para cada imagem, dois modelos (um treinado em fotos e outro em imagens de IA) medem quantos
+bits por símbolo gastariam para codificá-la. Vence o que gasta menos:
+
+```
+d(x) = h_foto(x) - h_IA(x)      d > 0 → IA      d ≤ 0 → fotografia
+```
+
+---
+
+## Conjuntos de dados necessários
+
+O projeto precisa de **dois** conjuntos públicos. Nenhum deles é versionado neste repositório
+porque são grandes e têm licenças próprias.
+
+| Conjunto | Papel no projeto | Tamanho aprox. |
+|---|---|---|
+| **RAISE-1k** | Classe **fotografia**: 1.000 fotos RAW (NEF) de câmeras Nikon, nunca processadas. | ~40–50 GB |
+| **Synthbuster** | Classe **IA**: 9 geradores × 1.000 imagens, criadas a partir de descrições das cenas do RAISE-1k. | 12,4 GB (zip) |
+
+### Por que esses dois?
+
+- **RAISE-1k** oferece fotos *camera-native* em RAW. Revelando-as nós mesmos com uma
+  configuração fixa (rawpy/LibRaw → sRGB 8 bits), controlamos toda a cadeia de processamento
+  e garantimos que a referência não tem JPEG prévio desconhecido.
+- **Synthbuster** foi construído **a partir das cenas do RAISE-1k**: para cada foto, gerou-se
+  uma descrição e, a partir dela, uma imagem em cada gerador. Assim cada imagem sintética tem uma
+  foto "irmã" de mesmo tema. Isso permite dividir os dados **por cena** (a mesma cena nunca
+  aparece em treino e teste) e fazer comparações pareadas. Atenção: o pareamento é temático,
+  não pixel a pixel.
+
+Os geradores do Synthbuster são DALL·E 2, DALL·E 3, Adobe Firefly, Midjourney v5,
+Stable Diffusion 1.3, 1.4, 2 e XL, e Glide. Neste projeto usamos:
+
+| Papel | Gerador |
+|---|---|
+| Conhecido (treino/validação/teste) | Stable Diffusion XL |
+| Conhecido (treino/validação/teste) | DALL·E 2 |
+| **Reservado** (só teste externo, para medir generalização) | Midjourney v5 |
+
+### Como baixar
+
+**1. RAISE-1k**
+
+1. Acesse a página de download do RAISE: <http://loki.disi.unitn.it/RAISE/download.html>
+2. Clique em **RAISE-1k**. Você recebe um `.csv` com os metadados e os links de cada imagem
+   (colunas com o nome do arquivo, câmera, resolução, links para NEF/TIFF).
+3. Salve o CSV como `data/raw/raise/RAISE_1k.csv`.
+4. **Depois** de rodar `python src/preparar.py sortear` (ver abaixo), baixe só os NEF sorteados:
+   ```bash
+   python scripts/baixar_raise.py --particoes piloto   # 20 fotos, para o piloto
+   python scripts/baixar_raise.py                      # as 320 fotos do manifesto
+   python scripts/baixar_raise.py --todos              # as 1.000 (~15 GB), se quiser
+   ```
+   O script roda 4 downloads em paralelo, retoma arquivos interrompidos, confere se cada arquivo é
+   um NEF válido e pode ser rodado de novo para tentar só os que falharam. Não precisa dos TIFF.
+
+O RAISE é liberado apenas para **pesquisa não comercial e uso educacional**, e pede a citação
+do artigo original.
+
+**2. Synthbuster**
+
+1. Acesse o registro no Zenodo: <https://zenodo.org/records/10066460>
+2. Baixe `synthbuster.zip` (12,4 GB; md5 `0695bd328e16ea21c5c9cc2ae1d994ff`).
+3. Confira a integridade e descompacte:
+   ```bash
+   md5sum synthbuster.zip          # Windows: certutil -hashfile synthbuster.zip MD5
+   unzip synthbuster.zip -d data/raw/synthbuster
+   ```
+4. O `preparar.py sortear` encontra sozinho as pastas `SDXL`, `DALL·E 2` e `Midjourney v5`,
+   qualquer que seja o nível em que estejam dentro de `data/raw/synthbuster/`. Ele liga cada imagem
+   à cena do RAISE pelo ID no nome do arquivo (`r…t`) ou, se não houver, pelo `prompts.csv`. Se
+   uma pasta não for encontrada, a mensagem de erro lista as pastas vistas: ajuste
+   `NOMES_PASTA` em `src/config.py`.
+5. O `preparar.py auditar` gera `data/amostra_pareamento.png`, com cenas lado a lado
+   (foto | gerador conhecido | Midjourney). Confira se os temas correspondem.
+
+### Estrutura esperada
+
+```
+data/
+├── raw/
+│   ├── raise/
+│   │   ├── RAISE_1k.csv
+│   │   └── nef/                 # r000da54ft.NEF, ...
+│   └── synthbuster/             # conteúdo do synthbuster.zip (pastas detectadas sozinhas)
+├── manifesto.csv                # uma linha por original (preparar.py sortear, semente 42)
+├── exclusoes.csv                # cenas descartadas e o motivo
+├── derivados.csv                # uma linha por recorte × condição
+├── derivados/
+│   ├── ref/  q95/  q85/  q70/   # recortes 256×256 (PNG) e JPEGs
+│   └── parametros.json          # versões e parâmetros de revelação e JPEG
+├── auditoria.txt
+└── amostra_pareamento.png
+```
+
+Só `manifesto.csv`, `exclusoes.csv` e `auditoria.txt` devem ser versionados; o resto de `data/`
+está no `.gitignore`.
+
+---
+
+## Instalação do ambiente
+
+Requisitos: Python 3.10+ e um compilador C (gcc/clang, ou MSVC/MinGW no Windows) para o
+núcleo PPM.
+
+O repositório usa o PPM do projeto anterior como **submodule git** (`ppm-c/`), então
+clone com `--recursive`:
+
+```bash
+git clone --recursive <url-do-repo> ppm-image-forensics
+cd ppm-image-forensics
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+make test                        # compila o núcleo C++ e roda os testes
+```
+
+Se você já clonou sem `--recursive`, a pasta `ppm-c/` estará vazia. Para baixá-la:
+
+```bash
+git submodule update --init
+```
+
+Dependências principais: `numpy`, `pillow`, `rawpy` (LibRaw), `scikit-learn`, `matplotlib`, `pytest`.
+
+No Windows, use o WSL ou o MinGW (`g++`). O `ppm.py` compila a biblioteca sozinho na primeira
+importação: `build/libppm_estatico.so` no Linux ou `build/ppm_estatico.dll` no Windows.
+
+### Reaproveitamento do PPM-C
+
+O submodule `ppm-c/` aponta para o commit `3ac163c` do
+[PPM-C](https://github.com/kaiocesarb15/PPM-C) e **não é modificado**. O modelo estático usado
+na classificação fica em `src/ppm_estatico/StaticPPM.hpp`, que inclui `ppm-c/src/PPMModel.hpp`
+para reaproveitar a função de espalhamento e segue a mesma estrutura de contextos e exclusão.
+As diferenças e os motivos de cada uma estão em [`docs/ppm-c.docx`](docs/ppm-c.docx).
+
+---
+
+## Organização do repositório
+
+```
+ppm-image-forensics/
+├── docs/                      # protocolo (PDF) e ppm-c.docx
+├── ppm-c/                     # submodule: PPM do projeto anterior (não modificado)
+├── src/
+│   ├── config.py              # parâmetros fixos: semente, partições, geradores, JPEG, RAW
+│   ├── preparar.py            # manifesto, recortes, JPEGs e auditoria
+│   ├── simbolos.py            # imagem -> pixels ou resíduos
+│   ├── ppm.py                 # PPM estático (interface Python do núcleo C++)
+│   ├── ppm_referencia.py      # o mesmo PPM em Python puro, só para os testes
+│   └── ppm_estatico/          # núcleo C++: StaticPPM.hpp + ppm_capi.cpp
+├── scripts/
+│   └── baixar_raise.py        # baixa os NEF do RAISE-1k
+├── tests/                     # python -m pytest -q
+├── data/                      # dados (fora do git, exceto o manifesto)
+└── build/                     # biblioteca compilada (gerada)
+```
+
+Ainda faltam `experimento.py` (treino, escolha de K e escores) e `avaliar.py` (métricas e figuras).
+
+## Ordem de execução
+
+```bash
+python src/preparar.py sortear                      # 1. manifesto: 20 cenas de piloto + 180/60/60
+python scripts/baixar_raise.py --particoes piloto   # 2. NEF do piloto
+python src/preparar.py derivados --particoes piloto # 3. recortes e JPEGs do piloto
+python src/preparar.py auditar                      # 4. checagens + amostra visual
+python scripts/baixar_raise.py                      # 5. NEF restantes
+python src/preparar.py derivados                    # 6. todos os derivados
+python src/preparar.py auditar
+```
+
+O sorteio usa a semente 42 e só considera cenas que têm imagem legível de pelo menos 256 × 256 nos
+três geradores usados. O piloto (20 cenas) é separado das 300 do experimento. Em cada partição,
+metade das cenas recebe a imagem do SDXL e metade a do DALL·E 2; as cenas de teste e de piloto
+também recebem a do Midjourney v5 (cenário `externo`).
+
+## Reprodutibilidade
+
+- Semente **42** no sorteio das partições; manifesto salvo e versionado.
+- Partição por **cena**: nenhuma cena aparece em duas partições.
+- Registre a versão das dependências, a configuração de revelação RAW e a do codificador JPEG.
+
+## Referências
+
+1. Frank, Chui e Witten (2000). *Text Categorization Using Compression Models.*
+2. Moffat (1990). *Implementing the PPM Data Compression Scheme.*
+3. Corvi et al. (2023). *Intriguing Properties of Synthetic Images.*
+4. Dang-Nguyen et al. (2015). *RAISE: A Raw Images Dataset for Digital Image Forensics.* ACM MMSys.
+5. Bammey (2023). *Synthbuster: Towards Detection of Diffusion Model Generated Images.* IEEE OJSP.
+6. Wallace (1992). *The JPEG Still Picture Compression Standard.*
+7. Grommelt et al. (2024). *Fake or JPEG? Revealing Common Biases in Generated Image Detection Datasets.*
