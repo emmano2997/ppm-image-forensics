@@ -156,6 +156,8 @@ ppm-image-forensics/
 ├── src/
 │   ├── config.py              # parâmetros fixos: semente, partições, geradores, JPEG, RAW
 │   ├── preparar.py            # manifesto, recortes, JPEGs e auditoria
+│   ├── experimento.py         # treino, escolha de K na validação e escores por imagem
+│   ├── avaliar.py             # métricas, bootstrap por cena e figuras
 │   ├── simbolos.py            # imagem -> pixels ou resíduos
 │   ├── ppm.py                 # PPM estático (interface Python do núcleo C++)
 │   ├── ppm_referencia.py      # o mesmo PPM em Python puro, só para os testes
@@ -164,10 +166,9 @@ ppm-image-forensics/
 │   └── baixar_raise.py        # baixa os NEF do RAISE-1k
 ├── tests/                     # python -m pytest -q
 ├── data/                      # dados (fora do git, exceto o manifesto)
+├── resultados/                # escores, métricas e figuras de cada execução
 └── build/                     # biblioteca compilada (gerada)
 ```
-
-Ainda faltam `experimento.py` (treino, escolha de K e escores) e `avaliar.py` (métricas e figuras).
 
 ## Ordem de execução
 
@@ -180,6 +181,32 @@ python scripts/baixar_raise.py                      # 5. NEF restantes
 python src/preparar.py derivados                    # 6. todos os derivados
 python src/preparar.py auditar
 ```
+
+Depois do passo 4 já dá para ensaiar o resto do fluxo só com o piloto:
+
+```bash
+python src/experimento.py --piloto       # 20 cenas: 10 treino / 5 validação / 5 teste
+python src/avaliar.py resultados/piloto
+```
+
+E com todos os derivados prontos:
+
+```bash
+python src/experimento.py                # treina na referência, escolhe K, testa em ref/Q95/Q85/Q70
+python src/avaliar.py                    # resultados/principal: métricas, comparações e figuras
+python src/experimento.py --treino q85   # extensão: diagnóstico de queda forte (seção 06)
+python src/avaliar.py resultados/treino_q85
+```
+
+| Saída | Conteúdo |
+|---|---|
+| `escores.csv` | uma linha por imagem × método × condição × cenário: `h_foto`, `h_IA`, margem, decisão |
+| `validacao.csv`, `execucao.json` | escores da validação para cada K, K escolhido, tempos e versões |
+| `metricas.csv` / `metricas.md` | matriz de confusão, sensibilidade, especificidade, acurácia balanceada com IC 95%, ROC-AUC |
+| `comparacoes.csv` | C−A, C−B, C−C0 e Q70−referência, pareados por cena (2.000 réplicas) |
+| `fig1_exemplo.png` | recortes e resíduos na referência e em Q70, com escala fixa |
+| `fig2_robustez.png` | acurácia balanceada por condição, uma curva por método |
+| `fig3_margens_<método>.png` | distribuição das margens por origem e qualidade |
 
 O sorteio usa a semente 42 e só considera cenas que têm imagem legível de pelo menos 256 × 256 nos
 três geradores usados. O piloto (20 cenas) é separado das 300 do experimento. Em cada partição,
