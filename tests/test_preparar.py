@@ -108,3 +108,29 @@ def test_id_pelo_prompts_csv(tmp_path):
     (tmp_path / "prompts.csv").write_text("image,raise_id\nimg_0001.png,r0abc1234t\n")
     idx, sem = preparar.indexar_gerador(tmp_path / "g", preparar.mapa_prompts(tmp_path))
     assert list(idx) == ["r0abc1234t"] and not sem
+
+
+def test_grupos_de_sequencia():
+    from datetime import datetime
+    f = {"a": dict(dispositivo="D90", momento=datetime(2012, 1, 1, 10, 0)),
+         "b": dict(dispositivo="D90", momento=datetime(2012, 1, 1, 10, 2)),     # 2 min depois de a
+         "c": dict(dispositivo="D90", momento=datetime(2012, 1, 1, 10, 3)),     # encadeia com b
+         "d": dict(dispositivo="D7000", momento=datetime(2012, 1, 1, 10, 1)),   # outra câmera
+         "e": dict(dispositivo="D90", momento=datetime(2012, 1, 1, 11, 0)),     # longe
+         "x": dict(dispositivo="D90", momento=None)}
+    g = preparar.grupos_de_sequencia(f, list(f), janela_min=2)
+    assert g["a"] == g["b"] == g["c"]
+    assert len({g["a"], g["d"], g["e"], g["x"]}) == 4
+
+
+def test_sequencia_fica_na_mesma_particao(mundo):
+    # As 4 primeiras cenas viram uma rajada da mesma câmera.
+    linhas = list(csv.DictReader(open(mundo["raise_csv"])))
+    for n, r in enumerate(linhas):
+        r["Date Modified"] = f"1/1/2012 10:{n if n < 6 else 30 + 5 * n:02d}"
+    with open(mundo["raise_csv"], "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(linhas[0]))
+        w.writeheader(); w.writerows(linhas)
+    out = _sortear(mundo)
+    rajada = {r["particao"] for r in out if r["id_cena"] in mundo["ids"][2:6]}
+    assert len(rajada) == 1

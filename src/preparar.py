@@ -23,6 +23,7 @@ import re
 import sys
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
+from datetime import datetime
 from pathlib import Path
 
 import numpy as np
@@ -34,7 +35,8 @@ RE_ID = re.compile(r"(r[0-9a-f]{8}t)", re.IGNORECASE)
 EXTENSOES = {".png", ".jpg", ".jpeg", ".webp", ".tif", ".tiff"}
 
 CAMPOS_MANIFESTO = ["id_imagem", "id_cena", "classe", "fonte", "cenario", "caminho", "formato",
-                    "largura", "altura", "historico_jpeg", "particao", "sha256"]
+                    "largura", "altura", "historico_jpeg", "particao", "sha256",
+                    "grupo_sequencia", "assuntos"]
 CAMPOS_DERIVADOS = ["id_imagem", "id_cena", "classe", "fonte", "cenario", "particao", "condicao",
                     "caminho", "x0", "y0", "largura_orig", "altura_orig"]
 
@@ -82,12 +84,37 @@ def ler_raise(csv_path: Path) -> dict[str, dict]:
     out = {}
     for r in ler_csv(csv_path):
         m = re.search(r"(\d+)\s*x\s*(\d+)", r.get("Image Size", ""))
+        try:   # "Date Modified" do CSV guarda a data da foto, com resolução de minutos
+            momento = datetime.strptime(r.get("Date Modified", "").strip(), "%m/%d/%Y %H:%M")
+        except ValueError:
+            momento = None
         out[r["File"].strip()] = {
             "dispositivo": r.get("Device", "").strip(),
             "largura": int(m.group(1)) if m else "",
             "altura": int(m.group(2)) if m else "",
+            "momento": momento,
+            "assuntos": "; ".join(sorted(k.strip().lower() for k in r.get("Keywords", "").split(";") if k.strip())),
         }
     return out
+
+
+def grupos_de_sequencia(fotos: dict[str, dict], ids: list[str],
+                        janela_min: float = config.JANELA_SEQUENCIA_MIN) -> dict[str, str]:
+    """Agrupa fotos da mesma câmera tiradas com até `janela_min` minutos de
+    diferença entre fotos consecutivas (sequências / rajadas). Cada grupo vai
+    inteiro para uma única partição. Fotos sem data formam grupos de um só."""
+    grupo = {}
+    com_data = sorted((fotos[i]["dispositivo"], fotos[i]["momento"], i) for i in ids if fotos[i]["momento"])
+    anterior = None
+    for disp, t, i in com_data:
+        if anterior and anterior[0] == disp and (t - anterior[1]).total_seconds() <= janela_min * 60:
+            grupo[i] = grupo[anterior[2]]
+        else:
+            grupo[i] = f"g_{i}"
+        anterior = (disp, t, i)
+    for i in ids:
+        grupo.setdefault(i, f"g_{i}")
+    return grupo
 
 
 def achar_pastas_geradores(raiz: Path, desejados: list[str]) -> dict[str, Path]:
@@ -197,12 +224,31 @@ def sortear(raise_csv=config.RAISE_CSV, synth=config.SYNTHBUSTER, manifesto=conf
     if len(elegiveis) < necessario:
         raise SystemExit("Cenas elegíveis insuficientes. Veja " + rel(exclusoes))
 
+    # Sorteio por grupo de sequência: fotos quase idênticas da mesma rajada
+    # nunca ficam em partições diferentes.
+    grupo = grupos_de_sequencia(fotos, elegiveis)
+    membros = defaultdict(list)
+    for id_ in elegiveis:
+        membros[grupo[id_]].append(id_)
+    multiplos = {g: m for g, m in membros.items() if len(m) > 1}
+    print(f"Grupos de sequência com mais de uma foto: {len(multiplos)} "
+          f"({sum(map(len, multiplos.values()))} fotos)")
+
     rng = np.random.default_rng(semente)
-    ordem = [elegiveis[i] for i in rng.permutation(len(elegiveis))]
-    blocos, pos = {}, 0
+    nomes_grupos = sorted(membros)
+    ordem = [nomes_grupos[i] for i in rng.permutation(len(nomes_grupos))]
+    usados, blocos = set(), {}
     for nome, n in [("piloto", n_piloto), *particoes.items()]:
-        blocos[nome] = sorted(ordem[pos:pos + n])
-        pos += n
+        bloco = []
+        for g in ordem:
+            if g not in usados and len(bloco) + len(membros[g]) <= n:
+                bloco += membros[g]
+                usados.add(g)
+            if len(bloco) == n:
+                break
+        if len(bloco) < n:
+            raise SystemExit(f"Não foi possível completar a partição {nome} respeitando os grupos de sequência.")
+        blocos[nome] = sorted(bloco)
 
     linhas = []
     for part, cenas in blocos.items():
@@ -216,7 +262,8 @@ def sortear(raise_csv=config.RAISE_CSV, synth=config.SYNTHBUSTER, manifesto=conf
             linhas.append(dict(id_imagem=f"{id_}_foto", id_cena=id_, classe="foto",
                                fonte=fo["dispositivo"], cenario="principal", caminho=rel(nef),
                                formato="NEF", largura=fo["largura"], altura=fo["altura"],
-                               historico_jpeg="nenhum (RAW)", particao=part, sha256=""))
+                               historico_jpeg="nenhum (RAW)", particao=part, sha256="",
+                               grupo_sequencia=grupo[id_], assuntos=fo["assuntos"]))
             gerados = [(g, "principal")]
             if part in ("teste", "piloto"):
                 gerados.append((config.GERADOR_RESERVADO, "externo"))
@@ -226,7 +273,8 @@ def sortear(raise_csv=config.RAISE_CSV, synth=config.SYNTHBUSTER, manifesto=conf
                 linhas.append(dict(id_imagem=f"{id_}_{gg}", id_cena=id_, classe="ia", fonte=gg,
                                    cenario=cen, caminho=rel(f), formato=fmt, largura=w, altura=h,
                                    historico_jpeg="jpeg do gerador" if fmt == "JPEG" else "desconhecido",
-                                   particao=part, sha256=sha256(f)))
+                                   particao=part, sha256=sha256(f),
+                                   grupo_sequencia=grupo[id_], assuntos=fo["assuntos"]))
 
     escrever_csv(manifesto, CAMPOS_MANIFESTO, linhas)
     escrever_csv(exclusoes, ["id_cena", "motivo"], excl)
@@ -373,6 +421,15 @@ def auditar(manifesto=config.MANIFESTO, derivados_csv=config.DERIVADOS_CSV, rela
     vaz = [c for c, ps in part_por_cena.items() if len(ps) > 1]
     ok(not vaz, f"nenhuma cena em duas partições ({len(vaz)} violações: {vaz[:5]})")
 
+    part_por_grupo = defaultdict(set)
+    for r in linhas:
+        if r.get("grupo_sequencia"):
+            part_por_grupo[r["grupo_sequencia"]].add(r["particao"])
+    gvaz = [g for g, ps in part_por_grupo.items() if len(ps) > 1]
+    ok(not gvaz, f"nenhuma sequência de fotos dividida entre partições ({len(gvaz)} violações)")
+    n_seq = Counter(r["grupo_sequencia"] for r in linhas if r["classe"] == "foto" and r.get("grupo_sequencia"))
+    msgs.append(f"      {sum(1 for n in n_seq.values() if n > 1)} grupos de sequência com mais de uma foto")
+
     shas = defaultdict(set)
     for r in linhas:
         if r["sha256"]:
@@ -391,9 +448,28 @@ def auditar(manifesto=config.MANIFESTO, derivados_csv=config.DERIVADOS_CSV, rela
     for p in ("teste", "piloto"):
         ok(cont[(p, "ia", "externo")] == cont[(p, "foto", "principal")], f"{p}: gerador reservado completo")
 
-    msgs.append("\nFontes por partição:")
+    msgs.append("\nFontes por partição (câmeras e geradores):")
     fontes = Counter((r["particao"], r["fonte"]) for r in linhas)
     msgs += [f"      {p:10s} {f:20s} {n}" for (p, f), n in sorted(fontes.items())]
+
+    msgs.append("\nAssuntos por partição (% das cenas; uma cena pode ter vários):")
+    cenas = {(r["particao"], r["id_cena"]): r.get("assuntos", "") for r in linhas if r["classe"] == "foto"}
+    parts = [p for p in ["piloto", *config.PARTICOES] if any(k[0] == p for k in cenas)]
+    todos = sorted({a for v in cenas.values() for a in v.split("; ") if a})
+    msgs.append("      " + "assunto".ljust(12) + "".join(p.rjust(11) for p in parts))
+    for a in todos:
+        lin = []
+        for p in parts:
+            vs = [v for (pp, _), v in cenas.items() if pp == p]
+            lin.append(f"{100 * sum(a in v.split('; ') for v in vs) / max(len(vs), 1):10.0f}%")
+        msgs.append("      " + a.ljust(12) + "".join(lin))
+
+    jpeg = Counter(r["fonte"] for r in linhas if r["classe"] == "ia" and r["formato"] == "JPEG")
+    if jpeg:
+        msgs.append(f"AVISO imagens sintéticas já em JPEG antes do estudo: {dict(jpeg)}. "
+                    "A referência não é 'sem JPEG prévio' para essas fontes (ver Grommelt et al., 2024).")
+    else:
+        msgs.append("OK    nenhuma imagem sintética usada está em JPEG na origem")
 
     if derivados_csv.exists():
         der = ler_csv(derivados_csv)

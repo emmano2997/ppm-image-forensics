@@ -25,6 +25,7 @@ SEMENTE = 42
 N_PILOTO = 20                                   # cenas de desenvolvimento, separadas das 300
 PARTICOES = {"treino": 180, "validacao": 60, "teste": 60}
 LADO_MINIMO = 256
+JANELA_SEQUENCIA_MIN = 2        # fotos da mesma câmera a ≤ 2 min uma da outra = mesma sequência
 
 # Geradores (chave interna -> nomes de pasta aceitos, comparados sem
 # maiúsculas, espaços, hífens, pontos e sublinhados).

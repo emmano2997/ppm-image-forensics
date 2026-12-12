@@ -7,6 +7,13 @@ fotografias de câmera de imagens geradas por IA, comparando três representaç�
 (pixels, histograma de resíduos e PPM de resíduos) sob diferentes qualidades JPEG.
 O protocolo completo está em [`docs/Projeto_PPM_Imagens_e_JPEG.pdf`](docs/Projeto_PPM_Imagens_e_JPEG.pdf).
 
+| Documento | Conteúdo |
+|---|---|
+| [`docs/Projeto_PPM_Imagens_e_JPEG.pdf`](docs/Projeto_PPM_Imagens_e_JPEG.pdf) | protocolo experimental |
+| [`docs/plano_melhorias.md`](docs/plano_melhorias.md) | **melhorias propostas ao protocolo, a fazer** (controle de escala, amostra maior, ...) |
+| [`docs/relatorio/relatorio.md`](docs/relatorio/relatorio.md) | relatório (rascunho: métodos escritos, resultados marcados com ⟨preencher⟩) |
+| [`docs/ppm-c.docx`](docs/ppm-c.docx) | como o PPM-C do projeto anterior foi reaproveitado |
+
 ## Ideia em uma linha
 
 Para cada imagem, dois modelos (um treinado em fotos e outro em imagens de IA) medem quantos
@@ -151,7 +158,7 @@ As diferenças e os motivos de cada uma estão em [`docs/ppm-c.docx`](docs/ppm-c
 
 ```
 ppm-image-forensics/
-├── docs/                      # protocolo (PDF) e ppm-c.docx
+├── docs/                      # protocolo, plano de melhorias, relatório e ppm-c.docx
 ├── ppm-c/                     # submodule: PPM do projeto anterior (não modificado)
 ├── src/
 │   ├── config.py              # parâmetros fixos: semente, partições, geradores, JPEG, RAW

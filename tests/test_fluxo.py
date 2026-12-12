@@ -87,7 +87,11 @@ def test_experimento_e_avaliacao(mundo):
     assert c_ref["acuracia_balanceada"] >= 0.75          # sinal óbvio nos dados falsos
     assert c_ref["ic95_inf"] <= c_ref["acuracia_balanceada"] <= c_ref["ic95_sup"]
     assert any(r["comparacao"] == "C-A (ref)" for r in comp)
-    for f in ("fig1_exemplo.png", "fig2_robustez.png", "fig3_margens_C.png", "metricas.md"):
+    assert "pico_memoria_mb" in info
+    fontes = list(csv.DictReader(open(saida / "erros_por_fonte.csv", encoding="utf-8")))
+    assert {r["fonte"] for r in fontes} >= {"sdxl", "dalle2", "midjourney_v5", "Nikon D90"}
+    assert all(int(r["n"]) == n_teste for r in fontes if r["classe"] == "foto")   # sem dupla contagem
+    for f in ("fig1_exemplo.png", "fig2_robustez.png", "fig3_margens_C.png", "metricas.md", "erros_por_fonte.csv"):
         assert (saida / f).exists()
 
 

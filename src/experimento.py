@@ -39,6 +39,20 @@ CAMPOS = ["id_imagem", "id_cena", "fonte", "classe", "cenario", "foto_reutilizad
           "qualidade", "metodo", "ordem", "N", "h_foto", "h_IA", "margem", "decisao", "empate"]
 
 
+def pico_memoria_mb():
+    """Pico de memória residente do processo (inclui o núcleo C++), em MB."""
+    try:
+        import resource, sys
+        kb = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+        return round(kb / (1024 * 1024 if sys.platform == "darwin" else 1024), 1)
+    except ImportError:                    # Windows
+        try:
+            import psutil
+            return round(psutil.Process().memory_info().peak_wset / 2**20, 1)
+        except Exception:                  # noqa: BLE001
+            return None
+
+
 # =============================================================================
 # Dados
 # =============================================================================
@@ -212,11 +226,13 @@ def executar(derivados_csv=config.DERIVADOS_CSV, saida=None, piloto=False, cond_
     info = dict(modo="piloto" if piloto else "principal", condicao_treino=cond_treino,
                 K_escolhido=escolhido, acuracia_validacao=acc_val, tempos=tempos,
                 teste_segundos=round(t_teste, 1), n_treino=len(treino), n_validacao=len(valid),
+                pico_memoria_mb=pico_memoria_mb(),
                 empates_teste=sum(r["empate"] for r in linhas_out),
                 versoes=dict(python=platform.python_version(), numpy=np.__version__),
                 regra="d = h_foto - h_IA; d > 0 -> IA; d <= 0 -> foto (empate atribuído a foto)")
     (saida / "execucao.json").write_text(json.dumps(info, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"\nEscores: {saida / 'escores.csv'} ({len(linhas_out)} linhas). Empates: {info['empates_teste']}.")
+    print(f"\nEscores: {saida / 'escores.csv'} ({len(linhas_out)} linhas). Empates: {info['empates_teste']}. "
+          f"Pico de memória: {info['pico_memoria_mb']} MB.")
     return saida
 
 
