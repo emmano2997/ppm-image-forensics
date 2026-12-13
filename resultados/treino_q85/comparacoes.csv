@@ -1,7 +1,7 @@
 cenario,comparacao,diferenca,ic95_inf,ic95_sup,cruza_zero
-principal,C-A (q85),0.0417,0.0000,0.0833,1
-principal,C-B (q85),0.0833,0.0417,0.1333,0
-principal,C-C0 (q85),0.0833,0.0417,0.1333,0
-externo,C-A (q85),0.0333,0.0000,0.0750,1
-externo,C-B (q85),0.0667,0.0167,0.1167,0
-externo,C-C0 (q85),0.0667,0.0167,0.1167,0
+principal,C-A (q85),0.0289,0.0000,0.0605,1
+principal,C-B (q85),0.0868,0.0500,0.1263,0
+principal,C-C0 (q85),0.0868,0.0500,0.1263,0
+externo,C-A (q85),0.0368,0.0079,0.0658,0
+externo,C-B (q85),0.0711,0.0342,0.1079,0
+externo,C-C0 (q85),0.0711,0.0342,0.1079,0

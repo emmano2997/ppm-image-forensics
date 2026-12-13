@@ -1,25 +1,25 @@
 qualidade,metodo,classe,fonte,n,erros,taxa_erro
-q85,A,foto,Nikon D40,1,0,0.0000
-q85,A,foto,Nikon D7000,52,3,0.0577
-q85,A,foto,Nikon D90,7,1,0.1429
-q85,A,ia,dalle2,30,6,0.2000
-q85,A,ia,midjourney_v5,60,4,0.0667
-q85,A,ia,sdxl,30,5,0.1667
-q85,B,foto,Nikon D40,1,0,0.0000
-q85,B,foto,Nikon D7000,52,3,0.0577
-q85,B,foto,Nikon D90,7,1,0.1429
-q85,B,ia,dalle2,30,11,0.3667
-q85,B,ia,midjourney_v5,60,8,0.1333
-q85,B,ia,sdxl,30,5,0.1667
-q85,C,foto,Nikon D40,1,0,0.0000
-q85,C,foto,Nikon D7000,52,0,0.0000
-q85,C,foto,Nikon D90,7,1,0.1429
-q85,C,ia,dalle2,30,7,0.2333
-q85,C,ia,midjourney_v5,60,3,0.0500
-q85,C,ia,sdxl,30,2,0.0667
-q85,C0,foto,Nikon D40,1,0,0.0000
-q85,C0,foto,Nikon D7000,52,3,0.0577
-q85,C0,foto,Nikon D90,7,1,0.1429
-q85,C0,ia,dalle2,30,11,0.3667
-q85,C0,ia,midjourney_v5,60,8,0.1333
-q85,C0,ia,sdxl,30,5,0.1667
+q85,A,foto,Nikon D40,3,0,0.0000
+q85,A,foto,Nikon D7000,124,13,0.1048
+q85,A,foto,Nikon D90,63,15,0.2381
+q85,A,ia,dalle2,95,16,0.1684
+q85,A,ia,midjourney_v5,190,19,0.1000
+q85,A,ia,sdxl,95,14,0.1474
+q85,B,foto,Nikon D40,3,2,0.6667
+q85,B,foto,Nikon D7000,124,19,0.1532
+q85,B,foto,Nikon D90,63,14,0.2222
+q85,B,ia,dalle2,95,27,0.2842
+q85,B,ia,midjourney_v5,190,25,0.1316
+q85,B,ia,sdxl,95,18,0.1895
+q85,C,foto,Nikon D40,3,0,0.0000
+q85,C,foto,Nikon D7000,124,3,0.0242
+q85,C,foto,Nikon D90,63,16,0.2540
+q85,C,ia,dalle2,95,21,0.2211
+q85,C,ia,midjourney_v5,190,14,0.0737
+q85,C,ia,sdxl,95,7,0.0737
+q85,C0,foto,Nikon D40,3,2,0.6667
+q85,C0,foto,Nikon D7000,124,19,0.1532
+q85,C0,foto,Nikon D90,63,14,0.2222
+q85,C0,ia,dalle2,95,27,0.2842
+q85,C0,ia,midjourney_v5,190,25,0.1316
+q85,C0,ia,sdxl,95,18,0.1895

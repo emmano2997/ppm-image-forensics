@@ -9,7 +9,7 @@ Situação: ⬜ pendente · ✅ feito
 | # | Melhoria | Muda o protocolo? | Custo | Situação |
 |---|---|---|---|---|
 | 1 | Controle de escala (e de brilho) das fotos | Acrescenta uma condição | Baixo | ✅ (13/12/2026) |
-| 2 | Aumentar a amostra de cenas | Muda os tamanhos das partições | Download | ⬜ (roteiro abaixo) |
+| 2 | Aumentar a amostra de cenas | Muda os tamanhos das partições | Download | ✅ (13/12/2026, branch `amostra-maior`) |
 | 3 | Declarar JPEG prévio das imagens sintéticas | Não | Já feito na auditoria | ✅ auditoria · ⬜ relatório |
 | 4 | Vários recortes por imagem | Muda a medida por imagem | Baixo | ⬜ |
 | 5 | Contexto 2D no PPM (pixel de cima) | Novo método (extensão) | Médio | ⬜ |
@@ -94,6 +94,22 @@ python src/experimento.py --treino q85 && python src/avaliar.py resultados/trein
 
 O `sortear` muda o manifesto: commite `data/manifesto.csv`, `data/exclusoes.csv`, as auditorias e
 `resultados/` juntos, para os números do relatório baterem com o manifesto versionado.
+
+**Feito (branch `amostra-maior`).** 580 / 190 / 190 cenas + 20 de piloto; 980 fotos e 1.190 imagens
+sintéticas, 8.680 derivados por escala, auditorias sem problemas. O sorteio percorre os grupos de
+sequência numa ordem fixa (semente 42), então as 300 cenas da amostra anterior (treino, validação e
+teste) foram todas para o novo treino, e o novo teste tem 190 cenas que não estavam no teste anterior.
+A comparação entre as duas amostras não é pareada por cena.
+
+| Método C, geradores conhecidos | 180/60/60 | 580/190/190 |
+|---|---|---|
+| Referência | 94,2 (90,0–98,3) | 92,9 (90,5–95,3) |
+| Q70 | 80,8 (74,2–86,7) | 79,0 (75,3–82,4) |
+| Midjourney v5, referência | 94,2 (90,0–98,3) | 91,8 (88,9–94,5) |
+| Largura média do IC 95% | 12,4 p.p. | 6,5 p.p. |
+
+A acurácia fica dentro dos intervalos anteriores; os intervalos caem à metade. Com isso, C > A passa
+a ter IC sem zero também em Q95 e no Midjourney (referência, Q95 e Q85).
 
 ---
 

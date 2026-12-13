@@ -1,6 +1,7 @@
 {
   "modo": "principal",
   "condicao_treino": "q85",
+  "escala_fotos": "nativa",
   "K_escolhido": {
     "A": 2,
     "B": 0,
@@ -8,52 +9,52 @@
     "C0": 0
   },
   "acuracia_validacao": {
-    "A_K1": 0.7416666666666667,
-    "A_K2": 0.8333333333333333,
-    "B_K0": 0.7333333333333334,
-    "C_K1": 0.8500000000000001,
-    "C_K2": 0.8583333333333334,
-    "C0_K0": 0.7333333333333334
+    "A_K1": 0.7973684210526316,
+    "A_K2": 0.8736842105263158,
+    "B_K0": 0.8078947368421052,
+    "C_K1": 0.868421052631579,
+    "C_K2": 0.8789473684210527,
+    "C0_K0": 0.8078947368421052
   },
   "tempos": {
     "A_K1": {
-      "treino_s": 2.34,
-      "validacao_img_s": 48.9,
+      "treino_s": 8.37,
+      "validacao_img_s": 48.6,
       "contextos": 257
     },
     "A_K2": {
-      "treino_s": 3.7,
-      "validacao_img_s": 52.3,
-      "contextos": 24396
+      "treino_s": 16.03,
+      "validacao_img_s": 36.1,
+      "contextos": 29031
     },
     "B_K0": {
-      "treino_s": 0.05,
-      "validacao_img_s": 2984.2,
+      "treino_s": 0.33,
+      "validacao_img_s": 1710.7,
       "contextos": null
     },
     "C_K1": {
-      "treino_s": 1.23,
-      "validacao_img_s": 40.6,
-      "contextos": 224
+      "treino_s": 4.19,
+      "validacao_img_s": 39.1,
+      "contextos": 257
     },
     "C_K2": {
-      "treino_s": 2.48,
-      "validacao_img_s": 47.9,
-      "contextos": 12977
+      "treino_s": 10.61,
+      "validacao_img_s": 37.7,
+      "contextos": 17960
     },
     "C0_K0": {
-      "treino_s": 0.65,
-      "validacao_img_s": 29.8,
+      "treino_s": 1.68,
+      "validacao_img_s": 32.2,
       "contextos": 1
     }
   },
-  "teste_segundos": 16.1,
-  "n_treino": 360,
-  "n_validacao": 120,
-  "pico_memoria_mb": 163.2,
+  "teste_segundos": 55.5,
+  "n_treino": 1160,
+  "n_validacao": 380,
+  "pico_memoria_mb": 383.5,
   "empates_teste": 0,
   "versoes": {
-    "python": "3.12.3",
+    "python": "3.13.14",
     "numpy": "2.2.6"
   },
   "regra": "d = h_foto - h_IA; d > 0 -> IA; d <= 0 -> foto (empate atribuído a foto)"

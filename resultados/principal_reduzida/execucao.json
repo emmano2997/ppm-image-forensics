@@ -9,52 +9,52 @@
     "C0": 0
   },
   "acuracia_validacao": {
-    "A_K1": 0.7166666666666667,
-    "A_K2": 0.775,
-    "B_K0": 0.5833333333333334,
-    "C_K1": 0.6666666666666667,
-    "C_K2": 0.7666666666666667,
-    "C0_K0": 0.5833333333333334
+    "A_K1": 0.7342105263157894,
+    "A_K2": 0.7815789473684212,
+    "B_K0": 0.6578947368421053,
+    "C_K1": 0.7131578947368421,
+    "C_K2": 0.8026315789473684,
+    "C0_K0": 0.6578947368421053
   },
   "tempos": {
     "A_K1": {
-      "treino_s": 3.29,
-      "validacao_img_s": 35.0,
+      "treino_s": 11.05,
+      "validacao_img_s": 38.3,
       "contextos": 257
     },
     "A_K2": {
-      "treino_s": 4.55,
-      "validacao_img_s": 38.6,
-      "contextos": 43686
+      "treino_s": 20.81,
+      "validacao_img_s": 27.5,
+      "contextos": 48633
     },
     "B_K0": {
-      "treino_s": 0.05,
-      "validacao_img_s": 2593.5,
+      "treino_s": 0.32,
+      "validacao_img_s": 1763.1,
       "contextos": null
     },
     "C_K1": {
-      "treino_s": 1.57,
-      "validacao_img_s": 30.7,
-      "contextos": 363
+      "treino_s": 4.55,
+      "validacao_img_s": 33.4,
+      "contextos": 370
     },
     "C_K2": {
-      "treino_s": 3.2,
-      "validacao_img_s": 35.3,
-      "contextos": 42670
+      "treino_s": 13.53,
+      "validacao_img_s": 27.3,
+      "contextos": 56438
     },
     "C0_K0": {
-      "treino_s": 0.79,
-      "validacao_img_s": 23.2,
+      "treino_s": 1.9,
+      "validacao_img_s": 28.5,
       "contextos": 1
     }
   },
-  "teste_segundos": 76.9,
-  "n_treino": 360,
-  "n_validacao": 120,
-  "pico_memoria_mb": 251.0,
+  "teste_segundos": 275.7,
+  "n_treino": 1160,
+  "n_validacao": 380,
+  "pico_memoria_mb": 401.5,
   "empates_teste": 0,
   "versoes": {
-    "python": "3.12.3",
+    "python": "3.13.14",
     "numpy": "2.2.6"
   },
   "regra": "d = h_foto - h_IA; d > 0 -> IA; d <= 0 -> foto (empate atribuído a foto)"
