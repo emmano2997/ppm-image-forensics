@@ -123,6 +123,28 @@ def test_grupos_de_sequencia():
     assert len({g["a"], g["d"], g["e"], g["x"]}) == 4
 
 
+def test_duplicatas_do_raise_sao_excluidas(mundo):
+    # ids[5] e ids[9] têm os mesmos metadados (o RAISE-1k repete fotos com IDs diferentes);
+    # só a data de cadastro muda. ids[7] e ids[8] não têm data de disparo: não comparam.
+    linhas = list(csv.DictReader(open(mundo["raise_csv"])))
+    for n, r in enumerate(linhas):
+        r["Date Created"] = f"9/20/2014 21:{n:02d}"
+        r["Date Modified"] = f"3/19/2012 {9 + n}:14"
+        r["Date Shot"] = "" if n in (7, 8) else f"{n:02d}:32.0"
+    linhas[9]["Date Modified"], linhas[9]["Date Shot"] = linhas[5]["Date Modified"], linhas[5]["Date Shot"]
+    linhas[8]["Date Modified"] = linhas[7]["Date Modified"]
+    with open(mundo["raise_csv"], "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(linhas[0]))
+        w.writeheader(); w.writerows(linhas)
+
+    fotos = preparar.ler_raise(mundo["raise_csv"])
+    assert preparar.duplicatas_raise(fotos) == {mundo["ids"][9]: mundo["ids"][5]}
+    out = _sortear(mundo)
+    excl = {r["id_cena"]: r["motivo"] for r in preparar.ler_csv(mundo["tmp"] / "exclusoes.csv")}
+    assert excl[mundo["ids"][9]].startswith(f"duplicata de {mundo['ids'][5]}")
+    assert mundo["ids"][9] not in {r["id_cena"] for r in out}
+
+
 def test_sequencia_fica_na_mesma_particao(mundo):
     # As 4 primeiras cenas viram uma rajada da mesma câmera.
     linhas = list(csv.DictReader(open(mundo["raise_csv"])))

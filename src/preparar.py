@@ -33,6 +33,7 @@ import config
 
 RE_ID = re.compile(r"(r[0-9a-f]{8}t)", re.IGNORECASE)
 EXTENSOES = {".png", ".jpg", ".jpeg", ".webp", ".tif", ".tiff"}
+IGNORAR_NA_ASSINATURA = {"File", "NEF", "TIFF", "Date Created"}
 
 CAMPOS_MANIFESTO = ["id_imagem", "id_cena", "classe", "fonte", "cenario", "caminho", "formato",
                     "largura", "altura", "historico_jpeg", "particao", "sha256",
@@ -88,14 +89,29 @@ def ler_raise(csv_path: Path) -> dict[str, dict]:
             momento = datetime.strptime(r.get("Date Modified", "").strip(), "%m/%d/%Y %H:%M")
         except ValueError:
             momento = None
+        # Assinatura: todos os metadados, menos ID, links e data de cadastro no RAISE.
+        # Só existe para fotos com data de disparo (sem ela não dá para dizer que é o mesmo clique).
+        com_disparo = momento and r.get("Date Shot", "").strip()
         out[r["File"].strip()] = {
             "dispositivo": r.get("Device", "").strip(),
             "largura": int(m.group(1)) if m else "",
             "altura": int(m.group(2)) if m else "",
             "momento": momento,
             "assuntos": "; ".join(sorted(k.strip().lower() for k in r.get("Keywords", "").split(";") if k.strip())),
+            "assinatura": tuple(sorted((k, (v or "").strip()) for k, v in r.items()
+                                       if k not in IGNORAR_NA_ASSINATURA)) if com_disparo else None,
         }
     return out
+
+
+def duplicatas_raise(fotos: dict[str, dict]) -> dict[str, str]:
+    """id -> id mantido. O RAISE-1k repete algumas fotos com IDs diferentes (mesmo
+    NEF, metadados idênticos); de cada grupo fica o menor ID."""
+    por_assinatura = defaultdict(list)
+    for i in sorted(fotos):
+        if fotos[i]["assinatura"]:
+            por_assinatura[fotos[i]["assinatura"]].append(i)
+    return {i: ids[0] for ids in por_assinatura.values() for i in ids[1:]}
 
 
 def grupos_de_sequencia(fotos: dict[str, dict], ids: list[str],
@@ -197,10 +213,14 @@ def sortear(raise_csv=config.RAISE_CSV, synth=config.SYNTHBUSTER, manifesto=conf
         print(f"{g:15s} {rel(pasta)}: {len(idx)} imagens com ID do RAISE"
               + (f", {len(sem_id)} sem correspondência (ex.: {sem_id[:3]})" if sem_id else ""))
 
+    duplicata_de = duplicatas_raise(fotos)
     excl = []
     elegiveis = []
     for id_ in sorted(fotos):
         motivo = None
+        if id_ in duplicata_de:
+            excl.append({"id_cena": id_, "motivo": f"duplicata de {duplicata_de[id_]} no RAISE-1k (metadados idênticos)"})
+            continue
         for g in geradores:
             f = indices[g].get(id_)
             if f is None:
@@ -220,7 +240,8 @@ def sortear(raise_csv=config.RAISE_CSV, synth=config.SYNTHBUSTER, manifesto=conf
             elegiveis.append(id_)
 
     necessario = n_piloto + sum(particoes.values())
-    print(f"\nCenas elegíveis: {len(elegiveis)} de {len(fotos)} (necessárias: {necessario})")
+    print(f"\nCenas elegíveis: {len(elegiveis)} de {len(fotos)} (necessárias: {necessario}); "
+          f"{len(duplicata_de)} duplicatas do RAISE excluídas")
     if len(elegiveis) < necessario:
         raise SystemExit("Cenas elegíveis insuficientes. Veja " + rel(exclusoes))
 
@@ -362,7 +383,10 @@ def derivados(manifesto=config.MANIFESTO, saida=config.DERIVADOS, derivados_csv=
     alvo = [r for r in linhas if not particoes or r["particao"] in particoes]
     print(f"Processando {len(alvo)} imagens -> {rel(saida)}")
 
-    anteriores = {(r["id_imagem"], r["condicao"]): r for r in ler_csv(derivados_csv)} if derivados_csv.exists() else {}
+    # Reaproveita derivados de rodadas anteriores, menos os de imagens que saíram do manifesto.
+    no_manifesto = {r["id_imagem"] for r in linhas}
+    anteriores = {(r["id_imagem"], r["condicao"]): r for r in ler_csv(derivados_csv)
+                  if r["id_imagem"] in no_manifesto} if derivados_csv.exists() else {}
     novos, erros = {}, []
     with ProcessPoolExecutor(trabalhadores) as ex:
         for n, (linha, (out, sha, erro)) in enumerate(
