@@ -16,3 +16,6 @@ data/derivados.csv
 data/amostra_pareamento.png
 _to_delete/
 data/_ensaio/
+data/derivados_*/
+data/derivados_*.csv
+data/amostra_pareamento_*.png

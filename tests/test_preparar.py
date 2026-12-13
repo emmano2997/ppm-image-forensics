@@ -88,6 +88,25 @@ def test_derivados_sinteticos(mundo):
     assert (int(r0["x0"]), int(r0["y0"])) == ((320 - 256) // 2, (300 - 256) // 2)
 
 
+def test_reduzir_ate_o_lado_da_sintetica():
+    im, fator = preparar.reduzir(Image.new("RGB", (4288, 2848)), 1024)
+    assert min(im.size) == 1024 and im.size[0] == round(4288 / fator) and fator == pytest.approx(2848 / 1024)
+    im, fator = preparar.reduzir(Image.new("RGB", (800, 600)), 1024)    # nunca amplia
+    assert im.size == (800, 600) and fator == 1.0
+
+
+def test_processar_reduz_so_com_lado_alvo(tmp_path, monkeypatch):
+    monkeypatch.setattr(config, "RAIZ", tmp_path)
+    Image.new("RGB", (1200, 900)).save(tmp_path / "a.png")
+    linha = dict(id_imagem="a", id_cena="c", classe="foto", fonte="x", cenario="principal",
+                 particao="treino", caminho="a.png", formato="PNG")
+    out, _, erro = preparar.processar(linha, tmp_path / "der", lado_alvo=300)
+    assert not erro and float(out[0]["fator_escala"]) == 3.0
+    assert (out[0]["largura_orig"], out[0]["altura_orig"]) == (400, 300)
+    out, _, _ = preparar.processar(linha, tmp_path / "der")
+    assert float(out[0]["fator_escala"]) == 1.0 and out[0]["largura_orig"] == 1200
+
+
 def test_recorte_central_rejeita_pequena():
     with pytest.raises(ValueError):
         preparar.recorte_central(Image.new("RGB", (255, 400)))
@@ -108,3 +127,51 @@ def test_id_pelo_prompts_csv(tmp_path):
     (tmp_path / "prompts.csv").write_text("image,raise_id\nimg_0001.png,r0abc1234t\n")
     idx, sem = preparar.indexar_gerador(tmp_path / "g", preparar.mapa_prompts(tmp_path))
     assert list(idx) == ["r0abc1234t"] and not sem
+
+
+def test_grupos_de_sequencia():
+    from datetime import datetime
+    f = {"a": dict(dispositivo="D90", momento=datetime(2012, 1, 1, 10, 0)),
+         "b": dict(dispositivo="D90", momento=datetime(2012, 1, 1, 10, 2)),     # 2 min depois de a
+         "c": dict(dispositivo="D90", momento=datetime(2012, 1, 1, 10, 3)),     # encadeia com b
+         "d": dict(dispositivo="D7000", momento=datetime(2012, 1, 1, 10, 1)),   # outra câmera
+         "e": dict(dispositivo="D90", momento=datetime(2012, 1, 1, 11, 0)),     # longe
+         "x": dict(dispositivo="D90", momento=None)}
+    g = preparar.grupos_de_sequencia(f, list(f), janela_min=2)
+    assert g["a"] == g["b"] == g["c"]
+    assert len({g["a"], g["d"], g["e"], g["x"]}) == 4
+
+
+def test_duplicatas_do_raise_sao_excluidas(mundo):
+    # ids[5] e ids[9] têm os mesmos metadados (o RAISE-1k repete fotos com IDs diferentes);
+    # só a data de cadastro muda. ids[7] e ids[8] não têm data de disparo: não comparam.
+    linhas = list(csv.DictReader(open(mundo["raise_csv"])))
+    for n, r in enumerate(linhas):
+        r["Date Created"] = f"9/20/2014 21:{n:02d}"
+        r["Date Modified"] = f"3/19/2012 {9 + n}:14"
+        r["Date Shot"] = "" if n in (7, 8) else f"{n:02d}:32.0"
+    linhas[9]["Date Modified"], linhas[9]["Date Shot"] = linhas[5]["Date Modified"], linhas[5]["Date Shot"]
+    linhas[8]["Date Modified"] = linhas[7]["Date Modified"]
+    with open(mundo["raise_csv"], "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(linhas[0]))
+        w.writeheader(); w.writerows(linhas)
+
+    fotos = preparar.ler_raise(mundo["raise_csv"])
+    assert preparar.duplicatas_raise(fotos) == {mundo["ids"][9]: mundo["ids"][5]}
+    out = _sortear(mundo)
+    excl = {r["id_cena"]: r["motivo"] for r in preparar.ler_csv(mundo["tmp"] / "exclusoes.csv")}
+    assert excl[mundo["ids"][9]].startswith(f"duplicata de {mundo['ids'][5]}")
+    assert mundo["ids"][9] not in {r["id_cena"] for r in out}
+
+
+def test_sequencia_fica_na_mesma_particao(mundo):
+    # As 4 primeiras cenas viram uma rajada da mesma câmera.
+    linhas = list(csv.DictReader(open(mundo["raise_csv"])))
+    for n, r in enumerate(linhas):
+        r["Date Modified"] = f"1/1/2012 10:{n if n < 6 else 30 + 5 * n:02d}"
+    with open(mundo["raise_csv"], "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(linhas[0]))
+        w.writeheader(); w.writerows(linhas)
+    out = _sortear(mundo)
+    rajada = {r["particao"] for r in out if r["id_cena"] in mundo["ids"][2:6]}
+    assert len(rajada) == 1

@@ -1,0 +1,961 @@
+id_imagem,id_cena,fonte,classe,cenario,foto_reutilizada,particao,qualidade,metodo,ordem,N,h_foto,h_IA,margem,decisao,empate
+r005f3e70t_foto,r005f3e70t,Nikon D90,foto,principal,0,teste,q85,A,2,65280,1.763388,2.100167,-0.336780,foto,0
+r005f3e70t_foto,r005f3e70t,Nikon D90,foto,externo,1,teste,q85,A,2,65280,1.763388,2.100167,-0.336780,foto,0
+r005f3e70t_foto,r005f3e70t,Nikon D90,foto,principal,0,teste,q85,B,0,65280,2.279621,2.942539,-0.662918,foto,0
+r005f3e70t_foto,r005f3e70t,Nikon D90,foto,externo,1,teste,q85,B,0,65280,2.279621,2.942539,-0.662918,foto,0
+r005f3e70t_foto,r005f3e70t,Nikon D90,foto,principal,0,teste,q85,C,2,65280,1.745927,1.796981,-0.051054,foto,0
+r005f3e70t_foto,r005f3e70t,Nikon D90,foto,externo,1,teste,q85,C,2,65280,1.745927,1.796981,-0.051054,foto,0
+r005f3e70t_foto,r005f3e70t,Nikon D90,foto,principal,0,teste,q85,C0,0,65280,2.279587,2.942521,-0.662935,foto,0
+r005f3e70t_foto,r005f3e70t,Nikon D90,foto,externo,1,teste,q85,C0,0,65280,2.279587,2.942521,-0.662935,foto,0
+r005f3e70t_sdxl,r005f3e70t,sdxl,ia,principal,0,teste,q85,A,2,65280,5.750440,5.066796,0.683644,ia,0
+r005f3e70t_sdxl,r005f3e70t,sdxl,ia,principal,0,teste,q85,B,0,65280,6.124170,5.415817,0.708353,ia,0
+r005f3e70t_sdxl,r005f3e70t,sdxl,ia,principal,0,teste,q85,C,2,65280,5.577737,4.962195,0.615542,ia,0
+r005f3e70t_sdxl,r005f3e70t,sdxl,ia,principal,0,teste,q85,C0,0,65280,6.124831,5.415828,0.709002,ia,0
+r005f3e70t_midjourney_v5,r005f3e70t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,3.941753,3.925825,0.015928,ia,0
+r005f3e70t_midjourney_v5,r005f3e70t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,4.128552,4.232307,-0.103756,foto,0
+r005f3e70t_midjourney_v5,r005f3e70t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,3.828899,3.766227,0.062672,ia,0
+r005f3e70t_midjourney_v5,r005f3e70t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,4.128992,4.232304,-0.103312,foto,0
+r00879054t_foto,r00879054t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.911678,3.305891,-0.394213,foto,0
+r00879054t_foto,r00879054t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.911678,3.305891,-0.394213,foto,0
+r00879054t_foto,r00879054t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.283033,3.725021,-0.441987,foto,0
+r00879054t_foto,r00879054t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.283033,3.725021,-0.441987,foto,0
+r00879054t_foto,r00879054t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.835499,3.025953,-0.190454,foto,0
+r00879054t_foto,r00879054t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.835499,3.025953,-0.190454,foto,0
+r00879054t_foto,r00879054t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.283000,3.725004,-0.442004,foto,0
+r00879054t_foto,r00879054t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.283000,3.725004,-0.442004,foto,0
+r00879054t_dalle2,r00879054t,dalle2,ia,principal,0,teste,q85,A,2,65280,3.298311,3.257944,0.040368,ia,0
+r00879054t_dalle2,r00879054t,dalle2,ia,principal,0,teste,q85,B,0,65280,3.296026,3.688703,-0.392678,foto,0
+r00879054t_dalle2,r00879054t,dalle2,ia,principal,0,teste,q85,C,2,65280,3.038631,3.044181,-0.005550,foto,0
+r00879054t_dalle2,r00879054t,dalle2,ia,principal,0,teste,q85,C0,0,65280,3.295993,3.688687,-0.392693,foto,0
+r00879054t_midjourney_v5,r00879054t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,4.480589,4.289901,0.190687,ia,0
+r00879054t_midjourney_v5,r00879054t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,4.557547,4.482018,0.075530,ia,0
+r00879054t_midjourney_v5,r00879054t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,4.317075,4.047923,0.269152,ia,0
+r00879054t_midjourney_v5,r00879054t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,4.557799,4.482012,0.075787,ia,0
+r01b3f004t_foto,r01b3f004t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.996357,4.087198,-0.090841,foto,0
+r01b3f004t_foto,r01b3f004t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.996357,4.087198,-0.090841,foto,0
+r01b3f004t_foto,r01b3f004t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,4.144353,4.273516,-0.129163,foto,0
+r01b3f004t_foto,r01b3f004t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,4.144353,4.273516,-0.129163,foto,0
+r01b3f004t_foto,r01b3f004t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.802920,3.872430,-0.069510,foto,0
+r01b3f004t_foto,r01b3f004t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.802920,3.872430,-0.069510,foto,0
+r01b3f004t_foto,r01b3f004t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,4.144324,4.273501,-0.129177,foto,0
+r01b3f004t_foto,r01b3f004t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,4.144324,4.273501,-0.129177,foto,0
+r01b3f004t_dalle2,r01b3f004t,dalle2,ia,principal,0,teste,q85,A,2,65280,6.147751,5.568040,0.579711,ia,0
+r01b3f004t_dalle2,r01b3f004t,dalle2,ia,principal,0,teste,q85,B,0,65280,6.300197,5.571811,0.728386,ia,0
+r01b3f004t_dalle2,r01b3f004t,dalle2,ia,principal,0,teste,q85,C,2,65280,5.870003,5.386529,0.483474,ia,0
+r01b3f004t_dalle2,r01b3f004t,dalle2,ia,principal,0,teste,q85,C0,0,65280,6.300459,5.571811,0.728648,ia,0
+r01b3f004t_midjourney_v5,r01b3f004t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.095219,6.003005,1.092214,ia,0
+r01b3f004t_midjourney_v5,r01b3f004t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,7.161288,6.084166,1.077122,ia,0
+r01b3f004t_midjourney_v5,r01b3f004t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,6.658387,5.711924,0.946463,ia,0
+r01b3f004t_midjourney_v5,r01b3f004t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,7.163510,6.084258,1.079252,ia,0
+r02189767t_foto,r02189767t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.408822,2.577979,-0.169156,foto,0
+r02189767t_foto,r02189767t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.408822,2.577979,-0.169156,foto,0
+r02189767t_foto,r02189767t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.723766,3.291997,-0.568231,foto,0
+r02189767t_foto,r02189767t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.723766,3.291997,-0.568231,foto,0
+r02189767t_foto,r02189767t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.270942,2.388601,-0.117658,foto,0
+r02189767t_foto,r02189767t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.270942,2.388601,-0.117658,foto,0
+r02189767t_foto,r02189767t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.723732,3.291980,-0.568248,foto,0
+r02189767t_foto,r02189767t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.723732,3.291980,-0.568248,foto,0
+r02189767t_dalle2,r02189767t,dalle2,ia,principal,0,teste,q85,A,2,65280,6.566680,5.777553,0.789127,ia,0
+r02189767t_dalle2,r02189767t,dalle2,ia,principal,0,teste,q85,B,0,65280,6.642333,5.773165,0.869168,ia,0
+r02189767t_dalle2,r02189767t,dalle2,ia,principal,0,teste,q85,C,2,65280,6.290503,5.556685,0.733818,ia,0
+r02189767t_dalle2,r02189767t,dalle2,ia,principal,0,teste,q85,C0,0,65280,6.642643,5.773169,0.869474,ia,0
+r02189767t_midjourney_v5,r02189767t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.993348,6.455701,1.537646,ia,0
+r02189767t_midjourney_v5,r02189767t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,8.147582,6.678005,1.469578,ia,0
+r02189767t_midjourney_v5,r02189767t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.502604,6.169207,1.333396,ia,0
+r02189767t_midjourney_v5,r02189767t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,8.152213,6.678179,1.474034,ia,0
+r0417f5e3t_foto,r0417f5e3t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.695737,3.059054,-0.363318,foto,0
+r0417f5e3t_foto,r0417f5e3t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.695737,3.059054,-0.363318,foto,0
+r0417f5e3t_foto,r0417f5e3t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.055928,3.539304,-0.483376,foto,0
+r0417f5e3t_foto,r0417f5e3t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.055928,3.539304,-0.483376,foto,0
+r0417f5e3t_foto,r0417f5e3t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.612085,2.763879,-0.151794,foto,0
+r0417f5e3t_foto,r0417f5e3t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.612085,2.763879,-0.151794,foto,0
+r0417f5e3t_foto,r0417f5e3t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.055894,3.539287,-0.483393,foto,0
+r0417f5e3t_foto,r0417f5e3t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.055894,3.539287,-0.483393,foto,0
+r0417f5e3t_dalle2,r0417f5e3t,dalle2,ia,principal,0,teste,q85,A,2,65280,2.301866,2.160510,0.141356,ia,0
+r0417f5e3t_dalle2,r0417f5e3t,dalle2,ia,principal,0,teste,q85,B,0,65280,2.956721,3.316349,-0.359628,foto,0
+r0417f5e3t_dalle2,r0417f5e3t,dalle2,ia,principal,0,teste,q85,C,2,65280,2.203896,2.065264,0.138632,ia,0
+r0417f5e3t_dalle2,r0417f5e3t,dalle2,ia,principal,0,teste,q85,C0,0,65280,2.957009,3.316341,-0.359332,foto,0
+r0417f5e3t_midjourney_v5,r0417f5e3t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.104261,5.913817,1.190444,ia,0
+r0417f5e3t_midjourney_v5,r0417f5e3t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,7.373198,6.209302,1.163895,ia,0
+r0417f5e3t_midjourney_v5,r0417f5e3t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,6.821896,5.671573,1.150324,ia,0
+r0417f5e3t_midjourney_v5,r0417f5e3t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,7.381880,6.209489,1.172391,ia,0
+r0487f5cet_foto,r0487f5cet,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.249098,3.567942,-0.318844,foto,0
+r0487f5cet_foto,r0487f5cet,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.249098,3.567942,-0.318844,foto,0
+r0487f5cet_foto,r0487f5cet,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.525056,3.873127,-0.348071,foto,0
+r0487f5cet_foto,r0487f5cet,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.525056,3.873127,-0.348071,foto,0
+r0487f5cet_foto,r0487f5cet,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.155166,3.306034,-0.150868,foto,0
+r0487f5cet_foto,r0487f5cet,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.155166,3.306034,-0.150868,foto,0
+r0487f5cet_foto,r0487f5cet,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.525024,3.873111,-0.348087,foto,0
+r0487f5cet_foto,r0487f5cet,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.525024,3.873111,-0.348087,foto,0
+r0487f5cet_dalle2,r0487f5cet,dalle2,ia,principal,0,teste,q85,A,2,65280,7.626583,6.383614,1.242969,ia,0
+r0487f5cet_dalle2,r0487f5cet,dalle2,ia,principal,0,teste,q85,B,0,65280,7.752111,6.433430,1.318681,ia,0
+r0487f5cet_dalle2,r0487f5cet,dalle2,ia,principal,0,teste,q85,C,2,65280,7.200098,6.203368,0.996731,ia,0
+r0487f5cet_dalle2,r0487f5cet,dalle2,ia,principal,0,teste,q85,C0,0,65280,7.752406,6.433438,1.318968,ia,0
+r0487f5cet_midjourney_v5,r0487f5cet,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.349757,6.158665,1.191092,ia,0
+r0487f5cet_midjourney_v5,r0487f5cet,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,7.576190,6.344474,1.231716,ia,0
+r0487f5cet_midjourney_v5,r0487f5cet,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.150277,6.009867,1.140411,ia,0
+r0487f5cet_midjourney_v5,r0487f5cet,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,7.577633,6.344509,1.233123,ia,0
+r04cfa379t_foto,r04cfa379t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.720588,3.048297,-0.327708,foto,0
+r04cfa379t_foto,r04cfa379t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.720588,3.048297,-0.327708,foto,0
+r04cfa379t_foto,r04cfa379t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.008514,3.516573,-0.508059,foto,0
+r04cfa379t_foto,r04cfa379t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.008514,3.516573,-0.508059,foto,0
+r04cfa379t_foto,r04cfa379t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.649024,2.785409,-0.136384,foto,0
+r04cfa379t_foto,r04cfa379t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.649024,2.785409,-0.136384,foto,0
+r04cfa379t_foto,r04cfa379t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.008481,3.516557,-0.508076,foto,0
+r04cfa379t_foto,r04cfa379t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.008481,3.516557,-0.508076,foto,0
+r04cfa379t_dalle2,r04cfa379t,dalle2,ia,principal,0,teste,q85,A,2,65280,2.204071,2.394676,-0.190605,foto,0
+r04cfa379t_dalle2,r04cfa379t,dalle2,ia,principal,0,teste,q85,B,0,65280,2.758183,3.275218,-0.517034,foto,0
+r04cfa379t_dalle2,r04cfa379t,dalle2,ia,principal,0,teste,q85,C,2,65280,2.144517,2.213922,-0.069405,foto,0
+r04cfa379t_dalle2,r04cfa379t,dalle2,ia,principal,0,teste,q85,C0,0,65280,2.758207,3.275202,-0.516995,foto,0
+r04cfa379t_midjourney_v5,r04cfa379t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,6.493959,5.658192,0.835767,ia,0
+r04cfa379t_midjourney_v5,r04cfa379t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,6.761827,5.868225,0.893602,ia,0
+r04cfa379t_midjourney_v5,r04cfa379t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,6.292086,5.464949,0.827138,ia,0
+r04cfa379t_midjourney_v5,r04cfa379t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,6.769537,5.868532,0.901005,ia,0
+r04e818bat_foto,r04e818bat,Nikon D90,foto,principal,0,teste,q85,A,2,65280,2.943500,3.239879,-0.296379,foto,0
+r04e818bat_foto,r04e818bat,Nikon D90,foto,externo,1,teste,q85,A,2,65280,2.943500,3.239879,-0.296379,foto,0
+r04e818bat_foto,r04e818bat,Nikon D90,foto,principal,0,teste,q85,B,0,65280,3.196979,3.659792,-0.462813,foto,0
+r04e818bat_foto,r04e818bat,Nikon D90,foto,externo,1,teste,q85,B,0,65280,3.196979,3.659792,-0.462813,foto,0
+r04e818bat_foto,r04e818bat,Nikon D90,foto,principal,0,teste,q85,C,2,65280,2.847558,2.978397,-0.130838,foto,0
+r04e818bat_foto,r04e818bat,Nikon D90,foto,externo,1,teste,q85,C,2,65280,2.847558,2.978397,-0.130838,foto,0
+r04e818bat_foto,r04e818bat,Nikon D90,foto,principal,0,teste,q85,C0,0,65280,3.196946,3.659776,-0.462830,foto,0
+r04e818bat_foto,r04e818bat,Nikon D90,foto,externo,1,teste,q85,C0,0,65280,3.196946,3.659776,-0.462830,foto,0
+r04e818bat_sdxl,r04e818bat,sdxl,ia,principal,0,teste,q85,A,2,65280,2.895732,3.020817,-0.125085,foto,0
+r04e818bat_sdxl,r04e818bat,sdxl,ia,principal,0,teste,q85,B,0,65280,3.336327,3.634545,-0.298219,foto,0
+r04e818bat_sdxl,r04e818bat,sdxl,ia,principal,0,teste,q85,C,2,65280,2.574858,2.644548,-0.069690,foto,0
+r04e818bat_sdxl,r04e818bat,sdxl,ia,principal,0,teste,q85,C0,0,65280,3.336366,3.634532,-0.298166,foto,0
+r04e818bat_midjourney_v5,r04e818bat,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.795183,7.183595,1.611589,ia,0
+r04e818bat_midjourney_v5,r04e818bat,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,9.569258,7.616400,1.952857,ia,0
+r04e818bat_midjourney_v5,r04e818bat,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,8.734732,6.813190,1.921542,ia,0
+r04e818bat_midjourney_v5,r04e818bat,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,9.590091,7.617045,1.973047,ia,0
+r056d6bebt_foto,r056d6bebt,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.814396,3.222243,-0.407847,foto,0
+r056d6bebt_foto,r056d6bebt,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.814396,3.222243,-0.407847,foto,0
+r056d6bebt_foto,r056d6bebt,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.151458,3.631640,-0.480182,foto,0
+r056d6bebt_foto,r056d6bebt,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.151458,3.631640,-0.480182,foto,0
+r056d6bebt_foto,r056d6bebt,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.740449,2.913189,-0.172740,foto,0
+r056d6bebt_foto,r056d6bebt,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.740449,2.913189,-0.172740,foto,0
+r056d6bebt_foto,r056d6bebt,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.151424,3.631623,-0.480199,foto,0
+r056d6bebt_foto,r056d6bebt,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.151424,3.631623,-0.480199,foto,0
+r056d6bebt_sdxl,r056d6bebt,sdxl,ia,principal,0,teste,q85,A,2,65280,5.267085,4.880269,0.386816,ia,0
+r056d6bebt_sdxl,r056d6bebt,sdxl,ia,principal,0,teste,q85,B,0,65280,5.402014,5.010796,0.391218,ia,0
+r056d6bebt_sdxl,r056d6bebt,sdxl,ia,principal,0,teste,q85,C,2,65280,5.131439,4.694117,0.437322,ia,0
+r056d6bebt_sdxl,r056d6bebt,sdxl,ia,principal,0,teste,q85,C0,0,65280,5.403135,5.010807,0.392328,ia,0
+r056d6bebt_midjourney_v5,r056d6bebt,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.514435,6.313353,1.201082,ia,0
+r056d6bebt_midjourney_v5,r056d6bebt,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,7.846497,6.530329,1.316169,ia,0
+r056d6bebt_midjourney_v5,r056d6bebt,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.454055,6.172482,1.281573,ia,0
+r056d6bebt_midjourney_v5,r056d6bebt,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,7.854848,6.530738,1.324110,ia,0
+r05d35656t_foto,r05d35656t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.696722,3.944001,-0.247279,foto,0
+r05d35656t_foto,r05d35656t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.696722,3.944001,-0.247279,foto,0
+r05d35656t_foto,r05d35656t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,4.032731,4.209266,-0.176535,foto,0
+r05d35656t_foto,r05d35656t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,4.032731,4.209266,-0.176535,foto,0
+r05d35656t_foto,r05d35656t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.531411,3.710362,-0.178951,foto,0
+r05d35656t_foto,r05d35656t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.531411,3.710362,-0.178951,foto,0
+r05d35656t_foto,r05d35656t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,4.032704,4.209251,-0.176547,foto,0
+r05d35656t_foto,r05d35656t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,4.032704,4.209251,-0.176547,foto,0
+r05d35656t_sdxl,r05d35656t,sdxl,ia,principal,0,teste,q85,A,2,65280,6.185254,5.607184,0.578070,ia,0
+r05d35656t_sdxl,r05d35656t,sdxl,ia,principal,0,teste,q85,B,0,65280,6.400927,5.622308,0.778619,ia,0
+r05d35656t_sdxl,r05d35656t,sdxl,ia,principal,0,teste,q85,C,2,65280,6.003920,5.427618,0.576302,ia,0
+r05d35656t_sdxl,r05d35656t,sdxl,ia,principal,0,teste,q85,C0,0,65280,6.401100,5.622306,0.778794,ia,0
+r05d35656t_midjourney_v5,r05d35656t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,9.863930,7.734614,2.129317,ia,0
+r05d35656t_midjourney_v5,r05d35656t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,10.438357,8.112142,2.326215,ia,0
+r05d35656t_midjourney_v5,r05d35656t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,9.478347,7.417594,2.060753,ia,0
+r05d35656t_midjourney_v5,r05d35656t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,10.449126,8.112399,2.336727,ia,0
+r062b9259t_foto,r062b9259t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.933322,4.034405,-0.101083,foto,0
+r062b9259t_foto,r062b9259t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.933322,4.034405,-0.101083,foto,0
+r062b9259t_foto,r062b9259t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,4.054088,4.213223,-0.159134,foto,0
+r062b9259t_foto,r062b9259t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,4.054088,4.213223,-0.159134,foto,0
+r062b9259t_foto,r062b9259t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.528082,3.704627,-0.176545,foto,0
+r062b9259t_foto,r062b9259t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.528082,3.704627,-0.176545,foto,0
+r062b9259t_foto,r062b9259t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,4.054063,4.213208,-0.159144,foto,0
+r062b9259t_foto,r062b9259t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,4.054063,4.213208,-0.159144,foto,0
+r062b9259t_sdxl,r062b9259t,sdxl,ia,principal,0,teste,q85,A,2,65280,5.400793,5.047716,0.353078,ia,0
+r062b9259t_sdxl,r062b9259t,sdxl,ia,principal,0,teste,q85,B,0,65280,5.531356,5.104521,0.426835,ia,0
+r062b9259t_sdxl,r062b9259t,sdxl,ia,principal,0,teste,q85,C,2,65280,5.160569,4.867755,0.292814,ia,0
+r062b9259t_sdxl,r062b9259t,sdxl,ia,principal,0,teste,q85,C0,0,65280,5.531447,5.104513,0.426934,ia,0
+r062b9259t_midjourney_v5,r062b9259t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,6.160832,5.535988,0.624844,ia,0
+r062b9259t_midjourney_v5,r062b9259t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,6.450849,5.642278,0.808570,ia,0
+r062b9259t_midjourney_v5,r062b9259t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,5.898202,5.378772,0.519430,ia,0
+r062b9259t_midjourney_v5,r062b9259t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,6.451051,5.642278,0.808773,ia,0
+r065a0da9t_foto,r065a0da9t,Nikon D90,foto,principal,0,teste,q85,A,2,65280,5.378871,5.054418,0.324453,ia,0
+r065a0da9t_foto,r065a0da9t,Nikon D90,foto,externo,1,teste,q85,A,2,65280,5.378871,5.054418,0.324453,ia,0
+r065a0da9t_foto,r065a0da9t,Nikon D90,foto,principal,0,teste,q85,B,0,65280,5.485346,5.085695,0.399651,ia,0
+r065a0da9t_foto,r065a0da9t,Nikon D90,foto,externo,1,teste,q85,B,0,65280,5.485346,5.085695,0.399651,ia,0
+r065a0da9t_foto,r065a0da9t,Nikon D90,foto,principal,0,teste,q85,C,2,65280,5.116367,4.883056,0.233310,ia,0
+r065a0da9t_foto,r065a0da9t,Nikon D90,foto,externo,1,teste,q85,C,2,65280,5.116367,4.883056,0.233310,ia,0
+r065a0da9t_foto,r065a0da9t,Nikon D90,foto,principal,0,teste,q85,C0,0,65280,5.485352,5.085684,0.399668,ia,0
+r065a0da9t_foto,r065a0da9t,Nikon D90,foto,externo,1,teste,q85,C0,0,65280,5.485352,5.085684,0.399668,ia,0
+r065a0da9t_sdxl,r065a0da9t,sdxl,ia,principal,0,teste,q85,A,2,65280,3.219421,3.390397,-0.170976,foto,0
+r065a0da9t_sdxl,r065a0da9t,sdxl,ia,principal,0,teste,q85,B,0,65280,3.305861,3.712497,-0.406636,foto,0
+r065a0da9t_sdxl,r065a0da9t,sdxl,ia,principal,0,teste,q85,C,2,65280,3.011422,3.093041,-0.081619,foto,0
+r065a0da9t_sdxl,r065a0da9t,sdxl,ia,principal,0,teste,q85,C0,0,65280,3.305832,3.712481,-0.406649,foto,0
+r065a0da9t_midjourney_v5,r065a0da9t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.395347,6.200589,1.194757,ia,0
+r065a0da9t_midjourney_v5,r065a0da9t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,7.667086,6.399089,1.267997,ia,0
+r065a0da9t_midjourney_v5,r065a0da9t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.191932,6.055611,1.136321,ia,0
+r065a0da9t_midjourney_v5,r065a0da9t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,7.668917,6.399138,1.269780,ia,0
+r06b161adt_foto,r06b161adt,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,5.202749,5.031054,0.171695,ia,0
+r06b161adt_foto,r06b161adt,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,5.202749,5.031054,0.171695,ia,0
+r06b161adt_foto,r06b161adt,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,5.760663,5.249623,0.511040,ia,0
+r06b161adt_foto,r06b161adt,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,5.760663,5.249623,0.511040,ia,0
+r06b161adt_foto,r06b161adt,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,4.819251,4.837163,-0.017912,foto,0
+r06b161adt_foto,r06b161adt,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,4.819251,4.837163,-0.017912,foto,0
+r06b161adt_foto,r06b161adt,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,5.761267,5.249630,0.511637,ia,0
+r06b161adt_foto,r06b161adt,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,5.761267,5.249630,0.511637,ia,0
+r06b161adt_sdxl,r06b161adt,sdxl,ia,principal,0,teste,q85,A,2,65280,5.696233,5.058719,0.637514,ia,0
+r06b161adt_sdxl,r06b161adt,sdxl,ia,principal,0,teste,q85,B,0,65280,5.898823,5.298349,0.600474,ia,0
+r06b161adt_sdxl,r06b161adt,sdxl,ia,principal,0,teste,q85,C,2,65280,5.472123,4.891754,0.580369,ia,0
+r06b161adt_sdxl,r06b161adt,sdxl,ia,principal,0,teste,q85,C0,0,65280,5.900438,5.298379,0.602059,ia,0
+r06b161adt_midjourney_v5,r06b161adt,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.595653,6.434023,1.161630,ia,0
+r06b161adt_midjourney_v5,r06b161adt,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,7.948643,6.578933,1.369710,ia,0
+r06b161adt_midjourney_v5,r06b161adt,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.307914,6.274768,1.033146,ia,0
+r06b161adt_midjourney_v5,r06b161adt,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,7.952456,6.579026,1.373430,ia,0
+r0701ca45t_foto,r0701ca45t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.159560,3.467375,-0.307815,foto,0
+r0701ca45t_foto,r0701ca45t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.159560,3.467375,-0.307815,foto,0
+r0701ca45t_foto,r0701ca45t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.525454,3.841029,-0.315575,foto,0
+r0701ca45t_foto,r0701ca45t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.525454,3.841029,-0.315575,foto,0
+r0701ca45t_foto,r0701ca45t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.028288,3.195046,-0.166758,foto,0
+r0701ca45t_foto,r0701ca45t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.028288,3.195046,-0.166758,foto,0
+r0701ca45t_foto,r0701ca45t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.525425,3.841013,-0.315588,foto,0
+r0701ca45t_foto,r0701ca45t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.525425,3.841013,-0.315588,foto,0
+r0701ca45t_dalle2,r0701ca45t,dalle2,ia,principal,0,teste,q85,A,2,65280,3.193718,3.248719,-0.055001,foto,0
+r0701ca45t_dalle2,r0701ca45t,dalle2,ia,principal,0,teste,q85,B,0,65280,3.423785,3.728129,-0.304345,foto,0
+r0701ca45t_dalle2,r0701ca45t,dalle2,ia,principal,0,teste,q85,C,2,65280,2.895999,2.952744,-0.056745,foto,0
+r0701ca45t_dalle2,r0701ca45t,dalle2,ia,principal,0,teste,q85,C0,0,65280,3.423893,3.728117,-0.304224,foto,0
+r0701ca45t_midjourney_v5,r0701ca45t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,4.264566,4.007161,0.257406,ia,0
+r0701ca45t_midjourney_v5,r0701ca45t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,4.508494,4.434991,0.073503,ia,0
+r0701ca45t_midjourney_v5,r0701ca45t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,4.043429,3.799897,0.243532,ia,0
+r0701ca45t_midjourney_v5,r0701ca45t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,4.509640,4.435000,0.074639,ia,0
+r0708431at_foto,r0708431at,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.492000,3.681093,-0.189093,foto,0
+r0708431at_foto,r0708431at,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.492000,3.681093,-0.189093,foto,0
+r0708431at_foto,r0708431at,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.622110,3.945865,-0.323755,foto,0
+r0708431at_foto,r0708431at,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.622110,3.945865,-0.323755,foto,0
+r0708431at_foto,r0708431at,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.372418,3.450530,-0.078111,foto,0
+r0708431at_foto,r0708431at,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.372418,3.450530,-0.078111,foto,0
+r0708431at_foto,r0708431at,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.622078,3.945849,-0.323771,foto,0
+r0708431at_foto,r0708431at,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.622078,3.945849,-0.323771,foto,0
+r0708431at_dalle2,r0708431at,dalle2,ia,principal,0,teste,q85,A,2,65280,5.197768,4.880155,0.317612,ia,0
+r0708431at_dalle2,r0708431at,dalle2,ia,principal,0,teste,q85,B,0,65280,5.340599,4.993981,0.346617,ia,0
+r0708431at_dalle2,r0708431at,dalle2,ia,principal,0,teste,q85,C,2,65280,4.929761,4.720381,0.209380,ia,0
+r0708431at_dalle2,r0708431at,dalle2,ia,principal,0,teste,q85,C0,0,65280,5.340682,4.993973,0.346708,ia,0
+r0708431at_midjourney_v5,r0708431at,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.508863,7.017655,1.491208,ia,0
+r0708431at_midjourney_v5,r0708431at,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,8.984152,7.259052,1.725100,ia,0
+r0708431at_midjourney_v5,r0708431at,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,8.311337,6.697249,1.614088,ia,0
+r0708431at_midjourney_v5,r0708431at,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,9.003310,7.259841,1.743469,ia,0
+r07cf907dt_foto,r07cf907dt,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,4.483097,4.344987,0.138110,ia,0
+r07cf907dt_foto,r07cf907dt,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,4.483097,4.344987,0.138110,ia,0
+r07cf907dt_foto,r07cf907dt,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,4.414864,4.428188,-0.013324,foto,0
+r07cf907dt_foto,r07cf907dt,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,4.414864,4.428188,-0.013324,foto,0
+r07cf907dt_foto,r07cf907dt,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.968457,4.004340,-0.035882,foto,0
+r07cf907dt_foto,r07cf907dt,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.968457,4.004340,-0.035882,foto,0
+r07cf907dt_foto,r07cf907dt,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,4.414851,4.428175,-0.013324,foto,0
+r07cf907dt_foto,r07cf907dt,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,4.414851,4.428175,-0.013324,foto,0
+r07cf907dt_sdxl,r07cf907dt,sdxl,ia,principal,0,teste,q85,A,2,65280,5.982433,5.229734,0.752699,ia,0
+r07cf907dt_sdxl,r07cf907dt,sdxl,ia,principal,0,teste,q85,B,0,65280,6.306088,5.531516,0.774572,ia,0
+r07cf907dt_sdxl,r07cf907dt,sdxl,ia,principal,0,teste,q85,C,2,65280,5.885226,5.099311,0.785915,ia,0
+r07cf907dt_sdxl,r07cf907dt,sdxl,ia,principal,0,teste,q85,C0,0,65280,6.308490,5.531560,0.776929,ia,0
+r07cf907dt_midjourney_v5,r07cf907dt,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.605618,6.339420,1.266199,ia,0
+r07cf907dt_midjourney_v5,r07cf907dt,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,8.044845,6.646354,1.398491,ia,0
+r07cf907dt_midjourney_v5,r07cf907dt,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.403593,6.172220,1.231372,ia,0
+r07cf907dt_midjourney_v5,r07cf907dt,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,8.053037,6.646602,1.406434,ia,0
+r088dcebft_foto,r088dcebft,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.022855,2.294815,-0.271960,foto,0
+r088dcebft_foto,r088dcebft,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.022855,2.294815,-0.271960,foto,0
+r088dcebft_foto,r088dcebft,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.290373,2.957152,-0.666779,foto,0
+r088dcebft_foto,r088dcebft,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.290373,2.957152,-0.666779,foto,0
+r088dcebft_foto,r088dcebft,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,1.831716,1.890229,-0.058513,foto,0
+r088dcebft_foto,r088dcebft,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,1.831716,1.890229,-0.058513,foto,0
+r088dcebft_foto,r088dcebft,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.290338,2.957135,-0.666796,foto,0
+r088dcebft_foto,r088dcebft,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.290338,2.957135,-0.666796,foto,0
+r088dcebft_sdxl,r088dcebft,sdxl,ia,principal,0,teste,q85,A,2,65280,5.543480,5.194006,0.349473,ia,0
+r088dcebft_sdxl,r088dcebft,sdxl,ia,principal,0,teste,q85,B,0,65280,5.622095,5.166069,0.456026,ia,0
+r088dcebft_sdxl,r088dcebft,sdxl,ia,principal,0,teste,q85,C,2,65280,5.372591,5.003648,0.368943,ia,0
+r088dcebft_sdxl,r088dcebft,sdxl,ia,principal,0,teste,q85,C0,0,65280,5.622112,5.166059,0.456053,ia,0
+r088dcebft_midjourney_v5,r088dcebft,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,2.599405,2.582001,0.017404,ia,0
+r088dcebft_midjourney_v5,r088dcebft,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,2.851796,3.319845,-0.468049,foto,0
+r088dcebft_midjourney_v5,r088dcebft,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,2.399166,2.346944,0.052222,ia,0
+r088dcebft_midjourney_v5,r088dcebft,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,2.851764,3.319829,-0.468065,foto,0
+r098cf7aet_foto,r098cf7aet,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.267110,2.607301,-0.340191,foto,0
+r098cf7aet_foto,r098cf7aet,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.267110,2.607301,-0.340191,foto,0
+r098cf7aet_foto,r098cf7aet,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.617613,3.199427,-0.581814,foto,0
+r098cf7aet_foto,r098cf7aet,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.617613,3.199427,-0.581814,foto,0
+r098cf7aet_foto,r098cf7aet,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.164761,2.252794,-0.088033,foto,0
+r098cf7aet_foto,r098cf7aet,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.164761,2.252794,-0.088033,foto,0
+r098cf7aet_foto,r098cf7aet,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.617579,3.199410,-0.581830,foto,0
+r098cf7aet_foto,r098cf7aet,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.617579,3.199410,-0.581830,foto,0
+r098cf7aet_dalle2,r098cf7aet,dalle2,ia,principal,0,teste,q85,A,2,65280,4.007195,3.895380,0.111815,ia,0
+r098cf7aet_dalle2,r098cf7aet,dalle2,ia,principal,0,teste,q85,B,0,65280,3.982021,4.131431,-0.149410,foto,0
+r098cf7aet_dalle2,r098cf7aet,dalle2,ia,principal,0,teste,q85,C,2,65280,3.731973,3.642704,0.089270,ia,0
+r098cf7aet_dalle2,r098cf7aet,dalle2,ia,principal,0,teste,q85,C0,0,65280,3.982003,4.131416,-0.149413,foto,0
+r098cf7aet_midjourney_v5,r098cf7aet,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.164658,6.198226,0.966432,ia,0
+r098cf7aet_midjourney_v5,r098cf7aet,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,7.468752,6.266162,1.202590,ia,0
+r098cf7aet_midjourney_v5,r098cf7aet,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.108078,6.060750,1.047328,ia,0
+r098cf7aet_midjourney_v5,r098cf7aet,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,7.469080,6.266171,1.202910,ia,0
+r0a18e454t_foto,r0a18e454t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.922944,3.232644,-0.309699,foto,0
+r0a18e454t_foto,r0a18e454t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.922944,3.232644,-0.309699,foto,0
+r0a18e454t_foto,r0a18e454t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.150454,3.626462,-0.476007,foto,0
+r0a18e454t_foto,r0a18e454t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.150454,3.626462,-0.476007,foto,0
+r0a18e454t_foto,r0a18e454t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.747626,2.900177,-0.152551,foto,0
+r0a18e454t_foto,r0a18e454t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.747626,2.900177,-0.152551,foto,0
+r0a18e454t_foto,r0a18e454t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.150421,3.626445,-0.476024,foto,0
+r0a18e454t_foto,r0a18e454t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.150421,3.626445,-0.476024,foto,0
+r0a18e454t_dalle2,r0a18e454t,dalle2,ia,principal,0,teste,q85,A,2,65280,2.626970,2.656933,-0.029963,foto,0
+r0a18e454t_dalle2,r0a18e454t,dalle2,ia,principal,0,teste,q85,B,0,65280,2.875236,3.348953,-0.473717,foto,0
+r0a18e454t_dalle2,r0a18e454t,dalle2,ia,principal,0,teste,q85,C,2,65280,2.421436,2.427003,-0.005566,foto,0
+r0a18e454t_dalle2,r0a18e454t,dalle2,ia,principal,0,teste,q85,C0,0,65280,2.875285,3.348939,-0.473654,foto,0
+r0a18e454t_midjourney_v5,r0a18e454t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.266681,6.267201,0.999480,ia,0
+r0a18e454t_midjourney_v5,r0a18e454t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,7.468220,6.277060,1.191160,ia,0
+r0a18e454t_midjourney_v5,r0a18e454t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.138263,6.018580,1.119683,ia,0
+r0a18e454t_midjourney_v5,r0a18e454t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,7.472249,6.277244,1.195005,ia,0
+r0a54ed98t_foto,r0a54ed98t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.437837,3.675169,-0.237332,foto,0
+r0a54ed98t_foto,r0a54ed98t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.437837,3.675169,-0.237332,foto,0
+r0a54ed98t_foto,r0a54ed98t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.641077,3.963941,-0.322864,foto,0
+r0a54ed98t_foto,r0a54ed98t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.641077,3.963941,-0.322864,foto,0
+r0a54ed98t_foto,r0a54ed98t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.380522,3.488763,-0.108241,foto,0
+r0a54ed98t_foto,r0a54ed98t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.380522,3.488763,-0.108241,foto,0
+r0a54ed98t_foto,r0a54ed98t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.641045,3.963925,-0.322880,foto,0
+r0a54ed98t_foto,r0a54ed98t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.641045,3.963925,-0.322880,foto,0
+r0a54ed98t_dalle2,r0a54ed98t,dalle2,ia,principal,0,teste,q85,A,2,65280,4.248255,4.157154,0.091101,ia,0
+r0a54ed98t_dalle2,r0a54ed98t,dalle2,ia,principal,0,teste,q85,B,0,65280,4.426696,4.404628,0.022068,ia,0
+r0a54ed98t_dalle2,r0a54ed98t,dalle2,ia,principal,0,teste,q85,C,2,65280,3.964821,3.924834,0.039986,ia,0
+r0a54ed98t_dalle2,r0a54ed98t,dalle2,ia,principal,0,teste,q85,C0,0,65280,4.426978,4.404624,0.022353,ia,0
+r0a54ed98t_midjourney_v5,r0a54ed98t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,6.840109,5.768760,1.071349,ia,0
+r0a54ed98t_midjourney_v5,r0a54ed98t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,6.894609,5.940604,0.954006,ia,0
+r0a54ed98t_midjourney_v5,r0a54ed98t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,6.469940,5.577191,0.892749,ia,0
+r0a54ed98t_midjourney_v5,r0a54ed98t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,6.901157,5.940923,0.960234,ia,0
+r0b17fd57t_foto,r0b17fd57t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,1.760193,2.198096,-0.437903,foto,0
+r0b17fd57t_foto,r0b17fd57t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,1.760193,2.198096,-0.437903,foto,0
+r0b17fd57t_foto,r0b17fd57t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.158393,2.838541,-0.680147,foto,0
+r0b17fd57t_foto,r0b17fd57t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.158393,2.838541,-0.680147,foto,0
+r0b17fd57t_foto,r0b17fd57t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,1.615202,1.646076,-0.030874,foto,0
+r0b17fd57t_foto,r0b17fd57t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,1.615202,1.646076,-0.030874,foto,0
+r0b17fd57t_foto,r0b17fd57t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.158358,2.838523,-0.680164,foto,0
+r0b17fd57t_foto,r0b17fd57t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.158358,2.838523,-0.680164,foto,0
+r0b17fd57t_sdxl,r0b17fd57t,sdxl,ia,principal,0,teste,q85,A,2,65280,4.931324,4.467427,0.463898,ia,0
+r0b17fd57t_sdxl,r0b17fd57t,sdxl,ia,principal,0,teste,q85,B,0,65280,5.176044,4.801810,0.374235,ia,0
+r0b17fd57t_sdxl,r0b17fd57t,sdxl,ia,principal,0,teste,q85,C,2,65280,4.721616,4.224071,0.497545,ia,0
+r0b17fd57t_sdxl,r0b17fd57t,sdxl,ia,principal,0,teste,q85,C0,0,65280,5.176252,4.801805,0.374447,ia,0
+r0b17fd57t_midjourney_v5,r0b17fd57t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,6.659945,5.586850,1.073095,ia,0
+r0b17fd57t_midjourney_v5,r0b17fd57t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,6.966907,5.940698,1.026209,ia,0
+r0b17fd57t_midjourney_v5,r0b17fd57t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,6.518134,5.466765,1.051369,ia,0
+r0b17fd57t_midjourney_v5,r0b17fd57t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,6.972128,5.940848,1.031280,ia,0
+r0b50b69ct_foto,r0b50b69ct,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.323988,3.680172,-0.356184,foto,0
+r0b50b69ct_foto,r0b50b69ct,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.323988,3.680172,-0.356184,foto,0
+r0b50b69ct_foto,r0b50b69ct,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.645775,3.965668,-0.319892,foto,0
+r0b50b69ct_foto,r0b50b69ct,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.645775,3.965668,-0.319892,foto,0
+r0b50b69ct_foto,r0b50b69ct,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.231481,3.406871,-0.175390,foto,0
+r0b50b69ct_foto,r0b50b69ct,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.231481,3.406871,-0.175390,foto,0
+r0b50b69ct_foto,r0b50b69ct,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.645742,3.965651,-0.319909,foto,0
+r0b50b69ct_foto,r0b50b69ct,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.645742,3.965651,-0.319909,foto,0
+r0b50b69ct_dalle2,r0b50b69ct,dalle2,ia,principal,0,teste,q85,A,2,65280,7.192138,6.263002,0.929137,ia,0
+r0b50b69ct_dalle2,r0b50b69ct,dalle2,ia,principal,0,teste,q85,B,0,65280,7.387890,6.219198,1.168692,ia,0
+r0b50b69ct_dalle2,r0b50b69ct,dalle2,ia,principal,0,teste,q85,C,2,65280,6.865189,5.949682,0.915507,ia,0
+r0b50b69ct_dalle2,r0b50b69ct,dalle2,ia,principal,0,teste,q85,C0,0,65280,7.388166,6.219206,1.168961,ia,0
+r0b50b69ct_midjourney_v5,r0b50b69ct,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,9.216852,7.238002,1.978850,ia,0
+r0b50b69ct_midjourney_v5,r0b50b69ct,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,9.760856,7.669786,2.091070,ia,0
+r0b50b69ct_midjourney_v5,r0b50b69ct,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,8.835670,7.074664,1.761006,ia,0
+r0b50b69ct_midjourney_v5,r0b50b69ct,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,9.763488,7.669875,2.093613,ia,0
+r0c03e364t_foto,r0c03e364t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.622497,3.013356,-0.390859,foto,0
+r0c03e364t_foto,r0c03e364t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.622497,3.013356,-0.390859,foto,0
+r0c03e364t_foto,r0c03e364t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.906235,3.454955,-0.548720,foto,0
+r0c03e364t_foto,r0c03e364t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.906235,3.454955,-0.548720,foto,0
+r0c03e364t_foto,r0c03e364t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.545962,2.680282,-0.134320,foto,0
+r0c03e364t_foto,r0c03e364t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.545962,2.680282,-0.134320,foto,0
+r0c03e364t_foto,r0c03e364t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.906201,3.454938,-0.548737,foto,0
+r0c03e364t_foto,r0c03e364t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.906201,3.454938,-0.548737,foto,0
+r0c03e364t_dalle2,r0c03e364t,dalle2,ia,principal,0,teste,q85,A,2,65280,6.041004,5.426442,0.614562,ia,0
+r0c03e364t_dalle2,r0c03e364t,dalle2,ia,principal,0,teste,q85,B,0,65280,6.304524,5.564856,0.739668,ia,0
+r0c03e364t_dalle2,r0c03e364t,dalle2,ia,principal,0,teste,q85,C,2,65280,5.830804,5.280493,0.550311,ia,0
+r0c03e364t_dalle2,r0c03e364t,dalle2,ia,principal,0,teste,q85,C0,0,65280,6.304822,5.564859,0.739963,ia,0
+r0c03e364t_midjourney_v5,r0c03e364t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.112730,6.566739,1.545991,ia,0
+r0c03e364t_midjourney_v5,r0c03e364t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,8.379422,6.834817,1.544604,ia,0
+r0c03e364t_midjourney_v5,r0c03e364t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.824568,6.416049,1.408519,ia,0
+r0c03e364t_midjourney_v5,r0c03e364t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,8.382859,6.834916,1.547943,ia,0
+r0cea5432t_foto,r0cea5432t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.385105,2.725476,-0.340371,foto,0
+r0cea5432t_foto,r0cea5432t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.385105,2.725476,-0.340371,foto,0
+r0cea5432t_foto,r0cea5432t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.644692,3.246488,-0.601795,foto,0
+r0cea5432t_foto,r0cea5432t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.644692,3.246488,-0.601795,foto,0
+r0cea5432t_foto,r0cea5432t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.282053,2.381351,-0.099298,foto,0
+r0cea5432t_foto,r0cea5432t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.282053,2.381351,-0.099298,foto,0
+r0cea5432t_foto,r0cea5432t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.644658,3.246471,-0.601812,foto,0
+r0cea5432t_foto,r0cea5432t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.644658,3.246471,-0.601812,foto,0
+r0cea5432t_dalle2,r0cea5432t,dalle2,ia,principal,0,teste,q85,A,2,65280,4.756523,4.573771,0.182752,ia,0
+r0cea5432t_dalle2,r0cea5432t,dalle2,ia,principal,0,teste,q85,B,0,65280,5.046885,4.795556,0.251329,ia,0
+r0cea5432t_dalle2,r0cea5432t,dalle2,ia,principal,0,teste,q85,C,2,65280,4.522842,4.416929,0.105913,ia,0
+r0cea5432t_dalle2,r0cea5432t,dalle2,ia,principal,0,teste,q85,C0,0,65280,5.047343,4.795553,0.251790,ia,0
+r0cea5432t_midjourney_v5,r0cea5432t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,3.510256,3.621407,-0.111152,foto,0
+r0cea5432t_midjourney_v5,r0cea5432t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,3.914596,4.070507,-0.155911,foto,0
+r0cea5432t_midjourney_v5,r0cea5432t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,3.285444,3.367371,-0.081927,foto,0
+r0cea5432t_midjourney_v5,r0cea5432t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,3.915229,4.070518,-0.155289,foto,0
+r0f24ca4dt_foto,r0f24ca4dt,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.859936,4.035063,-0.175127,foto,0
+r0f24ca4dt_foto,r0f24ca4dt,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.859936,4.035063,-0.175127,foto,0
+r0f24ca4dt_foto,r0f24ca4dt,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,4.247871,4.302236,-0.054365,foto,0
+r0f24ca4dt_foto,r0f24ca4dt,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,4.247871,4.302236,-0.054365,foto,0
+r0f24ca4dt_foto,r0f24ca4dt,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.659716,3.782452,-0.122736,foto,0
+r0f24ca4dt_foto,r0f24ca4dt,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.659716,3.782452,-0.122736,foto,0
+r0f24ca4dt_foto,r0f24ca4dt,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,4.247850,4.302222,-0.054372,foto,0
+r0f24ca4dt_foto,r0f24ca4dt,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,4.247850,4.302222,-0.054372,foto,0
+r0f24ca4dt_sdxl,r0f24ca4dt,sdxl,ia,principal,0,teste,q85,A,2,65280,5.272338,4.910248,0.362090,ia,0
+r0f24ca4dt_sdxl,r0f24ca4dt,sdxl,ia,principal,0,teste,q85,B,0,65280,5.264652,4.949841,0.314811,ia,0
+r0f24ca4dt_sdxl,r0f24ca4dt,sdxl,ia,principal,0,teste,q85,C,2,65280,5.002388,4.656800,0.345588,ia,0
+r0f24ca4dt_sdxl,r0f24ca4dt,sdxl,ia,principal,0,teste,q85,C0,0,65280,5.266133,4.949860,0.316274,ia,0
+r0f24ca4dt_midjourney_v5,r0f24ca4dt,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,5.785734,4.740934,1.044800,ia,0
+r0f24ca4dt_midjourney_v5,r0f24ca4dt,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,6.242278,5.424084,0.818194,ia,0
+r0f24ca4dt_midjourney_v5,r0f24ca4dt,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,5.515480,4.562880,0.952600,ia,0
+r0f24ca4dt_midjourney_v5,r0f24ca4dt,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,6.243852,5.424120,0.819732,ia,0
+r0f2c63d2t_foto,r0f2c63d2t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.544468,2.942381,-0.397913,foto,0
+r0f2c63d2t_foto,r0f2c63d2t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.544468,2.942381,-0.397913,foto,0
+r0f2c63d2t_foto,r0f2c63d2t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.867457,3.424293,-0.556836,foto,0
+r0f2c63d2t_foto,r0f2c63d2t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.867457,3.424293,-0.556836,foto,0
+r0f2c63d2t_foto,r0f2c63d2t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.480614,2.621611,-0.140997,foto,0
+r0f2c63d2t_foto,r0f2c63d2t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.480614,2.621611,-0.140997,foto,0
+r0f2c63d2t_foto,r0f2c63d2t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.867423,3.424276,-0.556853,foto,0
+r0f2c63d2t_foto,r0f2c63d2t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.867423,3.424276,-0.556853,foto,0
+r0f2c63d2t_sdxl,r0f2c63d2t,sdxl,ia,principal,0,teste,q85,A,2,65280,3.589830,3.665851,-0.076021,foto,0
+r0f2c63d2t_sdxl,r0f2c63d2t,sdxl,ia,principal,0,teste,q85,B,0,65280,3.695356,3.940545,-0.245189,foto,0
+r0f2c63d2t_sdxl,r0f2c63d2t,sdxl,ia,principal,0,teste,q85,C,2,65280,3.372904,3.360863,0.012041,ia,0
+r0f2c63d2t_sdxl,r0f2c63d2t,sdxl,ia,principal,0,teste,q85,C0,0,65280,3.695327,3.940529,-0.245203,foto,0
+r0f2c63d2t_midjourney_v5,r0f2c63d2t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.548534,6.393267,1.155267,ia,0
+r0f2c63d2t_midjourney_v5,r0f2c63d2t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,7.947973,6.566672,1.381301,ia,0
+r0f2c63d2t_midjourney_v5,r0f2c63d2t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.318782,6.177037,1.141745,ia,0
+r0f2c63d2t_midjourney_v5,r0f2c63d2t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,7.950337,6.566737,1.383601,ia,0
+r0f979863t_foto,r0f979863t,Nikon D90,foto,principal,0,teste,q85,A,2,65280,2.251204,2.551654,-0.300450,foto,0
+r0f979863t_foto,r0f979863t,Nikon D90,foto,externo,1,teste,q85,A,2,65280,2.251204,2.551654,-0.300450,foto,0
+r0f979863t_foto,r0f979863t,Nikon D90,foto,principal,0,teste,q85,B,0,65280,2.487063,3.100981,-0.613918,foto,0
+r0f979863t_foto,r0f979863t,Nikon D90,foto,externo,1,teste,q85,B,0,65280,2.487063,3.100981,-0.613918,foto,0
+r0f979863t_foto,r0f979863t,Nikon D90,foto,principal,0,teste,q85,C,2,65280,2.010574,2.082826,-0.072251,foto,0
+r0f979863t_foto,r0f979863t,Nikon D90,foto,externo,1,teste,q85,C,2,65280,2.010574,2.082826,-0.072251,foto,0
+r0f979863t_foto,r0f979863t,Nikon D90,foto,principal,0,teste,q85,C0,0,65280,2.487029,3.100964,-0.613935,foto,0
+r0f979863t_foto,r0f979863t,Nikon D90,foto,externo,1,teste,q85,C0,0,65280,2.487029,3.100964,-0.613935,foto,0
+r0f979863t_sdxl,r0f979863t,sdxl,ia,principal,0,teste,q85,A,2,65280,5.563334,5.091217,0.472117,ia,0
+r0f979863t_sdxl,r0f979863t,sdxl,ia,principal,0,teste,q85,B,0,65280,5.811702,5.252588,0.559114,ia,0
+r0f979863t_sdxl,r0f979863t,sdxl,ia,principal,0,teste,q85,C,2,65280,5.330392,4.878285,0.452107,ia,0
+r0f979863t_sdxl,r0f979863t,sdxl,ia,principal,0,teste,q85,C0,0,65280,5.812405,5.252597,0.559808,ia,0
+r0f979863t_midjourney_v5,r0f979863t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.714509,7.067006,1.647503,ia,0
+r0f979863t_midjourney_v5,r0f979863t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,9.152036,7.327148,1.824888,ia,0
+r0f979863t_midjourney_v5,r0f979863t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,8.416487,6.869094,1.547393,ia,0
+r0f979863t_midjourney_v5,r0f979863t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,9.161355,7.327601,1.833754,ia,0
+r102b4aa4t_foto,r102b4aa4t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.396463,3.744650,-0.348186,foto,0
+r102b4aa4t_foto,r102b4aa4t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.396463,3.744650,-0.348186,foto,0
+r102b4aa4t_foto,r102b4aa4t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,4.078041,4.197656,-0.119616,foto,0
+r102b4aa4t_foto,r102b4aa4t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,4.078041,4.197656,-0.119616,foto,0
+r102b4aa4t_foto,r102b4aa4t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.304342,3.584495,-0.280154,foto,0
+r102b4aa4t_foto,r102b4aa4t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.304342,3.584495,-0.280154,foto,0
+r102b4aa4t_foto,r102b4aa4t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,4.078016,4.197642,-0.119626,foto,0
+r102b4aa4t_foto,r102b4aa4t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,4.078016,4.197642,-0.119626,foto,0
+r102b4aa4t_sdxl,r102b4aa4t,sdxl,ia,principal,0,teste,q85,A,2,65280,6.742948,5.977456,0.765493,ia,0
+r102b4aa4t_sdxl,r102b4aa4t,sdxl,ia,principal,0,teste,q85,B,0,65280,7.112096,6.056316,1.055780,ia,0
+r102b4aa4t_sdxl,r102b4aa4t,sdxl,ia,principal,0,teste,q85,C,2,65280,6.458128,5.848008,0.610120,ia,0
+r102b4aa4t_sdxl,r102b4aa4t,sdxl,ia,principal,0,teste,q85,C0,0,65280,7.112573,6.056326,1.056247,ia,0
+r102b4aa4t_midjourney_v5,r102b4aa4t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.885180,7.463314,1.421866,ia,0
+r102b4aa4t_midjourney_v5,r102b4aa4t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,9.273334,7.438914,1.834420,ia,0
+r102b4aa4t_midjourney_v5,r102b4aa4t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,8.110245,6.769691,1.340554,ia,0
+r102b4aa4t_midjourney_v5,r102b4aa4t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,9.294592,7.439755,1.854837,ia,0
+r110b4219t_foto,r110b4219t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.372287,3.711370,-0.339082,foto,0
+r110b4219t_foto,r110b4219t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.372287,3.711370,-0.339082,foto,0
+r110b4219t_foto,r110b4219t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.874268,4.100938,-0.226670,foto,0
+r110b4219t_foto,r110b4219t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.874268,4.100938,-0.226670,foto,0
+r110b4219t_foto,r110b4219t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.290289,3.525973,-0.235684,foto,0
+r110b4219t_foto,r110b4219t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.290289,3.525973,-0.235684,foto,0
+r110b4219t_foto,r110b4219t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.874237,4.100922,-0.226685,foto,0
+r110b4219t_foto,r110b4219t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.874237,4.100922,-0.226685,foto,0
+r110b4219t_dalle2,r110b4219t,dalle2,ia,principal,0,teste,q85,A,2,65280,8.109540,6.712766,1.396773,ia,0
+r110b4219t_dalle2,r110b4219t,dalle2,ia,principal,0,teste,q85,B,0,65280,8.505477,6.894422,1.611055,ia,0
+r110b4219t_dalle2,r110b4219t,dalle2,ia,principal,0,teste,q85,C,2,65280,7.743805,6.553478,1.190328,ia,0
+r110b4219t_dalle2,r110b4219t,dalle2,ia,principal,0,teste,q85,C0,0,65280,8.506370,6.894453,1.611917,ia,0
+r110b4219t_midjourney_v5,r110b4219t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.322361,6.873558,1.448802,ia,0
+r110b4219t_midjourney_v5,r110b4219t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,8.885687,7.129193,1.756494,ia,0
+r110b4219t_midjourney_v5,r110b4219t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,8.167588,6.727614,1.439974,ia,0
+r110b4219t_midjourney_v5,r110b4219t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,8.888102,7.129261,1.758841,ia,0
+r1148801et_foto,r1148801et,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.252566,2.554599,-0.302033,foto,0
+r1148801et_foto,r1148801et,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.252566,2.554599,-0.302033,foto,0
+r1148801et_foto,r1148801et,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.508126,3.131859,-0.623733,foto,0
+r1148801et_foto,r1148801et,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.508126,3.131859,-0.623733,foto,0
+r1148801et_foto,r1148801et,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.134489,2.204337,-0.069848,foto,0
+r1148801et_foto,r1148801et,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.134489,2.204337,-0.069848,foto,0
+r1148801et_foto,r1148801et,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.508092,3.131841,-0.623749,foto,0
+r1148801et_foto,r1148801et,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.508092,3.131841,-0.623749,foto,0
+r1148801et_dalle2,r1148801et,dalle2,ia,principal,0,teste,q85,A,2,65280,4.523172,3.946614,0.576558,ia,0
+r1148801et_dalle2,r1148801et,dalle2,ia,principal,0,teste,q85,B,0,65280,4.966845,4.660945,0.305900,ia,0
+r1148801et_dalle2,r1148801et,dalle2,ia,principal,0,teste,q85,C,2,65280,4.299392,3.830351,0.469042,ia,0
+r1148801et_dalle2,r1148801et,dalle2,ia,principal,0,teste,q85,C0,0,65280,4.973194,4.661143,0.312051,ia,0
+r1148801et_midjourney_v5,r1148801et,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,4.380862,4.273221,0.107641,ia,0
+r1148801et_midjourney_v5,r1148801et,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,4.786809,4.637447,0.149362,ia,0
+r1148801et_midjourney_v5,r1148801et,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,4.083406,4.097066,-0.013660,foto,0
+r1148801et_midjourney_v5,r1148801et,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,4.788505,4.637528,0.150977,ia,0
+r1293f8ect_foto,r1293f8ect,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.294201,3.545569,-0.251369,foto,0
+r1293f8ect_foto,r1293f8ect,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.294201,3.545569,-0.251369,foto,0
+r1293f8ect_foto,r1293f8ect,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.607594,3.924641,-0.317047,foto,0
+r1293f8ect_foto,r1293f8ect,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.607594,3.924641,-0.317047,foto,0
+r1293f8ect_foto,r1293f8ect,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.188200,3.338677,-0.150478,foto,0
+r1293f8ect_foto,r1293f8ect,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.188200,3.338677,-0.150478,foto,0
+r1293f8ect_foto,r1293f8ect,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.607564,3.924625,-0.317062,foto,0
+r1293f8ect_foto,r1293f8ect,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.607564,3.924625,-0.317062,foto,0
+r1293f8ect_sdxl,r1293f8ect,sdxl,ia,principal,0,teste,q85,A,2,65280,6.812024,5.971140,0.840884,ia,0
+r1293f8ect_sdxl,r1293f8ect,sdxl,ia,principal,0,teste,q85,B,0,65280,7.117485,6.070367,1.047118,ia,0
+r1293f8ect_sdxl,r1293f8ect,sdxl,ia,principal,0,teste,q85,C,2,65280,6.514782,5.841288,0.673493,ia,0
+r1293f8ect_sdxl,r1293f8ect,sdxl,ia,principal,0,teste,q85,C0,0,65280,7.119066,6.070399,1.048667,ia,0
+r1293f8ect_midjourney_v5,r1293f8ect,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.324115,6.844143,1.479972,ia,0
+r1293f8ect_midjourney_v5,r1293f8ect,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,8.821321,7.098648,1.722672,ia,0
+r1293f8ect_midjourney_v5,r1293f8ect,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.941548,6.666265,1.275284,ia,0
+r1293f8ect_midjourney_v5,r1293f8ect,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,8.824136,7.098722,1.725415,ia,0
+r12946364t_foto,r12946364t,Nikon D90,foto,principal,0,teste,q85,A,2,65280,2.348485,2.731178,-0.382694,foto,0
+r12946364t_foto,r12946364t,Nikon D90,foto,externo,1,teste,q85,A,2,65280,2.348485,2.731178,-0.382694,foto,0
+r12946364t_foto,r12946364t,Nikon D90,foto,principal,0,teste,q85,B,0,65280,2.664259,3.223938,-0.559678,foto,0
+r12946364t_foto,r12946364t,Nikon D90,foto,externo,1,teste,q85,B,0,65280,2.664259,3.223938,-0.559678,foto,0
+r12946364t_foto,r12946364t,Nikon D90,foto,principal,0,teste,q85,C,2,65280,2.220545,2.293628,-0.073082,foto,0
+r12946364t_foto,r12946364t,Nikon D90,foto,externo,1,teste,q85,C,2,65280,2.220545,2.293628,-0.073082,foto,0
+r12946364t_foto,r12946364t,Nikon D90,foto,principal,0,teste,q85,C0,0,65280,2.664226,3.223921,-0.559694,foto,0
+r12946364t_foto,r12946364t,Nikon D90,foto,externo,1,teste,q85,C0,0,65280,2.664226,3.223921,-0.559694,foto,0
+r12946364t_sdxl,r12946364t,sdxl,ia,principal,0,teste,q85,A,2,65280,5.624683,5.232590,0.392092,ia,0
+r12946364t_sdxl,r12946364t,sdxl,ia,principal,0,teste,q85,B,0,65280,6.041625,5.416852,0.624773,ia,0
+r12946364t_sdxl,r12946364t,sdxl,ia,principal,0,teste,q85,C,2,65280,5.296371,5.064663,0.231708,ia,0
+r12946364t_sdxl,r12946364t,sdxl,ia,principal,0,teste,q85,C0,0,65280,6.043976,5.416895,0.627081,ia,0
+r12946364t_midjourney_v5,r12946364t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,3.610709,3.499607,0.111101,ia,0
+r12946364t_midjourney_v5,r12946364t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,3.842811,4.000252,-0.157441,foto,0
+r12946364t_midjourney_v5,r12946364t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,3.464129,3.337366,0.126764,ia,0
+r12946364t_midjourney_v5,r12946364t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,3.843931,4.000319,-0.156388,foto,0
+r12c64de9t_foto,r12c64de9t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.428532,2.832334,-0.403803,foto,0
+r12c64de9t_foto,r12c64de9t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.428532,2.832334,-0.403803,foto,0
+r12c64de9t_foto,r12c64de9t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.696502,3.296810,-0.600308,foto,0
+r12c64de9t_foto,r12c64de9t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.696502,3.296810,-0.600308,foto,0
+r12c64de9t_foto,r12c64de9t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.315634,2.433911,-0.118277,foto,0
+r12c64de9t_foto,r12c64de9t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.315634,2.433911,-0.118277,foto,0
+r12c64de9t_foto,r12c64de9t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.696467,3.296793,-0.600325,foto,0
+r12c64de9t_foto,r12c64de9t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.696467,3.296793,-0.600325,foto,0
+r12c64de9t_sdxl,r12c64de9t,sdxl,ia,principal,0,teste,q85,A,2,65280,2.184863,2.387508,-0.202645,foto,0
+r12c64de9t_sdxl,r12c64de9t,sdxl,ia,principal,0,teste,q85,B,0,65280,2.532746,3.078457,-0.545711,foto,0
+r12c64de9t_sdxl,r12c64de9t,sdxl,ia,principal,0,teste,q85,C,2,65280,2.027630,1.970639,0.056991,ia,0
+r12c64de9t_sdxl,r12c64de9t,sdxl,ia,principal,0,teste,q85,C0,0,65280,2.532714,3.078440,-0.545727,foto,0
+r12c64de9t_midjourney_v5,r12c64de9t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,3.094489,3.279781,-0.185292,foto,0
+r12c64de9t_midjourney_v5,r12c64de9t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,3.195343,3.611055,-0.415712,foto,0
+r12c64de9t_midjourney_v5,r12c64de9t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,2.934711,2.923446,0.011265,ia,0
+r12c64de9t_midjourney_v5,r12c64de9t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,3.195312,3.611038,-0.415727,foto,0
+r12cbfb1et_foto,r12cbfb1et,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.972042,4.296817,-0.324775,foto,0
+r12cbfb1et_foto,r12cbfb1et,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.972042,4.296817,-0.324775,foto,0
+r12cbfb1et_foto,r12cbfb1et,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,4.674613,4.593978,0.080635,ia,0
+r12cbfb1et_foto,r12cbfb1et,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,4.674613,4.593978,0.080635,ia,0
+r12cbfb1et_foto,r12cbfb1et,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.809976,4.109642,-0.299666,foto,0
+r12cbfb1et_foto,r12cbfb1et,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.809976,4.109642,-0.299666,foto,0
+r12cbfb1et_foto,r12cbfb1et,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,4.674589,4.593964,0.080626,ia,0
+r12cbfb1et_foto,r12cbfb1et,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,4.674589,4.593964,0.080626,ia,0
+r12cbfb1et_dalle2,r12cbfb1et,dalle2,ia,principal,0,teste,q85,A,2,65280,6.928772,6.072591,0.856181,ia,0
+r12cbfb1et_dalle2,r12cbfb1et,dalle2,ia,principal,0,teste,q85,B,0,65280,7.303960,6.171140,1.132820,ia,0
+r12cbfb1et_dalle2,r12cbfb1et,dalle2,ia,principal,0,teste,q85,C,2,65280,6.726039,5.941631,0.784408,ia,0
+r12cbfb1et_dalle2,r12cbfb1et,dalle2,ia,principal,0,teste,q85,C0,0,65280,7.304435,6.171151,1.133284,ia,0
+r12cbfb1et_midjourney_v5,r12cbfb1et,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.073712,6.615358,1.458354,ia,0
+r12cbfb1et_midjourney_v5,r12cbfb1et,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,8.458387,6.878710,1.579677,ia,0
+r12cbfb1et_midjourney_v5,r12cbfb1et,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.878084,6.452769,1.425314,ia,0
+r12cbfb1et_midjourney_v5,r12cbfb1et,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,8.461171,6.878791,1.582379,ia,0
+r138ad247t_foto,r138ad247t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.442481,3.750822,-0.308340,foto,0
+r138ad247t_foto,r138ad247t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.442481,3.750822,-0.308340,foto,0
+r138ad247t_foto,r138ad247t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.949584,4.149979,-0.200395,foto,0
+r138ad247t_foto,r138ad247t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.949584,4.149979,-0.200395,foto,0
+r138ad247t_foto,r138ad247t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.372056,3.606011,-0.233956,foto,0
+r138ad247t_foto,r138ad247t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.372056,3.606011,-0.233956,foto,0
+r138ad247t_foto,r138ad247t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.949553,4.149963,-0.200410,foto,0
+r138ad247t_foto,r138ad247t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.949553,4.149963,-0.200410,foto,0
+r138ad247t_dalle2,r138ad247t,dalle2,ia,principal,0,teste,q85,A,2,65280,5.953659,5.307598,0.646061,ia,0
+r138ad247t_dalle2,r138ad247t,dalle2,ia,principal,0,teste,q85,B,0,65280,6.134571,5.452894,0.681676,ia,0
+r138ad247t_dalle2,r138ad247t,dalle2,ia,principal,0,teste,q85,C,2,65280,5.616468,5.186977,0.429491,ia,0
+r138ad247t_dalle2,r138ad247t,dalle2,ia,principal,0,teste,q85,C0,0,65280,6.134723,5.452892,0.681831,ia,0
+r138ad247t_midjourney_v5,r138ad247t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.727399,7.136438,1.590961,ia,0
+r138ad247t_midjourney_v5,r138ad247t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,9.247362,7.384774,1.862588,ia,0
+r138ad247t_midjourney_v5,r138ad247t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,8.429698,6.879225,1.550473,ia,0
+r138ad247t_midjourney_v5,r138ad247t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,9.257844,7.385164,1.872680,ia,0
+r13907965t_foto,r13907965t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.122211,3.332531,-0.210320,foto,0
+r13907965t_foto,r13907965t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.122211,3.332531,-0.210320,foto,0
+r13907965t_foto,r13907965t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.218026,3.654664,-0.436639,foto,0
+r13907965t_foto,r13907965t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.218026,3.654664,-0.436639,foto,0
+r13907965t_foto,r13907965t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.915376,3.005580,-0.090204,foto,0
+r13907965t_foto,r13907965t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.915376,3.005580,-0.090204,foto,0
+r13907965t_foto,r13907965t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.217993,3.654648,-0.436655,foto,0
+r13907965t_foto,r13907965t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.217993,3.654648,-0.436655,foto,0
+r13907965t_dalle2,r13907965t,dalle2,ia,principal,0,teste,q85,A,2,65280,1.812127,1.701250,0.110876,ia,0
+r13907965t_dalle2,r13907965t,dalle2,ia,principal,0,teste,q85,B,0,65280,2.304926,2.922662,-0.617736,foto,0
+r13907965t_dalle2,r13907965t,dalle2,ia,principal,0,teste,q85,C,2,65280,1.701179,1.700124,0.001055,ia,0
+r13907965t_dalle2,r13907965t,dalle2,ia,principal,0,teste,q85,C0,0,65280,2.304943,2.922646,-0.617703,foto,0
+r13907965t_midjourney_v5,r13907965t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.036529,6.661768,1.374761,ia,0
+r13907965t_midjourney_v5,r13907965t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,8.327008,6.812576,1.514431,ia,0
+r13907965t_midjourney_v5,r13907965t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.516530,6.469662,1.046868,ia,0
+r13907965t_midjourney_v5,r13907965t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,8.332912,6.812729,1.520183,ia,0
+r13bb381ct_foto,r13bb381ct,Nikon D90,foto,principal,0,teste,q85,A,2,65280,2.901510,3.188194,-0.286684,foto,0
+r13bb381ct_foto,r13bb381ct,Nikon D90,foto,externo,1,teste,q85,A,2,65280,2.901510,3.188194,-0.286684,foto,0
+r13bb381ct_foto,r13bb381ct,Nikon D90,foto,principal,0,teste,q85,B,0,65280,3.191300,3.639744,-0.448444,foto,0
+r13bb381ct_foto,r13bb381ct,Nikon D90,foto,externo,1,teste,q85,B,0,65280,3.191300,3.639744,-0.448444,foto,0
+r13bb381ct_foto,r13bb381ct,Nikon D90,foto,principal,0,teste,q85,C,2,65280,2.821065,2.961741,-0.140676,foto,0
+r13bb381ct_foto,r13bb381ct,Nikon D90,foto,externo,1,teste,q85,C,2,65280,2.821065,2.961741,-0.140676,foto,0
+r13bb381ct_foto,r13bb381ct,Nikon D90,foto,principal,0,teste,q85,C0,0,65280,3.191267,3.639727,-0.448460,foto,0
+r13bb381ct_foto,r13bb381ct,Nikon D90,foto,externo,1,teste,q85,C0,0,65280,3.191267,3.639727,-0.448460,foto,0
+r13bb381ct_dalle2,r13bb381ct,dalle2,ia,principal,0,teste,q85,A,2,65280,3.473539,3.556541,-0.083002,foto,0
+r13bb381ct_dalle2,r13bb381ct,dalle2,ia,principal,0,teste,q85,B,0,65280,3.424642,3.800158,-0.375517,foto,0
+r13bb381ct_dalle2,r13bb381ct,dalle2,ia,principal,0,teste,q85,C,2,65280,3.196979,3.241970,-0.044991,foto,0
+r13bb381ct_dalle2,r13bb381ct,dalle2,ia,principal,0,teste,q85,C0,0,65280,3.424609,3.800142,-0.375533,foto,0
+r13bb381ct_midjourney_v5,r13bb381ct,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,6.043241,5.484808,0.558433,ia,0
+r13bb381ct_midjourney_v5,r13bb381ct,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,6.098667,5.445757,0.652910,ia,0
+r13bb381ct_midjourney_v5,r13bb381ct,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,5.746680,5.202394,0.544285,ia,0
+r13bb381ct_midjourney_v5,r13bb381ct,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,6.100265,5.445784,0.654481,ia,0
+r14586c63t_foto,r14586c63t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.773332,3.000708,-0.227375,foto,0
+r14586c63t_foto,r14586c63t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.773332,3.000708,-0.227375,foto,0
+r14586c63t_foto,r14586c63t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.917693,3.462849,-0.545156,foto,0
+r14586c63t_foto,r14586c63t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.917693,3.462849,-0.545156,foto,0
+r14586c63t_foto,r14586c63t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.681253,2.761666,-0.080414,foto,0
+r14586c63t_foto,r14586c63t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.681253,2.761666,-0.080414,foto,0
+r14586c63t_foto,r14586c63t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.917659,3.462831,-0.545173,foto,0
+r14586c63t_foto,r14586c63t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.917659,3.462831,-0.545173,foto,0
+r14586c63t_dalle2,r14586c63t,dalle2,ia,principal,0,teste,q85,A,2,65280,3.569117,3.691232,-0.122115,foto,0
+r14586c63t_dalle2,r14586c63t,dalle2,ia,principal,0,teste,q85,B,0,65280,3.825065,4.003860,-0.178794,foto,0
+r14586c63t_dalle2,r14586c63t,dalle2,ia,principal,0,teste,q85,C,2,65280,3.360527,3.430072,-0.069545,foto,0
+r14586c63t_dalle2,r14586c63t,dalle2,ia,principal,0,teste,q85,C0,0,65280,3.825050,4.003845,-0.178795,foto,0
+r14586c63t_midjourney_v5,r14586c63t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,9.216211,7.473885,1.742326,ia,0
+r14586c63t_midjourney_v5,r14586c63t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,9.824286,7.752183,2.072103,ia,0
+r14586c63t_midjourney_v5,r14586c63t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,8.944194,7.224569,1.719625,ia,0
+r14586c63t_midjourney_v5,r14586c63t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,9.840188,7.752760,2.087428,ia,0
+r14ca1259t_foto,r14ca1259t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.204995,3.434113,-0.229117,foto,0
+r14ca1259t_foto,r14ca1259t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.204995,3.434113,-0.229117,foto,0
+r14ca1259t_foto,r14ca1259t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.452230,3.822589,-0.370359,foto,0
+r14ca1259t_foto,r14ca1259t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.452230,3.822589,-0.370359,foto,0
+r14ca1259t_foto,r14ca1259t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.125359,3.219004,-0.093645,foto,0
+r14ca1259t_foto,r14ca1259t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.125359,3.219004,-0.093645,foto,0
+r14ca1259t_foto,r14ca1259t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.452935,3.822585,-0.369650,foto,0
+r14ca1259t_foto,r14ca1259t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.452935,3.822585,-0.369650,foto,0
+r14ca1259t_dalle2,r14ca1259t,dalle2,ia,principal,0,teste,q85,A,2,65280,4.008040,4.038607,-0.030567,foto,0
+r14ca1259t_dalle2,r14ca1259t,dalle2,ia,principal,0,teste,q85,B,0,65280,4.210859,4.296113,-0.085254,foto,0
+r14ca1259t_dalle2,r14ca1259t,dalle2,ia,principal,0,teste,q85,C,2,65280,3.800637,3.858944,-0.058307,foto,0
+r14ca1259t_dalle2,r14ca1259t,dalle2,ia,principal,0,teste,q85,C0,0,65280,4.210844,4.296099,-0.085255,foto,0
+r14ca1259t_midjourney_v5,r14ca1259t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.746740,6.479955,1.266785,ia,0
+r14ca1259t_midjourney_v5,r14ca1259t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,8.259206,6.792102,1.467104,ia,0
+r14ca1259t_midjourney_v5,r14ca1259t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.547327,6.272530,1.274797,ia,0
+r14ca1259t_midjourney_v5,r14ca1259t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,8.272268,6.792497,1.479771,ia,0
+r15199ae3t_foto,r15199ae3t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.057448,3.242926,-0.185478,foto,0
+r15199ae3t_foto,r15199ae3t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.057448,3.242926,-0.185478,foto,0
+r15199ae3t_foto,r15199ae3t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.738888,3.952349,-0.213461,foto,0
+r15199ae3t_foto,r15199ae3t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.738888,3.952349,-0.213461,foto,0
+r15199ae3t_foto,r15199ae3t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.874801,3.127175,-0.252373,foto,0
+r15199ae3t_foto,r15199ae3t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.874801,3.127175,-0.252373,foto,0
+r15199ae3t_foto,r15199ae3t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.738880,3.952335,-0.213455,foto,0
+r15199ae3t_foto,r15199ae3t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.738880,3.952335,-0.213455,foto,0
+r15199ae3t_dalle2,r15199ae3t,dalle2,ia,principal,0,teste,q85,A,2,65280,6.395038,5.585798,0.809240,ia,0
+r15199ae3t_dalle2,r15199ae3t,dalle2,ia,principal,0,teste,q85,B,0,65280,6.469852,5.673953,0.795899,ia,0
+r15199ae3t_dalle2,r15199ae3t,dalle2,ia,principal,0,teste,q85,C,2,65280,6.048542,5.414825,0.633717,ia,0
+r15199ae3t_dalle2,r15199ae3t,dalle2,ia,principal,0,teste,q85,C0,0,65280,6.470611,5.673964,0.796647,ia,0
+r15199ae3t_midjourney_v5,r15199ae3t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.220883,6.639898,1.580985,ia,0
+r15199ae3t_midjourney_v5,r15199ae3t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,8.415403,6.868711,1.546692,ia,0
+r15199ae3t_midjourney_v5,r15199ae3t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.798091,6.393374,1.404717,ia,0
+r15199ae3t_midjourney_v5,r15199ae3t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,8.422350,6.868915,1.553435,ia,0
+r155fe1fat_foto,r155fe1fat,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.655851,3.045506,-0.389655,foto,0
+r155fe1fat_foto,r155fe1fat,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.655851,3.045506,-0.389655,foto,0
+r155fe1fat_foto,r155fe1fat,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.103130,3.576949,-0.473819,foto,0
+r155fe1fat_foto,r155fe1fat,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.103130,3.576949,-0.473819,foto,0
+r155fe1fat_foto,r155fe1fat,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.612544,2.795155,-0.182611,foto,0
+r155fe1fat_foto,r155fe1fat,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.612544,2.795155,-0.182611,foto,0
+r155fe1fat_foto,r155fe1fat,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.103097,3.576932,-0.473836,foto,0
+r155fe1fat_foto,r155fe1fat,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.103097,3.576932,-0.473836,foto,0
+r155fe1fat_sdxl,r155fe1fat,sdxl,ia,principal,0,teste,q85,A,2,65280,9.346151,7.143318,2.202833,ia,0
+r155fe1fat_sdxl,r155fe1fat,sdxl,ia,principal,0,teste,q85,B,0,65280,9.747792,7.659512,2.088280,ia,0
+r155fe1fat_sdxl,r155fe1fat,sdxl,ia,principal,0,teste,q85,C,2,65280,9.089531,6.981782,2.107749,ia,0
+r155fe1fat_sdxl,r155fe1fat,sdxl,ia,principal,0,teste,q85,C0,0,65280,9.749955,7.659585,2.090370,ia,0
+r155fe1fat_midjourney_v5,r155fe1fat,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,6.944793,5.918952,1.025842,ia,0
+r155fe1fat_midjourney_v5,r155fe1fat,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,7.269679,6.150496,1.119183,ia,0
+r155fe1fat_midjourney_v5,r155fe1fat,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,6.700200,5.697364,1.002836,ia,0
+r155fe1fat_midjourney_v5,r155fe1fat,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,7.274771,6.150635,1.124136,ia,0
+r15d1c836t_foto,r15d1c836t,Nikon D40,foto,principal,0,teste,q85,A,2,65280,2.502388,2.914511,-0.412123,foto,0
+r15d1c836t_foto,r15d1c836t,Nikon D40,foto,externo,1,teste,q85,A,2,65280,2.502388,2.914511,-0.412123,foto,0
+r15d1c836t_foto,r15d1c836t,Nikon D40,foto,principal,0,teste,q85,B,0,65280,2.960840,3.455720,-0.494880,foto,0
+r15d1c836t_foto,r15d1c836t,Nikon D40,foto,externo,1,teste,q85,B,0,65280,2.960840,3.455720,-0.494880,foto,0
+r15d1c836t_foto,r15d1c836t,Nikon D40,foto,principal,0,teste,q85,C,2,65280,2.368768,2.535810,-0.167042,foto,0
+r15d1c836t_foto,r15d1c836t,Nikon D40,foto,externo,1,teste,q85,C,2,65280,2.368768,2.535810,-0.167042,foto,0
+r15d1c836t_foto,r15d1c836t,Nikon D40,foto,principal,0,teste,q85,C0,0,65280,2.960807,3.455704,-0.494897,foto,0
+r15d1c836t_foto,r15d1c836t,Nikon D40,foto,externo,1,teste,q85,C0,0,65280,2.960807,3.455704,-0.494897,foto,0
+r15d1c836t_sdxl,r15d1c836t,sdxl,ia,principal,0,teste,q85,A,2,65280,3.939299,3.808077,0.131222,ia,0
+r15d1c836t_sdxl,r15d1c836t,sdxl,ia,principal,0,teste,q85,B,0,65280,4.330109,4.328420,0.001689,ia,0
+r15d1c836t_sdxl,r15d1c836t,sdxl,ia,principal,0,teste,q85,C,2,65280,3.676817,3.606653,0.070164,ia,0
+r15d1c836t_sdxl,r15d1c836t,sdxl,ia,principal,0,teste,q85,C0,0,65280,4.333655,4.328689,0.004966,ia,0
+r15d1c836t_midjourney_v5,r15d1c836t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,2.975554,3.189158,-0.213605,foto,0
+r15d1c836t_midjourney_v5,r15d1c836t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,3.474620,3.777061,-0.302441,foto,0
+r15d1c836t_midjourney_v5,r15d1c836t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,2.733105,2.886165,-0.153060,foto,0
+r15d1c836t_midjourney_v5,r15d1c836t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,3.474645,3.777048,-0.302403,foto,0
+r1639a65ct_foto,r1639a65ct,Nikon D90,foto,principal,0,teste,q85,A,2,65280,3.195390,3.423076,-0.227686,foto,0
+r1639a65ct_foto,r1639a65ct,Nikon D90,foto,externo,1,teste,q85,A,2,65280,3.195390,3.423076,-0.227686,foto,0
+r1639a65ct_foto,r1639a65ct,Nikon D90,foto,principal,0,teste,q85,B,0,65280,3.472438,3.816952,-0.344513,foto,0
+r1639a65ct_foto,r1639a65ct,Nikon D90,foto,externo,1,teste,q85,B,0,65280,3.472438,3.816952,-0.344513,foto,0
+r1639a65ct_foto,r1639a65ct,Nikon D90,foto,principal,0,teste,q85,C,2,65280,3.042123,3.174536,-0.132413,foto,0
+r1639a65ct_foto,r1639a65ct,Nikon D90,foto,externo,1,teste,q85,C,2,65280,3.042123,3.174536,-0.132413,foto,0
+r1639a65ct_foto,r1639a65ct,Nikon D90,foto,principal,0,teste,q85,C0,0,65280,3.472409,3.816936,-0.344526,foto,0
+r1639a65ct_foto,r1639a65ct,Nikon D90,foto,externo,1,teste,q85,C0,0,65280,3.472409,3.816936,-0.344526,foto,0
+r1639a65ct_dalle2,r1639a65ct,dalle2,ia,principal,0,teste,q85,A,2,65280,3.431483,3.062827,0.368656,ia,0
+r1639a65ct_dalle2,r1639a65ct,dalle2,ia,principal,0,teste,q85,B,0,65280,3.784310,3.905081,-0.120771,foto,0
+r1639a65ct_dalle2,r1639a65ct,dalle2,ia,principal,0,teste,q85,C,2,65280,3.222319,2.981261,0.241057,ia,0
+r1639a65ct_dalle2,r1639a65ct,dalle2,ia,principal,0,teste,q85,C0,0,65280,3.786642,3.905192,-0.118550,foto,0
+r1639a65ct_midjourney_v5,r1639a65ct,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,6.347143,5.585189,0.761954,ia,0
+r1639a65ct_midjourney_v5,r1639a65ct,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,6.415049,5.640760,0.774289,ia,0
+r1639a65ct_midjourney_v5,r1639a65ct,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,6.154761,5.475074,0.679687,ia,0
+r1639a65ct_midjourney_v5,r1639a65ct,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,6.416249,5.640781,0.775467,ia,0
+r16ea6386t_foto,r16ea6386t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.204931,3.519557,-0.314626,foto,0
+r16ea6386t_foto,r16ea6386t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.204931,3.519557,-0.314626,foto,0
+r16ea6386t_foto,r16ea6386t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.582152,3.912114,-0.329961,foto,0
+r16ea6386t_foto,r16ea6386t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.582152,3.912114,-0.329961,foto,0
+r16ea6386t_foto,r16ea6386t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.138223,3.316049,-0.177825,foto,0
+r16ea6386t_foto,r16ea6386t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.138223,3.316049,-0.177825,foto,0
+r16ea6386t_foto,r16ea6386t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.582120,3.912098,-0.329978,foto,0
+r16ea6386t_foto,r16ea6386t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.582120,3.912098,-0.329978,foto,0
+r16ea6386t_dalle2,r16ea6386t,dalle2,ia,principal,0,teste,q85,A,2,65280,7.356777,6.283522,1.073255,ia,0
+r16ea6386t_dalle2,r16ea6386t,dalle2,ia,principal,0,teste,q85,B,0,65280,7.882720,6.511750,1.370969,ia,0
+r16ea6386t_dalle2,r16ea6386t,dalle2,ia,principal,0,teste,q85,C,2,65280,6.926862,6.116535,0.810327,ia,0
+r16ea6386t_dalle2,r16ea6386t,dalle2,ia,principal,0,teste,q85,C0,0,65280,7.884169,6.511792,1.372378,ia,0
+r16ea6386t_midjourney_v5,r16ea6386t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,6.903179,6.006741,0.896438,ia,0
+r16ea6386t_midjourney_v5,r16ea6386t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,7.203174,6.148565,1.054609,ia,0
+r16ea6386t_midjourney_v5,r16ea6386t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,6.590160,5.618820,0.971340,ia,0
+r16ea6386t_midjourney_v5,r16ea6386t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,7.216540,6.148871,1.067669,ia,0
+r170df29ct_foto,r170df29ct,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.345481,2.735090,-0.389609,foto,0
+r170df29ct_foto,r170df29ct,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.345481,2.735090,-0.389609,foto,0
+r170df29ct_foto,r170df29ct,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.720027,3.255943,-0.535916,foto,0
+r170df29ct_foto,r170df29ct,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.720027,3.255943,-0.535916,foto,0
+r170df29ct_foto,r170df29ct,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.221602,2.308795,-0.087192,foto,0
+r170df29ct_foto,r170df29ct,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.221602,2.308795,-0.087192,foto,0
+r170df29ct_foto,r170df29ct,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.719999,3.255926,-0.535927,foto,0
+r170df29ct_foto,r170df29ct,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.719999,3.255926,-0.535927,foto,0
+r170df29ct_sdxl,r170df29ct,sdxl,ia,principal,0,teste,q85,A,2,65280,5.740386,5.194695,0.545691,ia,0
+r170df29ct_sdxl,r170df29ct,sdxl,ia,principal,0,teste,q85,B,0,65280,5.910961,5.338712,0.572249,ia,0
+r170df29ct_sdxl,r170df29ct,sdxl,ia,principal,0,teste,q85,C,2,65280,5.482075,5.069334,0.412741,ia,0
+r170df29ct_sdxl,r170df29ct,sdxl,ia,principal,0,teste,q85,C0,0,65280,5.913032,5.338750,0.574282,ia,0
+r170df29ct_midjourney_v5,r170df29ct,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.929297,7.267702,1.661595,ia,0
+r170df29ct_midjourney_v5,r170df29ct,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,9.327050,7.456885,1.870165,ia,0
+r170df29ct_midjourney_v5,r170df29ct,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,8.509647,6.934905,1.574742,ia,0
+r170df29ct_midjourney_v5,r170df29ct,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,9.342334,7.457553,1.884781,ia,0
+r177fb9f1t_foto,r177fb9f1t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.447282,3.672969,-0.225688,foto,0
+r177fb9f1t_foto,r177fb9f1t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.447282,3.672969,-0.225688,foto,0
+r177fb9f1t_foto,r177fb9f1t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.549133,3.900466,-0.351334,foto,0
+r177fb9f1t_foto,r177fb9f1t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.549133,3.900466,-0.351334,foto,0
+r177fb9f1t_foto,r177fb9f1t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.341782,3.402892,-0.061111,foto,0
+r177fb9f1t_foto,r177fb9f1t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.341782,3.402892,-0.061111,foto,0
+r177fb9f1t_foto,r177fb9f1t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.549100,3.900450,-0.351350,foto,0
+r177fb9f1t_foto,r177fb9f1t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.549100,3.900450,-0.351350,foto,0
+r177fb9f1t_dalle2,r177fb9f1t,dalle2,ia,principal,0,teste,q85,A,2,65280,6.750059,5.894874,0.855185,ia,0
+r177fb9f1t_dalle2,r177fb9f1t,dalle2,ia,principal,0,teste,q85,B,0,65280,7.087575,6.044501,1.043074,ia,0
+r177fb9f1t_dalle2,r177fb9f1t,dalle2,ia,principal,0,teste,q85,C,2,65280,6.389681,5.756495,0.633186,ia,0
+r177fb9f1t_dalle2,r177fb9f1t,dalle2,ia,principal,0,teste,q85,C0,0,65280,7.089554,6.044543,1.045012,ia,0
+r177fb9f1t_midjourney_v5,r177fb9f1t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,5.481620,5.071126,0.410494,ia,0
+r177fb9f1t_midjourney_v5,r177fb9f1t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,5.768127,5.242737,0.525390,ia,0
+r177fb9f1t_midjourney_v5,r177fb9f1t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,5.327899,4.960930,0.366969,ia,0
+r177fb9f1t_midjourney_v5,r177fb9f1t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,5.769482,5.242764,0.526718,ia,0
+r17fe8532t_foto,r17fe8532t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.465948,3.556949,-0.091001,foto,0
+r17fe8532t_foto,r17fe8532t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.465948,3.556949,-0.091001,foto,0
+r17fe8532t_foto,r17fe8532t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.488714,3.862357,-0.373643,foto,0
+r17fe8532t_foto,r17fe8532t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.488714,3.862357,-0.373643,foto,0
+r17fe8532t_foto,r17fe8532t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.326886,3.356645,-0.029758,foto,0
+r17fe8532t_foto,r17fe8532t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.326886,3.356645,-0.029758,foto,0
+r17fe8532t_foto,r17fe8532t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.488681,3.862341,-0.373660,foto,0
+r17fe8532t_foto,r17fe8532t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.488681,3.862341,-0.373660,foto,0
+r17fe8532t_sdxl,r17fe8532t,sdxl,ia,principal,0,teste,q85,A,2,65280,6.515667,5.594124,0.921543,ia,0
+r17fe8532t_sdxl,r17fe8532t,sdxl,ia,principal,0,teste,q85,B,0,65280,6.593241,5.739298,0.853944,ia,0
+r17fe8532t_sdxl,r17fe8532t,sdxl,ia,principal,0,teste,q85,C,2,65280,6.306127,5.393928,0.912198,ia,0
+r17fe8532t_sdxl,r17fe8532t,sdxl,ia,principal,0,teste,q85,C0,0,65280,6.596178,5.739515,0.856664,ia,0
+r17fe8532t_midjourney_v5,r17fe8532t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.577367,6.847122,1.730244,ia,0
+r17fe8532t_midjourney_v5,r17fe8532t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,8.948039,7.177299,1.770741,ia,0
+r17fe8532t_midjourney_v5,r17fe8532t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,8.234902,6.551181,1.683720,ia,0
+r17fe8532t_midjourney_v5,r17fe8532t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,8.956425,7.177399,1.779026,ia,0
+r18798194t_foto,r18798194t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,4.141873,4.164306,-0.022433,foto,0
+r18798194t_foto,r18798194t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,4.141873,4.164306,-0.022433,foto,0
+r18798194t_foto,r18798194t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,4.292580,4.335570,-0.042990,foto,0
+r18798194t_foto,r18798194t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,4.292580,4.335570,-0.042990,foto,0
+r18798194t_foto,r18798194t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.752544,3.886048,-0.133504,foto,0
+r18798194t_foto,r18798194t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.752544,3.886048,-0.133504,foto,0
+r18798194t_foto,r18798194t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,4.292559,4.335556,-0.042996,foto,0
+r18798194t_foto,r18798194t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,4.292559,4.335556,-0.042996,foto,0
+r18798194t_sdxl,r18798194t,sdxl,ia,principal,0,teste,q85,A,2,65280,4.136653,4.074850,0.061803,ia,0
+r18798194t_sdxl,r18798194t,sdxl,ia,principal,0,teste,q85,B,0,65280,4.446284,4.389918,0.056367,ia,0
+r18798194t_sdxl,r18798194t,sdxl,ia,principal,0,teste,q85,C,2,65280,3.962772,3.823366,0.139406,ia,0
+r18798194t_sdxl,r18798194t,sdxl,ia,principal,0,teste,q85,C0,0,65280,4.446645,4.389915,0.056731,ia,0
+r18798194t_midjourney_v5,r18798194t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,2.545767,2.756665,-0.210898,foto,0
+r18798194t_midjourney_v5,r18798194t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,2.895815,3.335806,-0.439991,foto,0
+r18798194t_midjourney_v5,r18798194t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,2.297938,2.261172,0.036766,ia,0
+r18798194t_midjourney_v5,r18798194t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,2.895816,3.335790,-0.439974,foto,0
+r18d866e1t_foto,r18d866e1t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.523795,3.801591,-0.277797,foto,0
+r18d866e1t_foto,r18d866e1t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.523795,3.801591,-0.277797,foto,0
+r18d866e1t_foto,r18d866e1t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.929136,4.122522,-0.193387,foto,0
+r18d866e1t_foto,r18d866e1t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.929136,4.122522,-0.193387,foto,0
+r18d866e1t_foto,r18d866e1t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.388229,3.571038,-0.182809,foto,0
+r18d866e1t_foto,r18d866e1t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.388229,3.571038,-0.182809,foto,0
+r18d866e1t_foto,r18d866e1t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.929107,4.122507,-0.193400,foto,0
+r18d866e1t_foto,r18d866e1t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.929107,4.122507,-0.193400,foto,0
+r18d866e1t_dalle2,r18d866e1t,dalle2,ia,principal,0,teste,q85,A,2,65280,6.901047,5.924858,0.976189,ia,0
+r18d866e1t_dalle2,r18d866e1t,dalle2,ia,principal,0,teste,q85,B,0,65280,7.107561,6.056109,1.051452,ia,0
+r18d866e1t_dalle2,r18d866e1t,dalle2,ia,principal,0,teste,q85,C,2,65280,6.476645,5.746059,0.730586,ia,0
+r18d866e1t_dalle2,r18d866e1t,dalle2,ia,principal,0,teste,q85,C0,0,65280,7.109325,6.056146,1.053179,ia,0
+r18d866e1t_midjourney_v5,r18d866e1t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.194047,6.216324,0.977723,ia,0
+r18d866e1t_midjourney_v5,r18d866e1t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,7.525547,6.301139,1.224407,ia,0
+r18d866e1t_midjourney_v5,r18d866e1t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.081721,6.052799,1.028922,ia,0
+r18d866e1t_midjourney_v5,r18d866e1t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,7.526193,6.301154,1.225039,ia,0
+r1900f7c7t_foto,r1900f7c7t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.018853,2.302948,-0.284095,foto,0
+r1900f7c7t_foto,r1900f7c7t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.018853,2.302948,-0.284095,foto,0
+r1900f7c7t_foto,r1900f7c7t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.283150,2.949925,-0.666775,foto,0
+r1900f7c7t_foto,r1900f7c7t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.283150,2.949925,-0.666775,foto,0
+r1900f7c7t_foto,r1900f7c7t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,1.804057,1.861043,-0.056986,foto,0
+r1900f7c7t_foto,r1900f7c7t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,1.804057,1.861043,-0.056986,foto,0
+r1900f7c7t_foto,r1900f7c7t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.283115,2.949907,-0.666792,foto,0
+r1900f7c7t_foto,r1900f7c7t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.283115,2.949907,-0.666792,foto,0
+r1900f7c7t_sdxl,r1900f7c7t,sdxl,ia,principal,0,teste,q85,A,2,65280,6.106763,5.566576,0.540187,ia,0
+r1900f7c7t_sdxl,r1900f7c7t,sdxl,ia,principal,0,teste,q85,B,0,65280,6.287189,5.559960,0.727229,ia,0
+r1900f7c7t_sdxl,r1900f7c7t,sdxl,ia,principal,0,teste,q85,C,2,65280,5.887254,5.393475,0.493779,ia,0
+r1900f7c7t_sdxl,r1900f7c7t,sdxl,ia,principal,0,teste,q85,C0,0,65280,6.287365,5.559958,0.727407,ia,0
+r1900f7c7t_midjourney_v5,r1900f7c7t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,5.762013,5.139164,0.622849,ia,0
+r1900f7c7t_midjourney_v5,r1900f7c7t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,5.700685,5.193983,0.506701,ia,0
+r1900f7c7t_midjourney_v5,r1900f7c7t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,5.496835,4.930395,0.566440,ia,0
+r1900f7c7t_midjourney_v5,r1900f7c7t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,5.700866,5.193979,0.506888,ia,0
+r19c9183at_foto,r19c9183at,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.454943,2.797018,-0.342075,foto,0
+r19c9183at_foto,r19c9183at,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.454943,2.797018,-0.342075,foto,0
+r19c9183at_foto,r19c9183at,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.652656,3.263272,-0.610616,foto,0
+r19c9183at_foto,r19c9183at,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.652656,3.263272,-0.610616,foto,0
+r19c9183at_foto,r19c9183at,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.344559,2.436637,-0.092078,foto,0
+r19c9183at_foto,r19c9183at,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.344559,2.436637,-0.092078,foto,0
+r19c9183at_foto,r19c9183at,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.652621,3.263255,-0.610634,foto,0
+r19c9183at_foto,r19c9183at,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.652621,3.263255,-0.610634,foto,0
+r19c9183at_dalle2,r19c9183at,dalle2,ia,principal,0,teste,q85,A,2,65280,5.238172,4.962573,0.275598,ia,0
+r19c9183at_dalle2,r19c9183at,dalle2,ia,principal,0,teste,q85,B,0,65280,5.379248,4.998755,0.380493,ia,0
+r19c9183at_dalle2,r19c9183at,dalle2,ia,principal,0,teste,q85,C,2,65280,5.016870,4.735895,0.280975,ia,0
+r19c9183at_dalle2,r19c9183at,dalle2,ia,principal,0,teste,q85,C0,0,65280,5.379242,4.998743,0.380498,ia,0
+r19c9183at_midjourney_v5,r19c9183at,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,3.941071,3.882401,0.058671,ia,0
+r19c9183at_midjourney_v5,r19c9183at,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,4.049851,4.173929,-0.124078,foto,0
+r19c9183at_midjourney_v5,r19c9183at,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,3.694545,3.644458,0.050086,ia,0
+r19c9183at_midjourney_v5,r19c9183at,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,4.049827,4.173914,-0.124087,foto,0
+r1a7bb1d6t_foto,r1a7bb1d6t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.794992,3.108685,-0.313693,foto,0
+r1a7bb1d6t_foto,r1a7bb1d6t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.794992,3.108685,-0.313693,foto,0
+r1a7bb1d6t_foto,r1a7bb1d6t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.052134,3.565549,-0.513415,foto,0
+r1a7bb1d6t_foto,r1a7bb1d6t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.052134,3.565549,-0.513415,foto,0
+r1a7bb1d6t_foto,r1a7bb1d6t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.755449,2.881929,-0.126480,foto,0
+r1a7bb1d6t_foto,r1a7bb1d6t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.755449,2.881929,-0.126480,foto,0
+r1a7bb1d6t_foto,r1a7bb1d6t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.052100,3.565532,-0.513432,foto,0
+r1a7bb1d6t_foto,r1a7bb1d6t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.052100,3.565532,-0.513432,foto,0
+r1a7bb1d6t_dalle2,r1a7bb1d6t,dalle2,ia,principal,0,teste,q85,A,2,65280,5.917577,5.221252,0.696324,ia,0
+r1a7bb1d6t_dalle2,r1a7bb1d6t,dalle2,ia,principal,0,teste,q85,B,0,65280,5.985761,5.388302,0.597460,ia,0
+r1a7bb1d6t_dalle2,r1a7bb1d6t,dalle2,ia,principal,0,teste,q85,C,2,65280,5.560212,4.969463,0.590749,ia,0
+r1a7bb1d6t_dalle2,r1a7bb1d6t,dalle2,ia,principal,0,teste,q85,C0,0,65280,5.986710,5.388320,0.598390,ia,0
+r1a7bb1d6t_midjourney_v5,r1a7bb1d6t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,6.447620,5.621409,0.826211,ia,0
+r1a7bb1d6t_midjourney_v5,r1a7bb1d6t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,6.769508,5.822740,0.946768,ia,0
+r1a7bb1d6t_midjourney_v5,r1a7bb1d6t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,6.316681,5.391458,0.925222,ia,0
+r1a7bb1d6t_midjourney_v5,r1a7bb1d6t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,6.770702,5.822773,0.947929,ia,0
+r1ceba29dt_foto,r1ceba29dt,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,4.284934,4.352249,-0.067316,foto,0
+r1ceba29dt_foto,r1ceba29dt,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,4.284934,4.352249,-0.067316,foto,0
+r1ceba29dt_foto,r1ceba29dt,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,4.609612,4.556980,0.052631,ia,0
+r1ceba29dt_foto,r1ceba29dt,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,4.609612,4.556980,0.052631,ia,0
+r1ceba29dt_foto,r1ceba29dt,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,4.020340,4.134669,-0.114329,foto,0
+r1ceba29dt_foto,r1ceba29dt,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,4.020340,4.134669,-0.114329,foto,0
+r1ceba29dt_foto,r1ceba29dt,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,4.609609,4.556967,0.052642,ia,0
+r1ceba29dt_foto,r1ceba29dt,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,4.609609,4.556967,0.052642,ia,0
+r1ceba29dt_sdxl,r1ceba29dt,sdxl,ia,principal,0,teste,q85,A,2,65280,6.920722,5.835630,1.085091,ia,0
+r1ceba29dt_sdxl,r1ceba29dt,sdxl,ia,principal,0,teste,q85,B,0,65280,7.319411,6.157598,1.161813,ia,0
+r1ceba29dt_sdxl,r1ceba29dt,sdxl,ia,principal,0,teste,q85,C,2,65280,6.623916,5.607049,1.016867,ia,0
+r1ceba29dt_sdxl,r1ceba29dt,sdxl,ia,principal,0,teste,q85,C0,0,65280,7.320516,6.157629,1.162887,ia,0
+r1ceba29dt_midjourney_v5,r1ceba29dt,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.803981,6.970141,1.833840,ia,0
+r1ceba29dt_midjourney_v5,r1ceba29dt,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,9.014556,7.205694,1.808862,ia,0
+r1ceba29dt_midjourney_v5,r1ceba29dt,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,8.302305,6.768865,1.533440,ia,0
+r1ceba29dt_midjourney_v5,r1ceba29dt,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,9.015925,7.205744,1.810181,ia,0
+r1d4377f7t_foto,r1d4377f7t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.021266,2.411688,-0.390422,foto,0
+r1d4377f7t_foto,r1d4377f7t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.021266,2.411688,-0.390422,foto,0
+r1d4377f7t_foto,r1d4377f7t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,2.350422,3.009425,-0.659003,foto,0
+r1d4377f7t_foto,r1d4377f7t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,2.350422,3.009425,-0.659003,foto,0
+r1d4377f7t_foto,r1d4377f7t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,1.910785,1.977413,-0.066629,foto,0
+r1d4377f7t_foto,r1d4377f7t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,1.910785,1.977413,-0.066629,foto,0
+r1d4377f7t_foto,r1d4377f7t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,2.350388,3.009407,-0.659020,foto,0
+r1d4377f7t_foto,r1d4377f7t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,2.350388,3.009407,-0.659020,foto,0
+r1d4377f7t_sdxl,r1d4377f7t,sdxl,ia,principal,0,teste,q85,A,2,65280,2.539191,2.564321,-0.025131,foto,0
+r1d4377f7t_sdxl,r1d4377f7t,sdxl,ia,principal,0,teste,q85,B,0,65280,2.870004,3.310983,-0.440979,foto,0
+r1d4377f7t_sdxl,r1d4377f7t,sdxl,ia,principal,0,teste,q85,C,2,65280,2.345978,2.274887,0.071091,ia,0
+r1d4377f7t_sdxl,r1d4377f7t,sdxl,ia,principal,0,teste,q85,C0,0,65280,2.870211,3.310971,-0.440761,foto,0
+r1d4377f7t_midjourney_v5,r1d4377f7t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,5.413050,4.956065,0.456986,ia,0
+r1d4377f7t_midjourney_v5,r1d4377f7t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,5.494223,5.062188,0.432035,ia,0
+r1d4377f7t_midjourney_v5,r1d4377f7t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,5.185502,4.746854,0.438648,ia,0
+r1d4377f7t_midjourney_v5,r1d4377f7t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,5.494861,5.062194,0.432666,ia,0
+r1d99d1f3t_foto,r1d99d1f3t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.043897,2.993434,0.050463,ia,0
+r1d99d1f3t_foto,r1d99d1f3t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.043897,2.993434,0.050463,ia,0
+r1d99d1f3t_foto,r1d99d1f3t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.385134,3.688086,-0.302952,foto,0
+r1d99d1f3t_foto,r1d99d1f3t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.385134,3.688086,-0.302952,foto,0
+r1d99d1f3t_foto,r1d99d1f3t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.758727,2.856972,-0.098246,foto,0
+r1d99d1f3t_foto,r1d99d1f3t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.758727,2.856972,-0.098246,foto,0
+r1d99d1f3t_foto,r1d99d1f3t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.385162,3.688074,-0.302912,foto,0
+r1d99d1f3t_foto,r1d99d1f3t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.385162,3.688074,-0.302912,foto,0
+r1d99d1f3t_sdxl,r1d99d1f3t,sdxl,ia,principal,0,teste,q85,A,2,65280,5.195915,4.753390,0.442525,ia,0
+r1d99d1f3t_sdxl,r1d99d1f3t,sdxl,ia,principal,0,teste,q85,B,0,65280,5.499905,5.033903,0.466002,ia,0
+r1d99d1f3t_sdxl,r1d99d1f3t,sdxl,ia,principal,0,teste,q85,C,2,65280,5.009636,4.603879,0.405757,ia,0
+r1d99d1f3t_sdxl,r1d99d1f3t,sdxl,ia,principal,0,teste,q85,C0,0,65280,5.500645,5.033911,0.466734,ia,0
+r1d99d1f3t_midjourney_v5,r1d99d1f3t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,3.638250,2.961182,0.677068,ia,0
+r1d99d1f3t_midjourney_v5,r1d99d1f3t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,4.164874,4.058346,0.106527,ia,0
+r1d99d1f3t_midjourney_v5,r1d99d1f3t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,3.316219,2.747873,0.568346,ia,0
+r1d99d1f3t_midjourney_v5,r1d99d1f3t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,4.165708,4.058359,0.107348,ia,0
+r1e14f45ct_foto,r1e14f45ct,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.664457,3.858875,-0.194419,foto,0
+r1e14f45ct_foto,r1e14f45ct,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.664457,3.858875,-0.194419,foto,0
+r1e14f45ct_foto,r1e14f45ct,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.953829,4.145367,-0.191538,foto,0
+r1e14f45ct_foto,r1e14f45ct,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.953829,4.145367,-0.191538,foto,0
+r1e14f45ct_foto,r1e14f45ct,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.539088,3.660829,-0.121742,foto,0
+r1e14f45ct_foto,r1e14f45ct,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.539088,3.660829,-0.121742,foto,0
+r1e14f45ct_foto,r1e14f45ct,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.953799,4.145351,-0.191552,foto,0
+r1e14f45ct_foto,r1e14f45ct,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.953799,4.145351,-0.191552,foto,0
+r1e14f45ct_sdxl,r1e14f45ct,sdxl,ia,principal,0,teste,q85,A,2,65280,6.481736,5.628991,0.852745,ia,0
+r1e14f45ct_sdxl,r1e14f45ct,sdxl,ia,principal,0,teste,q85,B,0,65280,6.610273,5.763182,0.847091,ia,0
+r1e14f45ct_sdxl,r1e14f45ct,sdxl,ia,principal,0,teste,q85,C,2,65280,6.331985,5.508162,0.823822,ia,0
+r1e14f45ct_sdxl,r1e14f45ct,sdxl,ia,principal,0,teste,q85,C0,0,65280,6.612682,5.763228,0.849454,ia,0
+r1e14f45ct_midjourney_v5,r1e14f45ct,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,6.798841,5.843108,0.955733,ia,0
+r1e14f45ct_midjourney_v5,r1e14f45ct,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,6.999402,6.001881,0.997521,ia,0
+r1e14f45ct_midjourney_v5,r1e14f45ct,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,6.639775,5.737253,0.902521,ia,0
+r1e14f45ct_midjourney_v5,r1e14f45ct,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,7.003993,6.002115,1.001878,ia,0
+r1e3b4cdft_foto,r1e3b4cdft,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,2.998611,3.404613,-0.406001,foto,0
+r1e3b4cdft_foto,r1e3b4cdft,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,2.998611,3.404613,-0.406001,foto,0
+r1e3b4cdft_foto,r1e3b4cdft,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,3.454093,3.835276,-0.381184,foto,0
+r1e3b4cdft_foto,r1e3b4cdft,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,3.454093,3.835276,-0.381184,foto,0
+r1e3b4cdft_foto,r1e3b4cdft,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,2.966152,3.175894,-0.209742,foto,0
+r1e3b4cdft_foto,r1e3b4cdft,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,2.966152,3.175894,-0.209742,foto,0
+r1e3b4cdft_foto,r1e3b4cdft,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,3.454060,3.835260,-0.381200,foto,0
+r1e3b4cdft_foto,r1e3b4cdft,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,3.454060,3.835260,-0.381200,foto,0
+r1e3b4cdft_sdxl,r1e3b4cdft,sdxl,ia,principal,0,teste,q85,A,2,65280,5.176698,4.871314,0.305384,ia,0
+r1e3b4cdft_sdxl,r1e3b4cdft,sdxl,ia,principal,0,teste,q85,B,0,65280,5.256094,4.920901,0.335193,ia,0
+r1e3b4cdft_sdxl,r1e3b4cdft,sdxl,ia,principal,0,teste,q85,C,2,65280,4.971701,4.647941,0.323760,ia,0
+r1e3b4cdft_sdxl,r1e3b4cdft,sdxl,ia,principal,0,teste,q85,C0,0,65280,5.256293,4.920893,0.335400,ia,0
+r1e3b4cdft_midjourney_v5,r1e3b4cdft,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,7.839718,6.601131,1.238587,ia,0
+r1e3b4cdft_midjourney_v5,r1e3b4cdft,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,8.302246,6.774125,1.528121,ia,0
+r1e3b4cdft_midjourney_v5,r1e3b4cdft,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,7.660983,6.463250,1.197733,ia,0
+r1e3b4cdft_midjourney_v5,r1e3b4cdft,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,8.303756,6.774165,1.529591,ia,0
+r1e8e493ct_foto,r1e8e493ct,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,4.198207,4.309862,-0.111655,foto,0
+r1e8e493ct_foto,r1e8e493ct,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,4.198207,4.309862,-0.111655,foto,0
+r1e8e493ct_foto,r1e8e493ct,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,4.467519,4.470588,-0.003069,foto,0
+r1e8e493ct_foto,r1e8e493ct,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,4.467519,4.470588,-0.003069,foto,0
+r1e8e493ct_foto,r1e8e493ct,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.903561,4.074732,-0.171171,foto,0
+r1e8e493ct_foto,r1e8e493ct,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.903561,4.074732,-0.171171,foto,0
+r1e8e493ct_foto,r1e8e493ct,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,4.467493,4.470573,-0.003080,foto,0
+r1e8e493ct_foto,r1e8e493ct,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,4.467493,4.470573,-0.003080,foto,0
+r1e8e493ct_sdxl,r1e8e493ct,sdxl,ia,principal,0,teste,q85,A,2,65280,4.671457,4.256965,0.414492,ia,0
+r1e8e493ct_sdxl,r1e8e493ct,sdxl,ia,principal,0,teste,q85,B,0,65280,5.061734,4.748411,0.313323,ia,0
+r1e8e493ct_sdxl,r1e8e493ct,sdxl,ia,principal,0,teste,q85,C,2,65280,4.463164,4.118428,0.344736,ia,0
+r1e8e493ct_sdxl,r1e8e493ct,sdxl,ia,principal,0,teste,q85,C0,0,65280,5.064567,4.748543,0.316024,ia,0
+r1e8e493ct_midjourney_v5,r1e8e493ct,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,6.427245,5.653305,0.773941,ia,0
+r1e8e493ct_midjourney_v5,r1e8e493ct,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,6.486211,5.687932,0.798280,ia,0
+r1e8e493ct_midjourney_v5,r1e8e493ct,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,6.112201,5.408299,0.703902,ia,0
+r1e8e493ct_midjourney_v5,r1e8e493ct,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,6.488043,5.688020,0.800023,ia,0
+r1ebee709t_foto,r1ebee709t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.869622,4.110275,-0.240652,foto,0
+r1ebee709t_foto,r1ebee709t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.869622,4.110275,-0.240652,foto,0
+r1ebee709t_foto,r1ebee709t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,4.219777,4.320738,-0.100961,foto,0
+r1ebee709t_foto,r1ebee709t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,4.219777,4.320738,-0.100961,foto,0
+r1ebee709t_foto,r1ebee709t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.653664,3.846586,-0.192923,foto,0
+r1ebee709t_foto,r1ebee709t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.653664,3.846586,-0.192923,foto,0
+r1ebee709t_foto,r1ebee709t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,4.219748,4.320723,-0.100975,foto,0
+r1ebee709t_foto,r1ebee709t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,4.219748,4.320723,-0.100975,foto,0
+r1ebee709t_sdxl,r1ebee709t,sdxl,ia,principal,0,teste,q85,A,2,65280,5.196459,4.752377,0.444082,ia,0
+r1ebee709t_sdxl,r1ebee709t,sdxl,ia,principal,0,teste,q85,B,0,65280,5.343932,4.962334,0.381598,ia,0
+r1ebee709t_sdxl,r1ebee709t,sdxl,ia,principal,0,teste,q85,C,2,65280,4.953928,4.563503,0.390425,ia,0
+r1ebee709t_sdxl,r1ebee709t,sdxl,ia,principal,0,teste,q85,C0,0,65280,5.344268,4.962333,0.381935,ia,0
+r1ebee709t_midjourney_v5,r1ebee709t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,5.655556,4.914473,0.741083,ia,0
+r1ebee709t_midjourney_v5,r1ebee709t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,6.006067,5.371346,0.634721,ia,0
+r1ebee709t_midjourney_v5,r1ebee709t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,5.536169,4.661099,0.875070,ia,0
+r1ebee709t_midjourney_v5,r1ebee709t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,6.018786,5.371598,0.647187,ia,0
+r1f4a44a7t_foto,r1f4a44a7t,Nikon D7000,foto,principal,0,teste,q85,A,2,65280,3.719542,4.021291,-0.301750,foto,0
+r1f4a44a7t_foto,r1f4a44a7t,Nikon D7000,foto,externo,1,teste,q85,A,2,65280,3.719542,4.021291,-0.301750,foto,0
+r1f4a44a7t_foto,r1f4a44a7t,Nikon D7000,foto,principal,0,teste,q85,B,0,65280,4.172493,4.292673,-0.120180,foto,0
+r1f4a44a7t_foto,r1f4a44a7t,Nikon D7000,foto,externo,1,teste,q85,B,0,65280,4.172493,4.292673,-0.120180,foto,0
+r1f4a44a7t_foto,r1f4a44a7t,Nikon D7000,foto,principal,0,teste,q85,C,2,65280,3.543343,3.784372,-0.241029,foto,0
+r1f4a44a7t_foto,r1f4a44a7t,Nikon D7000,foto,externo,1,teste,q85,C,2,65280,3.543343,3.784372,-0.241029,foto,0
+r1f4a44a7t_foto,r1f4a44a7t,Nikon D7000,foto,principal,0,teste,q85,C0,0,65280,4.172464,4.292658,-0.120194,foto,0
+r1f4a44a7t_foto,r1f4a44a7t,Nikon D7000,foto,externo,1,teste,q85,C0,0,65280,4.172464,4.292658,-0.120194,foto,0
+r1f4a44a7t_dalle2,r1f4a44a7t,dalle2,ia,principal,0,teste,q85,A,2,65280,7.801322,6.557746,1.243576,ia,0
+r1f4a44a7t_dalle2,r1f4a44a7t,dalle2,ia,principal,0,teste,q85,B,0,65280,8.232471,6.736269,1.496202,ia,0
+r1f4a44a7t_dalle2,r1f4a44a7t,dalle2,ia,principal,0,teste,q85,C,2,65280,7.407122,6.374022,1.033100,ia,0
+r1f4a44a7t_dalle2,r1f4a44a7t,dalle2,ia,principal,0,teste,q85,C0,0,65280,8.233509,6.736301,1.497207,ia,0
+r1f4a44a7t_midjourney_v5,r1f4a44a7t,midjourney_v5,ia,externo,0,teste,q85,A,2,65280,8.553240,6.976644,1.576596,ia,0
+r1f4a44a7t_midjourney_v5,r1f4a44a7t,midjourney_v5,ia,externo,0,teste,q85,B,0,65280,9.064476,7.244557,1.819919,ia,0
+r1f4a44a7t_midjourney_v5,r1f4a44a7t,midjourney_v5,ia,externo,0,teste,q85,C,2,65280,8.298274,6.825564,1.472710,ia,0
+r1f4a44a7t_midjourney_v5,r1f4a44a7t,midjourney_v5,ia,externo,0,teste,q85,C0,0,65280,9.068545,7.244663,1.823881,ia,0

@@ -25,6 +25,7 @@ SEMENTE = 42
 N_PILOTO = 20                                   # cenas de desenvolvimento, separadas das 300
 PARTICOES = {"treino": 180, "validacao": 60, "teste": 60}
 LADO_MINIMO = 256
+JANELA_SEQUENCIA_MIN = 2        # fotos da mesma câmera a ≤ 2 min uma da outra = mesma sequência
 
 # Geradores (chave interna -> nomes de pasta aceitos, comparados sem
 # maiúsculas, espaços, hífens, pontos e sublinhados).
@@ -43,3 +44,15 @@ SUBAMOSTRAGEM_JPEG = 2          # Pillow: 0=4:4:4, 1=4:2:2, 2=4:2:0
 
 # Revelação RAW (rawpy/LibRaw): balanço da câmera, sem brilho automático, sRGB 8 bits.
 RAW_PARAMS = dict(use_camera_wb=True, no_auto_bright=True, output_bps=8)
+
+# Controle de escala (plano de melhorias, item 1). "nativa": recorte da foto revelada em
+# resolução original. "reduzida": antes do recorte, a foto é reduzida (LANCZOS) até o lado
+# menor ficar igual ao da imagem sintética da mesma cena (gerador conhecido).
+ESCALAS_FOTOS = ["nativa", "reduzida"]
+
+
+def caminhos_derivados(escala: str = "nativa") -> tuple[Path, Path]:
+    """(pasta, csv) dos derivados de cada escala das fotos."""
+    if escala == "nativa":
+        return DERIVADOS, DERIVADOS_CSV
+    return DATA / f"derivados_{escala}", DATA / f"derivados_{escala}.csv"

@@ -3,18 +3,21 @@
 
     python src/avaliar.py                          # resultados/principal
     python src/avaliar.py resultados/piloto
+    python src/avaliar.py resultados/principal_reduzida   # controle de escala
 
 Classe positiva: IA. Falso positivo = foto classificada como IA.
 Saídas na mesma pasta dos escores:
     metricas.csv / metricas.md    matriz de confusão, sensibilidade, especificidade,
                                   acurácia balanceada (IC 95%), ROC-AUC, empates
     comparacoes.csv               C−A, C−B, C−C0 por condição e Q70−ref por método, pareadas por cena
+    erros_por_fonte.csv           taxa de erro por câmera e por gerador (onde os erros se concentram)
     fig1_exemplo.png, fig2_robustez.png, fig3_margens_<método>.png
 """
 from __future__ import annotations
 
 import argparse
 import csv
+import json
 from collections import defaultdict
 from pathlib import Path
 
@@ -96,7 +99,12 @@ class Bootstrap:
 
 
 # =============================================================================
-def avaliar(pasta: Path, derivados_csv=config.DERIVADOS_CSV, figuras=True):
+def avaliar(pasta: Path, derivados_csv=None, figuras=True):
+    if derivados_csv is None:    # mesmos derivados que o experimento usou (escala das fotos)
+        execucao = pasta / "execucao.json"
+        escala = json.loads(execucao.read_text(encoding="utf-8")).get("escala_fotos", "nativa") \
+            if execucao.exists() else "nativa"
+        derivados_csv = config.caminhos_derivados(escala)[1]
     linhas = ler(pasta / "escores.csv")
     metodos = [m for m in ROTULO_MET if any(r["metodo"] == m for r in linhas)]
     cenarios = [c for c in ROTULO_CEN if any(r["cenario"] == c for r in linhas)]
@@ -135,10 +143,13 @@ def avaliar(pasta: Path, derivados_csv=config.DERIVADOS_CSV, figuras=True):
         for m in metodos:
             comparar(f"Q70-ref ({m})", ("q70", m), ("ref", m))
 
+    fonte_rows = erros_por_fonte(linhas)
     _csv(pasta / "metricas.csv", met_rows)
     _csv(pasta / "comparacoes.csv", comp_rows)
-    (pasta / "metricas.md").write_text(_markdown(met_rows, comp_rows), encoding="utf-8")
-    print(_markdown(met_rows, comp_rows))
+    _csv(pasta / "erros_por_fonte.csv", fonte_rows)
+    md = _markdown(met_rows, comp_rows) + _markdown_fontes(fonte_rows)
+    (pasta / "metricas.md").write_text(md, encoding="utf-8")
+    print(md)
 
     if figuras:
         fig_robustez(pasta, met_rows, cenarios, metodos, conds)
@@ -147,6 +158,40 @@ def avaliar(pasta: Path, derivados_csv=config.DERIVADOS_CSV, figuras=True):
         if derivados_csv.exists():
             fig_exemplo(pasta, linhas, derivados_csv)
     return met_rows, comp_rows
+
+
+def erros_por_fonte(linhas):
+    """Taxa de erro por fonte (câmera ou gerador). Fotos reutilizadas no
+    cenário externo não são contadas duas vezes."""
+    g = defaultdict(lambda: [0, 0])
+    for r in linhas:
+        if r["classe"] == "foto" and r["cenario"] == "externo":
+            continue
+        k = (r["qualidade"], r["metodo"], r["classe"], r["fonte"])
+        g[k][0] += 1
+        g[k][1] += r["decisao"] != r["classe"]
+    return [dict(qualidade=q, metodo=m, classe=c, fonte=f, n=n, erros=e, taxa_erro=e / n)
+            for (q, m, c, f), (n, e) in sorted(g.items(), key=lambda kv: (CONDICOES.index(kv[0][0])
+                                                                          if kv[0][0] in CONDICOES else 9, kv[0][1:]))]
+
+
+def _markdown_fontes(rows, metodo="C"):
+    rows = [r for r in rows if r["metodo"] == metodo]
+    if not rows:
+        return ""
+    fontes = list(dict.fromkeys((r["classe"], r["fonte"]) for r in rows))
+    conds = list(dict.fromkeys(r["qualidade"] for r in rows))
+    idx = {(r["qualidade"], r["classe"], r["fonte"]): r for r in rows}
+    out = [f"\n### Erros por fonte — método {metodo}\n",
+           "| Fonte | Classe | " + " | ".join(ROTULO_COND.get(c, c) for c in conds) + " |",
+           "|---|---|" + "---|" * len(conds)]
+    for c, f in fontes:
+        cel = []
+        for q in conds:
+            r = idx.get((q, c, f))
+            cel.append(f"{r['erros']}/{r['n']}" if r else "—")
+        out.append(f"| {f} | {c} | " + " | ".join(cel) + " |")
+    return "\n".join(out) + "\n"
 
 
 def _csv(p, rows):
