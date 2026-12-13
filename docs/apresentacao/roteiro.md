@@ -34,7 +34,7 @@ Exemplos do **teste** (cenas que o modelo nunca viu), conferidos contra `resulta
 Comandos para o PowerShell, a partir da raiz do projeto:
 
 ```powershell
-$S = "data/raw/synthbuster"
+$S = "data/raw/synthbuster/synthbuster"
 python src/classificar.py data/raw/raise/nef/r102b4aa4t.NEF "$S/midjourney-v5/r05d35656t.png" "$S/stable-diffusion-xl/r088dcebft.png" data/derivados/q70/r088dcebft_sdxl.jpg --metodos C
 ```
 
@@ -45,10 +45,9 @@ python src/classificar.py data/raw/raise/nef/r102b4aa4t.NEF "$S/midjourney-v5/r0
 | `r088dcebft.png` | SDXL do teste | +0,453 → IA |
 | `r088dcebft_sdxl.jpg` | a mesma imagem em JPEG Q70 | −0,023 → fotografia (o JPEG empurra para o lado das fotos) |
 
-Os valores da tabela são os do experimento (`escores.csv`). O `classificar.py` treina os modelos
-com as fotos de treino que existem na máquina; se faltar algum NEF, os valores de d mudam um
-pouco, mas as decisões são as mesmas. Na máquina com 106 das 180 fotos de treino saiu
-−0,375 / +1,899 / +0,483 / −0,009.
+Os valores da tabela são os do experimento (`escores.csv`) e saem iguais ao vivo quando a máquina
+tem todos os NEF e derivados (`python src/preparar.py auditar` sem problemas). O `classificar.py`
+treina com as fotos de treino que existirem: se faltar algum NEF, os valores de d mudam um pouco.
 
 Depois, as imagens "quaisquer" (do público ou suas):
 
