@@ -22,7 +22,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-RAIZ = Path(__file__).resolve().parents[1]
+RAIZ = Path.cwd()          # rode a partir da raiz do repositório
 CENARIOS = {"principal": "Geradores conhecidos (SDXL, DALL·E 2)", "externo": "Gerador reservado (Midjourney v5)"}
 CONDICOES = {"ref": "Referência", "q95": "Q95", "q85": "Q85", "q70": "Q70"}
 
