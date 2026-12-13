@@ -10,8 +10,9 @@ O protocolo completo está em [`docs/Projeto_PPM_Imagens_e_JPEG.pdf`](docs/Proje
 | Documento | Conteúdo |
 |---|---|
 | [`docs/Projeto_PPM_Imagens_e_JPEG.pdf`](docs/Projeto_PPM_Imagens_e_JPEG.pdf) | protocolo experimental |
-| [`docs/plano_melhorias.md`](docs/plano_melhorias.md) | **melhorias propostas ao protocolo, a fazer** (controle de escala, amostra maior, ...) |
-| [`docs/relatorio/relatorio.md`](docs/relatorio/relatorio.md) | relatório (rascunho: métodos escritos, resultados marcados com ⟨preencher⟩) |
+| [`docs/plano_melhorias.md`](docs/plano_melhorias.md) | melhorias ao protocolo: controle de escala (feito, com resultado), roteiro da amostra maior, ... |
+| [`docs/relatorio/relatorio.md`](docs/relatorio/relatorio.md) | relatório completo com os resultados da amostra 180/60/60 (revisar antes de entregar) |
+| [`docs/apresentacao/roteiro.md`](docs/apresentacao/roteiro.md) | roteiro da apresentação de 10 min, figuras e demonstração ao vivo |
 | [`docs/ppm-c.docx`](docs/ppm-c.docx) | como o PPM-C do projeto anterior foi reaproveitado |
 
 ## Ideia em uma linha
@@ -226,8 +227,23 @@ python src/avaliar.py resultados/principal_reduzida
 | `fig2_robustez.png` | acurácia balanceada por condição, uma curva por método |
 | `fig3_margens_<método>.png` | distribuição das margens por origem e qualidade |
 
+### Classificar uma imagem qualquer
+
+Depois do experimento, o `classificar.py` treina os pares de modelos (alguns segundos) e aplica a
+mesma regra a imagens avulsas: recorte central de 256 × 256, d = h_foto − h_IA.
+
+```bash
+python src/classificar.py foto.jpg imagem_ia.png               # modelos da escala nativa
+python src/classificar.py --escala-fotos reduzida foto.jpg     # modelos do controle de escala
+python src/classificar.py --pasta minhas_imagens/
+```
+
+Os modelos só viram três câmeras Nikon e dois geradores: fora dessas fontes, é uma demonstração.
+
+### Amostra e resultados
+
 O sorteio usa a semente 42 e só considera cenas que têm imagem legível de pelo menos 256 × 256 nos
-três geradores usados. O piloto (20 cenas) é separado das 300 do experimento. Em cada partição,
+três geradores usados, excluindo as 6 fotos que o RAISE-1k repete com IDs diferentes. O piloto (20 cenas) é separado das 300 do experimento. Em cada partição,
 metade das cenas recebe a imagem do SDXL e metade a do DALL·E 2; as cenas de teste e de piloto
 também recebem a do Midjourney v5 (cenário `externo`).
 
@@ -235,7 +251,10 @@ também recebem a do Midjourney v5 (cenário `externo`).
 
 - Semente **42** no sorteio das partições; manifesto salvo e versionado.
 - Partição por **cena**: nenhuma cena aparece em duas partições.
-- Registre a versão das dependências, a configuração de revelação RAW e a do codificador JPEG.
+- Versões, revelação RAW e codificador JPEG ficam em `data/derivados/parametros.json` (rawpy 0.27.1,
+  LibRaw 0.22.1, Pillow 12.3.0, libjpeg 6.2 na rodada do relatório).
+- Os resultados do relatório estão versionados em `resultados/` (`principal`, `principal_reduzida`,
+  `treino_q85`, `piloto`), junto com `data/manifesto.csv`, `data/exclusoes.csv` e as auditorias.
 
 ## Referências
 
