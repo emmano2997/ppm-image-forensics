@@ -12,6 +12,10 @@ de um commit/branch do git sem trocar de branch:
 Lê metricas.csv, comparacoes.csv e execucao.json de cada versão. Mostra acurácia balanceada
 (IC 95%), ROC-AUC e a largura do IC por método e condição, as comparações pareadas por cena
 e a diferença de cada versão para a primeira.
+
+Com --pareado, compara cada versão com a primeira por bootstrap pareado por cena (o mesmo do
+avaliar.py: 2.000 réplicas, semente 42). Só vale quando as versões testam exatamente as mesmas
+cenas (ex.: 1 recorte × 4 recortes na mesma amostra); o script confere e recusa se não for o caso.
 """
 from __future__ import annotations
 
@@ -21,6 +25,8 @@ import json
 import subprocess
 import sys
 from pathlib import Path
+
+import numpy as np
 
 RAIZ = Path.cwd()          # rode a partir da raiz do repositório
 CENARIOS = {"principal": "Geradores conhecidos (SDXL, DALL·E 2)", "externo": "Gerador reservado (Midjourney v5)"}
@@ -43,6 +49,7 @@ def carregar(origem: str) -> dict:
     comp = ler(origem, "comparacoes.csv")
     exe = ler(origem, "execucao.json")
     return dict(
+        origem=origem,
         met={(r["cenario"], r["qualidade"], r["metodo"]): r for r in csv.DictReader(io.StringIO(met))},
         comp={(r["cenario"], r["comparacao"]): r for r in csv.DictReader(io.StringIO(comp))} if comp else {},
         exe=json.loads(exe) if exe else {},
@@ -57,7 +64,52 @@ def pp(x) -> str:
     return f"{100 * float(x):+.1f}".replace(".", ",")
 
 
+def pareado(versoes) -> list[str]:
+    """Diferença de acurácia balanceada (versão − primeira) por bootstrap pareado por cena."""
+    sys.path.insert(0, str(RAIZ / "src"))
+    import avaliar
+    esc = []
+    for i, (_, v) in enumerate(versoes):
+        txt = ler(v["origem"], "escores.csv")
+        if txt is None:
+            sys.exit(f"escores.csv não encontrado em {v['origem']}")
+        esc.append(list(csv.DictReader(io.StringIO(txt))))
+    chaves = [{(r["id_imagem"], r["cenario"]) for r in e if r["qualidade"] == "ref" and r["metodo"] == "C"}
+              for e in esc]
+    if any(c != chaves[0] for c in chaves[1:]):
+        return ["## Comparação pareada entre versões\n",
+                "Não se aplica: as versões não testam as mesmas imagens (comparar só pelos intervalos).\n"]
+    rot = [r for r, _ in versoes]
+    out = ["## Comparação pareada entre versões\n",
+           f"Diferença de acurácia balanceada em p.p. em relação a **{rot[0]}**, com IC 95% por bootstrap "
+           "pareado por cena (mesmas cenas e imagens de teste); ✓ = intervalo sem zero.\n"]
+    for cen, nome_cen in CENARIOS.items():
+        linhas = [{**r, "metodo": f"{i}|{r['metodo']}"} for i, e in enumerate(esc) for r in e
+                  if r["cenario"] == cen]
+        bs = avaliar.Bootstrap(linhas)
+        out.append(f"**{nome_cen}**\n")
+        out.append("| Condição | Método | " + " | ".join(rot[1:]) + " |")
+        out.append("|---|---|" + "---|" * (len(rot) - 1))
+        for q, nome_q in CONDICOES.items():
+            for m in ("A", "B", "C"):
+                cel = []
+                for i in range(1, len(versoes)):
+                    da, db = bs.dist.get((q, f"{i}|{m}")), bs.dist.get((q, f"0|{m}"))
+                    if da is None or db is None:
+                        cel.append("—")
+                        continue
+                    sub = lambda k: [r for r in linhas if r["qualidade"] == q and r["metodo"] == f"{k}|{m}"]
+                    d = avaliar.bal(**avaliar.contagens(sub(i))) - avaliar.bal(**avaliar.contagens(sub(0)))
+                    lo, hi = np.nanpercentile(da - db, [2.5, 97.5])
+                    cel.append(f"{pp(d)} ({pp(lo)} a {pp(hi)})" + (" ✓" if lo > 0 or hi < 0 else ""))
+                out.append(f"| {nome_q} | {m} | " + " | ".join(cel) + " |")
+        out.append("")
+    return out
+
+
 def main(args: list[str]) -> None:
+    com_pareado = "--pareado" in args
+    args = [a for a in args if a != "--pareado"]
     if not args:
         sys.exit(__doc__)
     versoes = [(a.split("=", 1)[0], carregar(a.split("=", 1)[1])) for a in args]
@@ -131,6 +183,9 @@ def main(args: list[str]) -> None:
                  if c == cen and m in ("A", "B", "C")]
             cel.append(f"{100 * sum(w) / len(w):.1f}".replace(".", ",") if w else "—")
         out.append(f"| {nome_cen} | " + " | ".join(cel) + " |")
+    if com_pareado and len(versoes) > 1:
+        out.append("")
+        out += pareado(versoes)
     print("\n".join(out))
 
 
