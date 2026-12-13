@@ -205,6 +205,17 @@ python src/experimento.py --treino q85   # extensão: diagnóstico de queda fort
 python src/avaliar.py resultados/treino_q85
 ```
 
+Controle de escala ([`docs/plano_melhorias.md`](docs/plano_melhorias.md), item 1): as fotos são
+reduzidas até o lado menor da imagem sintética da mesma cena antes do recorte, e o experimento
+roda de novo sobre esses derivados (as sintéticas não mudam).
+
+```bash
+python src/preparar.py derivados --escala-fotos reduzida   # data/derivados_reduzida/
+python src/preparar.py auditar --escala-fotos reduzida     # data/auditoria_reduzida.txt
+python src/experimento.py --escala-fotos reduzida          # resultados/principal_reduzida
+python src/avaliar.py resultados/principal_reduzida
+```
+
 | Saída | Conteúdo |
 |---|---|
 | `escores.csv` | uma linha por imagem × método × condição × cenário: `h_foto`, `h_IA`, margem, decisão |

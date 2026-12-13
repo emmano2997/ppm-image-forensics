@@ -4,6 +4,7 @@
     python src/experimento.py                   # experimento principal (treino na referência)
     python src/experimento.py --piloto          # 20 cenas de piloto: 10 treino / 5 validação / 5 teste
     python src/experimento.py --treino q85      # diagnóstico: treina, valida e testa em Q85
+    python src/experimento.py --escala-fotos reduzida   # controle de escala (fotos reduzidas)
 
 Métodos (mesmas cenas, condições e regra de decisão para todos):
     A   PPM de pixels (tons de cinza)          K escolhido na validação
@@ -155,10 +156,11 @@ def acuracia_balanceada(y_true: list[str], y_pred: list[str]) -> float:
 # =============================================================================
 # Experimento
 # =============================================================================
-def executar(derivados_csv=config.DERIVADOS_CSV, saida=None, piloto=False, cond_treino="ref",
-             metodos=("A", "B", "C", "C0")):
-    saida = Path(saida or (config.RAIZ / "resultados" /
-                           ("piloto" if piloto else "principal" if cond_treino == "ref" else f"treino_{cond_treino}")))
+def executar(derivados_csv=None, saida=None, piloto=False, cond_treino="ref",
+             metodos=("A", "B", "C", "C0"), escala="nativa"):
+    derivados_csv = derivados_csv or config.caminhos_derivados(escala)[1]
+    nome = "piloto" if piloto else "principal" if cond_treino == "ref" else f"treino_{cond_treino}"
+    saida = Path(saida or (config.RAIZ / "resultados" / (nome if escala == "nativa" else f"{nome}_{escala}")))
     saida.mkdir(parents=True, exist_ok=True)
     linhas = carregar_tabela(derivados_csv)
     if piloto:
@@ -223,7 +225,7 @@ def executar(derivados_csv=config.DERIVADOS_CSV, saida=None, piloto=False, cond_
 
     _escrever(saida / "escores.csv", linhas_out)
     _escrever(saida / "validacao.csv", linhas_val)
-    info = dict(modo="piloto" if piloto else "principal", condicao_treino=cond_treino,
+    info = dict(modo="piloto" if piloto else "principal", condicao_treino=cond_treino, escala_fotos=escala,
                 K_escolhido=escolhido, acuracia_validacao=acc_val, tempos=tempos,
                 teste_segundos=round(t_teste, 1), n_treino=len(treino), n_validacao=len(valid),
                 pico_memoria_mb=pico_memoria_mb(),
@@ -256,9 +258,11 @@ def main():
     ap.add_argument("--treino", default="ref", choices=CONDICOES,
                     help="condição usada no treino e na validação (padrão: ref)")
     ap.add_argument("--metodos", nargs="+", default=["A", "B", "C", "C0"], choices=list(METODOS))
+    ap.add_argument("--escala-fotos", default="nativa", choices=config.ESCALAS_FOTOS,
+                    help="reduzida: usa data/derivados_reduzida.csv e grava em resultados/<modo>_reduzida")
     ap.add_argument("--saida", type=Path)
     a = ap.parse_args()
-    executar(saida=a.saida, piloto=a.piloto, cond_treino=a.treino, metodos=a.metodos)
+    executar(saida=a.saida, piloto=a.piloto, cond_treino=a.treino, metodos=a.metodos, escala=a.escala_fotos)
 
 
 if __name__ == "__main__":

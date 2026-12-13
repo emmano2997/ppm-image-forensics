@@ -1,0 +1,65 @@
+qualidade,metodo,classe,fonte,n,erros,taxa_erro
+ref,A,foto,Nikon D7000,5,0,0.0000
+ref,A,ia,dalle2,2,0,0.0000
+ref,A,ia,midjourney_v5,5,1,0.2000
+ref,A,ia,sdxl,3,0,0.0000
+ref,B,foto,Nikon D7000,5,2,0.4000
+ref,B,ia,dalle2,2,1,0.5000
+ref,B,ia,midjourney_v5,5,0,0.0000
+ref,B,ia,sdxl,3,0,0.0000
+ref,C,foto,Nikon D7000,5,0,0.0000
+ref,C,ia,dalle2,2,0,0.0000
+ref,C,ia,midjourney_v5,5,0,0.0000
+ref,C,ia,sdxl,3,0,0.0000
+ref,C0,foto,Nikon D7000,5,2,0.4000
+ref,C0,ia,dalle2,2,1,0.5000
+ref,C0,ia,midjourney_v5,5,0,0.0000
+ref,C0,ia,sdxl,3,0,0.0000
+q95,A,foto,Nikon D7000,5,0,0.0000
+q95,A,ia,dalle2,2,0,0.0000
+q95,A,ia,midjourney_v5,5,1,0.2000
+q95,A,ia,sdxl,3,0,0.0000
+q95,B,foto,Nikon D7000,5,1,0.2000
+q95,B,ia,dalle2,2,1,0.5000
+q95,B,ia,midjourney_v5,5,0,0.0000
+q95,B,ia,sdxl,3,0,0.0000
+q95,C,foto,Nikon D7000,5,0,0.0000
+q95,C,ia,dalle2,2,0,0.0000
+q95,C,ia,midjourney_v5,5,0,0.0000
+q95,C,ia,sdxl,3,0,0.0000
+q95,C0,foto,Nikon D7000,5,1,0.2000
+q95,C0,ia,dalle2,2,1,0.5000
+q95,C0,ia,midjourney_v5,5,0,0.0000
+q95,C0,ia,sdxl,3,0,0.0000
+q85,A,foto,Nikon D7000,5,0,0.0000
+q85,A,ia,dalle2,2,0,0.0000
+q85,A,ia,midjourney_v5,5,1,0.2000
+q85,A,ia,sdxl,3,0,0.0000
+q85,B,foto,Nikon D7000,5,1,0.2000
+q85,B,ia,dalle2,2,1,0.5000
+q85,B,ia,midjourney_v5,5,0,0.0000
+q85,B,ia,sdxl,3,0,0.0000
+q85,C,foto,Nikon D7000,5,0,0.0000
+q85,C,ia,dalle2,2,0,0.0000
+q85,C,ia,midjourney_v5,5,0,0.0000
+q85,C,ia,sdxl,3,0,0.0000
+q85,C0,foto,Nikon D7000,5,1,0.2000
+q85,C0,ia,dalle2,2,1,0.5000
+q85,C0,ia,midjourney_v5,5,0,0.0000
+q85,C0,ia,sdxl,3,0,0.0000
+q70,A,foto,Nikon D7000,5,0,0.0000
+q70,A,ia,dalle2,2,0,0.0000
+q70,A,ia,midjourney_v5,5,1,0.2000
+q70,A,ia,sdxl,3,0,0.0000
+q70,B,foto,Nikon D7000,5,2,0.4000
+q70,B,ia,dalle2,2,1,0.5000
+q70,B,ia,midjourney_v5,5,0,0.0000
+q70,B,ia,sdxl,3,0,0.0000
+q70,C,foto,Nikon D7000,5,0,0.0000
+q70,C,ia,dalle2,2,0,0.0000
+q70,C,ia,midjourney_v5,5,0,0.0000
+q70,C,ia,sdxl,3,0,0.0000
+q70,C0,foto,Nikon D7000,5,2,0.4000
+q70,C0,ia,dalle2,2,1,0.5000
+q70,C0,ia,midjourney_v5,5,0,0.0000
+q70,C0,ia,sdxl,3,0,0.0000

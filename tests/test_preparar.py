@@ -88,6 +88,25 @@ def test_derivados_sinteticos(mundo):
     assert (int(r0["x0"]), int(r0["y0"])) == ((320 - 256) // 2, (300 - 256) // 2)
 
 
+def test_reduzir_ate_o_lado_da_sintetica():
+    im, fator = preparar.reduzir(Image.new("RGB", (4288, 2848)), 1024)
+    assert min(im.size) == 1024 and im.size[0] == round(4288 / fator) and fator == pytest.approx(2848 / 1024)
+    im, fator = preparar.reduzir(Image.new("RGB", (800, 600)), 1024)    # nunca amplia
+    assert im.size == (800, 600) and fator == 1.0
+
+
+def test_processar_reduz_so_com_lado_alvo(tmp_path, monkeypatch):
+    monkeypatch.setattr(config, "RAIZ", tmp_path)
+    Image.new("RGB", (1200, 900)).save(tmp_path / "a.png")
+    linha = dict(id_imagem="a", id_cena="c", classe="foto", fonte="x", cenario="principal",
+                 particao="treino", caminho="a.png", formato="PNG")
+    out, _, erro = preparar.processar(linha, tmp_path / "der", lado_alvo=300)
+    assert not erro and float(out[0]["fator_escala"]) == 3.0
+    assert (out[0]["largura_orig"], out[0]["altura_orig"]) == (400, 300)
+    out, _, _ = preparar.processar(linha, tmp_path / "der")
+    assert float(out[0]["fator_escala"]) == 1.0 and out[0]["largura_orig"] == 1200
+
+
 def test_recorte_central_rejeita_pequena():
     with pytest.raises(ValueError):
         preparar.recorte_central(Image.new("RGB", (255, 400)))

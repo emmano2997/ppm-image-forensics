@@ -2,15 +2,14 @@
 
 Revisão do protocolo em [`Projeto_PPM_Imagens_e_JPEG.pdf`](Projeto_PPM_Imagens_e_JPEG.pdf) feita
 depois de o código ficar pronto e antes de rodar o experimento com os dados reais. Os itens abaixo
-**não estão implementados** (exceto onde indicado). Os itens 1 e 2 mudam o protocolo e devem ser
-combinados com o professor antes de entrar no relatório.
+**não estão implementados** (exceto onde indicado).
 
 Situação: ⬜ pendente · ✅ feito
 
 | # | Melhoria | Muda o protocolo? | Custo | Situação |
 |---|---|---|---|---|
-| 1 | Controle de escala (e de brilho) das fotos | Acrescenta uma condição | Baixo | ⬜ |
-| 2 | Aumentar a amostra de cenas | Muda os tamanhos das partições | Download | ⬜ |
+| 1 | Controle de escala (e de brilho) das fotos | Acrescenta uma condição | Baixo | ✅ (13/12/2026) |
+| 2 | Aumentar a amostra de cenas | Muda os tamanhos das partições | Download | ⬜ (roteiro abaixo) |
 | 3 | Declarar JPEG prévio das imagens sintéticas | Não | Já feito na auditoria | ✅ auditoria · ⬜ relatório |
 | 4 | Vários recortes por imagem | Muda a medida por imagem | Baixo | ⬜ |
 | 5 | Contexto 2D no PPM (pixel de cima) | Novo método (extensão) | Médio | ⬜ |
@@ -38,12 +37,28 @@ essa variante como referência das fotos (`--escala-fotos reduzida`).
 ruído de sensor em resolução nativa. Se continuar alta, o resultado fica muito mais forte. Para o
 brilho, registrar a luminância média por classe na auditoria e mostrar na discussão.
 
-**Como implementar.**
-- `src/config.py`: `ESCALA_FOTOS = "nativa"` (ou `"reduzida"`).
-- `src/preparar.py`, função `processar`: após `revelar_raw`, reduzir quando pedido; gravar o fator
-  em `derivados.csv` (nova coluna `fator_escala`) e salvar em `data/derivados_reduzida/`.
-- `src/preparar.py auditar`: luminância média por classe e por partição.
-- `src/experimento.py`: opção `--derivados data/derivados_reduzida.csv`.
+**Implementado.**
+- `src/config.py`: `ESCALAS_FOTOS` e `caminhos_derivados(escala)`.
+- `src/preparar.py`: `derivados --escala-fotos reduzida` reduz cada foto revelada (LANCZOS) até o
+  lado menor da imagem sintética do gerador conhecido da mesma cena, antes do recorte; grava a
+  coluna `fator_escala` e salva em `data/derivados_reduzida/`. A auditoria mostra a luminância média
+  por classe e fonte e o fator de redução (`data/auditoria_reduzida.txt`).
+- `src/experimento.py --escala-fotos reduzida` grava em `resultados/principal_reduzida/`; o
+  `avaliar.py` lê a escala em `execucao.json`.
+
+**Resultado (amostra de 180/60/60).** Fator de redução das fotos de 1,97 a 5,69 (mediana 3,20).
+Brilho: as fotos reveladas têm luminância média de ~86, contra ~124 das sintéticas.
+
+| Acurácia balanceada | C nativa | C reduzida | A nativa | A reduzida |
+|---|---|---|---|---|
+| Geradores conhecidos, referência | 0,942 | 0,817 | 0,883 | 0,817 |
+| Geradores conhecidos, Q70 | 0,808 | 0,567 | 0,800 | 0,708 |
+| Midjourney v5, referência | 0,942 | 0,800 | 0,900 | 0,792 |
+
+Parte da vantagem vinha da escala ou do ruído de sensor em resolução nativa, mas o sinal que sobra é
+claramente acima do acaso (ROC-AUC de C ≈ 0,91). Com as fotos reduzidas, C deixa de superar A
+(diferença +0,000), mas continua superando B (+0,142, IC sem zero). O JPEG Q70 derruba C para
+0,567: quase todas as sintéticas passam a ser classificadas como foto.
 
 ---
 
@@ -53,12 +68,32 @@ brilho, registrar a luminância média por classe na auditoria e mostrar na disc
 balanceada fica em torno de ±0,08. Diferenças reais entre C e A podem cruzar zero só por falta de
 amostra.
 
-**Proposta.** Usar todas as cenas elegíveis do RAISE-1k (até cerca de 1.000), por exemplo
-600 / 200 / 200, mantendo as proporções 60 / 20 / 20 do protocolo. O custo computacional é pequeno
-(o experimento completo leva minutos); o custo real é baixar cerca de 15–20 GB de NEF e revelá-los.
+**Proposta.** Usar quase todas as cenas elegíveis do RAISE-1k, mantendo as proporções
+60 / 20 / 20 do protocolo. O custo computacional é pequeno (o experimento completo leva minutos); o
+custo real é baixar e revelar os NEF.
 
-**Como implementar.** Só `src/config.py`: `PARTICOES = {"treino": 600, "validacao": 200, "teste": 200}`
-e rodar `python scripts/baixar_raise.py --todos`. O resto do código já se adapta.
+**Tamanho.** Depois de excluir as 6 duplicatas, sobram 994 cenas elegíveis; com as 20 do piloto,
+**580 / 190 / 190** cabe respeitando os grupos de sequência (testado; 600 / 200 / 200 não cabe).
+
+**Roteiro (máquina com ~35 GB livres).** NEF de 980 fotos ≈ 19 GB; Synthbuster com só as três
+pastas usadas ≈ 6,8 GB (o zip tem 12,4 GB e pode ser apagado depois de extraído); derivados das duas
+escalas ≈ 0,5 GB.
+
+```bash
+# 1. src/config.py:  PARTICOES = {"treino": 580, "validacao": 190, "teste": 190}
+unzip synthbuster.zip 'synthbuster/stable-diffusion-xl/*' 'synthbuster/dalle2/*' \
+      'synthbuster/midjourney-v5/*' 'synthbuster/prompts.csv' -d data/raw/synthbuster
+python src/preparar.py sortear
+python scripts/baixar_raise.py                 # ~1 h a 2 h; pode ser repetido se falhar
+python src/preparar.py derivados && python src/preparar.py auditar
+python src/preparar.py derivados --escala-fotos reduzida && python src/preparar.py auditar --escala-fotos reduzida
+python src/experimento.py && python src/avaliar.py
+python src/experimento.py --escala-fotos reduzida && python src/avaliar.py resultados/principal_reduzida
+python src/experimento.py --treino q85 && python src/avaliar.py resultados/treino_q85
+```
+
+O `sortear` muda o manifesto: commite `data/manifesto.csv`, `data/exclusoes.csv`, as auditorias e
+`resultados/` juntos, para os números do relatório baterem com o manifesto versionado.
 
 ---
 

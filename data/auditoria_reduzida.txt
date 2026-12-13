@@ -1,0 +1,74 @@
+OK    nenhuma cena em duas partições (0 violações: [])
+OK    nenhuma sequência de fotos dividida entre partições (0 violações)
+      57 grupos de sequência com mais de uma foto
+OK    nenhuma duplicata exata (SHA-256) (0 grupos)
+      0 originais ainda sem SHA-256 (fotos não processadas)
+
+Contagens (partição, classe, cenário):
+      piloto     foto  principal  20
+      piloto     ia    externo    20
+      piloto     ia    principal  20
+      teste      foto  principal  60
+      teste      ia    externo    60
+      teste      ia    principal  60
+      treino     foto  principal  180
+      treino     ia    principal  180
+      validacao  foto  principal  60
+      validacao  ia    principal  60
+OK    piloto: 20 fotos e 20 sintéticas
+OK    treino: 180 fotos e 180 sintéticas
+OK    validacao: 60 fotos e 60 sintéticas
+OK    teste: 60 fotos e 60 sintéticas
+OK    teste: gerador reservado completo
+OK    piloto: gerador reservado completo
+
+Fontes por partição (câmeras e geradores):
+      piloto     Nikon D7000          20
+      piloto     dalle2               10
+      piloto     midjourney_v5        20
+      piloto     sdxl                 10
+      teste      Nikon D40            1
+      teste      Nikon D7000          52
+      teste      Nikon D90            7
+      teste      dalle2               30
+      teste      midjourney_v5        60
+      teste      sdxl                 30
+      treino     Nikon D40            2
+      treino     Nikon D7000          129
+      treino     Nikon D90            49
+      treino     dalle2               90
+      treino     sdxl                 90
+      validacao  Nikon D7000          46
+      validacao  Nikon D90            14
+      validacao  dalle2               30
+      validacao  sdxl                 30
+
+Assuntos por partição (% das cenas; uma cena pode ter vários):
+      assunto          piloto     treino  validacao      teste
+      buildings           35%        29%        28%        25%
+      indoor               0%        16%        15%        17%
+      landscape           35%        27%        32%        47%
+      nature              15%        12%        12%        10%
+      objects              0%        18%        12%         7%
+      outdoor            100%        84%        85%        83%
+      people               0%        12%        20%        10%
+OK    nenhuma imagem sintética usada está em JPEG na origem
+
+Derivados: 2880 de 2880
+OK    todo derivado herda cena e partição do original
+OK    65.280 símbolos por recorte (amostra de 26: [65280])
+
+Luminância média dos recortes de referência (0–255):
+      foto  (todas)                87.1 ±  34.1  (n=320)
+      foto  Nikon D40              98.5 ±  18.3  (n=3)
+      foto  Nikon D7000            91.0 ±  33.0  (n=247)
+      foto  Nikon D90              73.0 ±  34.5  (n=70)
+      ia    (todas)               124.3 ±  35.8  (n=400)
+      ia    dalle2                126.9 ±  45.5  (n=160)
+      ia    midjourney_v5         120.0 ±  33.1  (n=80)
+      ia    sdxl                  124.0 ±  23.9  (n=160)
+      fator de redução das fotos: 1.97 a 5.69 (mediana 3.20)
+
+Amostra visual do pareamento: data/amostra_pareamento_reduzida.png (confira a correspondência de tema)
+
+0 problema(s).

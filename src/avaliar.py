@@ -3,6 +3,7 @@
 
     python src/avaliar.py                          # resultados/principal
     python src/avaliar.py resultados/piloto
+    python src/avaliar.py resultados/principal_reduzida   # controle de escala
 
 Classe positiva: IA. Falso positivo = foto classificada como IA.
 Saídas na mesma pasta dos escores:
@@ -16,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 from collections import defaultdict
 from pathlib import Path
 
@@ -97,7 +99,12 @@ class Bootstrap:
 
 
 # =============================================================================
-def avaliar(pasta: Path, derivados_csv=config.DERIVADOS_CSV, figuras=True):
+def avaliar(pasta: Path, derivados_csv=None, figuras=True):
+    if derivados_csv is None:    # mesmos derivados que o experimento usou (escala das fotos)
+        execucao = pasta / "execucao.json"
+        escala = json.loads(execucao.read_text(encoding="utf-8")).get("escala_fotos", "nativa") \
+            if execucao.exists() else "nativa"
+        derivados_csv = config.caminhos_derivados(escala)[1]
     linhas = ler(pasta / "escores.csv")
     metodos = [m for m in ROTULO_MET if any(r["metodo"] == m for r in linhas)]
     cenarios = [c for c in ROTULO_CEN if any(r["cenario"] == c for r in linhas)]
