@@ -134,6 +134,8 @@ pip install -r requirements.txt
 make test                        # compila o núcleo C++ e roda os testes
 ```
 
+No Windows, veja [Windows](#windows) abaixo.
+
 Se você já clonou sem `--recursive`, a pasta `ppm-c/` estará vazia. Para baixá-la:
 
 ```bash
@@ -142,8 +144,39 @@ git submodule update --init
 
 Dependências principais: `numpy`, `pillow`, `rawpy` (LibRaw), `scikit-learn`, `matplotlib`, `pytest`.
 
-No Windows, use o WSL ou o MinGW (`g++`). O `ppm.py` compila a biblioteca sozinho na primeira
-importação: `build/libppm_estatico.so` no Linux ou `build/ppm_estatico.dll` no Windows.
+O `ppm.py` compila a biblioteca sozinho na primeira importação: `build/libppm_estatico.so` no
+Linux ou `build/ppm_estatico.dll` no Windows. Se algo der errado na compilação, apague o arquivo
+em `build/`; ele é refeito na próxima importação.
+
+### Windows
+
+Use o `g++` do [MSYS2](https://www.msys2.org/) (ambiente UCRT64) ou o WSL. Com o MSYS2:
+
+1. No terminal do MSYS2 UCRT64, instale o compilador: `pacman -S mingw-w64-ucrt-x86_64-gcc`.
+2. Ponha `C:\msys64\ucrt64\bin` no `PATH` do Windows (*Configurações → Variáveis de ambiente*)
+   ou só na sessão do PowerShell:
+
+   ```powershell
+   $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
+   g++ --version
+   ```
+
+3. Instale e teste. O `make` costuma não existir no Windows; chame o pytest direto, a partir da
+   raiz do repositório:
+
+   ```powershell
+   git submodule update --init
+   python -m venv .venv
+   .venv\Scripts\Activate.ps1      # se for bloqueado: Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+   pip install -r requirements.txt
+   python -m pytest -q tests
+   ```
+
+Os comandos da [ordem de execução](#ordem-de-execução) funcionam iguais no PowerShell.
+
+No Windows a DLL é compilada com `-static`, sem depender de nenhuma DLL do MinGW: desde o
+Python 3.8, o `ctypes` não procura dependências no `PATH`, e uma DLL que precise de
+`libwinpthread-1.dll` falha ao carregar com `FileNotFoundError ... (or one of its dependencies)`.
 
 ### Reaproveitamento do PPM-C
 
