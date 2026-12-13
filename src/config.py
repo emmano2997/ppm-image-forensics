@@ -50,9 +50,26 @@ RAW_PARAMS = dict(use_camera_wb=True, no_auto_bright=True, output_bps=8)
 # menor ficar igual ao da imagem sintética da mesma cena (gerador conhecido).
 ESCALAS_FOTOS = ["nativa", "reduzida"]
 
+# Vários recortes por imagem (plano de melhorias, item 4). Com n = 4, os derivados guardam a
+# região central de 2 × 2 recortes (512 × 512); o experimento a divide em 4 recortes de
+# 256 × 256 não sobrepostos e soma custos e símbolos antes de dividir (h por imagem).
+RECORTES_OPCOES = [1, 4]
 
-def caminhos_derivados(escala: str = "nativa") -> tuple[Path, Path]:
-    """(pasta, csv) dos derivados de cada escala das fotos."""
-    if escala == "nativa":
-        return DERIVADOS, DERIVADOS_CSV
-    return DATA / f"derivados_{escala}", DATA / f"derivados_{escala}.csv"
+
+def lado_regiao(recortes: int = 1) -> int:
+    """Lado da região central que contém `recortes` recortes (grade quadrada)."""
+    n = round(recortes ** 0.5)
+    if n * n != recortes:
+        raise ValueError(f"número de recortes deve ser quadrado perfeito: {recortes}")
+    return RECORTE * n
+
+
+def sufixo(escala: str = "nativa", recortes: int = 1) -> str:
+    """Sufixo de pastas e arquivos: '' | '_reduzida' | '_r4' | '_reduzida_r4'."""
+    return ("" if escala == "nativa" else f"_{escala}") + ("" if recortes == 1 else f"_r{recortes}")
+
+
+def caminhos_derivados(escala: str = "nativa", recortes: int = 1) -> tuple[Path, Path]:
+    """(pasta, csv) dos derivados de cada escala das fotos e número de recortes."""
+    s = sufixo(escala, recortes)
+    return DATA / f"derivados{s}", DATA / f"derivados{s}.csv"

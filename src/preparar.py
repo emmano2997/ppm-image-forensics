@@ -12,6 +12,8 @@ Etapas, nesta ordem:
 Use `derivados --particoes piloto` para rodar só as 20 cenas do piloto.
 Controle de escala: `derivados --escala-fotos reduzida` e `auditar --escala-fotos reduzida`
 gravam em data/derivados_reduzida/ (fotos reduzidas ao tamanho das sintéticas da mesma cena).
+Vários recortes: `derivados --recortes 4` e `auditar --recortes 4` guardam a região central de
+512 × 512 (2 × 2 recortes de 256) em data/derivados_r4/ (ou data/derivados_reduzida_r4/).
 """
 from __future__ import annotations
 
@@ -355,16 +357,18 @@ def reduzir(im: Image.Image, lado_menor: int) -> tuple[Image.Image, float]:
     return im.resize(novo, Image.Resampling.LANCZOS), fator
 
 
-def processar(linha: dict, saida: Path, lado_alvo: int | None = None) -> tuple[list[dict], str, str]:
+def processar(linha: dict, saida: Path, lado_alvo: int | None = None,
+              lado: int = config.RECORTE) -> tuple[list[dict], str, str]:
     """Gera referência + JPEGs de uma imagem. Com `lado_alvo`, reduz a imagem antes do
-    recorte (controle de escala). Devolve (linhas, sha256, erro)."""
+    recorte (controle de escala). `lado` é o lado da região central (256, ou 512 com 4
+    recortes). Devolve (linhas, sha256, erro)."""
     src = config.RAIZ / linha["caminho"]
     if not src.exists():
         return [], "", f"arquivo ausente: {linha['caminho']}"
     try:
         im = revelar_raw(src) if linha["formato"] == "NEF" else abrir_sintetica(src)
         im, fator = reduzir(im, lado_alvo) if lado_alvo else (im, 1.0)
-        rec, x0, y0 = recorte_central(im)
+        rec, x0, y0 = recorte_central(im, lado)
     except Exception as e:  # noqa: BLE001
         return [], "", f"{e.__class__.__name__}: {e}"
 
@@ -383,7 +387,7 @@ def processar(linha: dict, saida: Path, lado_alvo: int | None = None) -> tuple[l
         j.parent.mkdir(parents=True, exist_ok=True)
         rec.save(j, "JPEG", quality=q, subsampling=config.SUBAMOSTRAGEM_JPEG, optimize=False)
         with Image.open(j) as chk:                          # reabre para validar
-            if chk.size != (config.RECORTE, config.RECORTE) or chk.mode != "RGB":
+            if chk.size != (lado, lado) or chk.mode != "RGB":
                 return [], "", f"JPEG Q{q} inválido: {chk.size} {chk.mode}"
         out.append({**base, "condicao": f"q{q}", "caminho": rel(j)})
     return out, sha256(src), ""
@@ -394,17 +398,20 @@ def _processar_tupla(args):
 
 
 def derivados(manifesto=config.MANIFESTO, saida=None, derivados_csv=None,
-              particoes=None, trabalhadores=None, escala="nativa"):
-    pasta_padrao, csv_padrao = config.caminhos_derivados(escala)
+              particoes=None, trabalhadores=None, escala="nativa", recortes=1):
+    pasta_padrao, csv_padrao = config.caminhos_derivados(escala, recortes)
+    lado = config.lado_regiao(recortes)
     saida, derivados_csv = saida or pasta_padrao, derivados_csv or csv_padrao
     linhas = ler_csv(manifesto)
     alvo = [r for r in linhas if not particoes or r["particao"] in particoes]
-    print(f"Processando {len(alvo)} imagens -> {rel(saida)} (fotos em escala {escala})")
+    print(f"Processando {len(alvo)} imagens -> {rel(saida)} (fotos em escala {escala}; "
+          f"região {lado}×{lado}, {recortes} recorte(s))")
 
     # Escala reduzida: lado menor da imagem sintética da mesma cena (gerador conhecido).
     lado_sintetica = {r["id_cena"]: min(int(r["largura"]), int(r["altura"])) for r in linhas
                       if r["classe"] == "ia" and r["cenario"] == "principal"} if escala == "reduzida" else {}
-    tarefas = [(r, saida, lado_sintetica.get(r["id_cena"]) if r["classe"] == "foto" else None) for r in alvo]
+    tarefas = [(r, saida, lado_sintetica.get(r["id_cena"]) if r["classe"] == "foto" else None, lado)
+               for r in alvo]
 
     # Reaproveita derivados de rodadas anteriores, menos os de imagens que saíram do manifesto.
     no_manifesto = {r["id_imagem"] for r in linhas}
@@ -440,7 +447,10 @@ def derivados(manifesto=config.MANIFESTO, saida=None, derivados_csv=None,
                   numpy=np.__version__, python=platform.python_version(),
                   revelacao={**config.RAW_PARAMS, "output_color": "sRGB"},
                   jpeg=dict(qualidades=config.QUALIDADES_JPEG, subamostragem="4:2:0", optimize=False),
-                  recorte=dict(lado=config.RECORTE, regra="central, (w-256)//2, (h-256)//2"),
+                  recorte=dict(lado=config.RECORTE, regra="central, (w-256)//2, (h-256)//2") if recortes == 1 else
+                  dict(lado=config.RECORTE, recortes=recortes, regiao=lado,
+                       regra=f"região central {lado}×{lado}, (w-{lado})//2, (h-{lado})//2, dividida em "
+                             f"{recortes} recortes {config.RECORTE}×{config.RECORTE} não sobrepostos"),
                   escala_fotos=escala if escala == "nativa" else
                   f"{escala}: LANCZOS até o lado menor da imagem sintética da mesma cena, antes do recorte")
     (saida / "parametros.json").parent.mkdir(parents=True, exist_ok=True)
@@ -456,10 +466,10 @@ def derivados(manifesto=config.MANIFESTO, saida=None, derivados_csv=None,
 # 4. Auditoria
 # =============================================================================
 def auditar(manifesto=config.MANIFESTO, derivados_csv=None, relatorio=None,
-            amostra_visual=True, escala="nativa"):
+            amostra_visual=True, escala="nativa", recortes=1):
     import simbolos
-    sufixo = "" if escala == "nativa" else f"_{escala}"
-    derivados_csv = derivados_csv or config.caminhos_derivados(escala)[1]
+    sufixo = config.sufixo(escala, recortes)
+    derivados_csv = derivados_csv or config.caminhos_derivados(escala, recortes)[1]
     relatorio = relatorio or config.DATA / f"auditoria{sufixo}.txt"
     linhas = ler_csv(manifesto)
     msgs, problemas = [], 0
@@ -536,7 +546,10 @@ def auditar(manifesto=config.MANIFESTO, derivados_csv=None, relatorio=None,
         amostra = der[:: max(1, len(der) // 25)]
         n_simb = {simbolos.extrair(Image.open(config.RAIZ / r["caminho"]).convert("RGB"), rep).size
                   for r in amostra for rep in ("pixels", "residuos")}
-        ok(n_simb <= {65_280}, f"65.280 símbolos por recorte (amostra de {len(amostra)}: {sorted(n_simb)})")
+        esperado_simb = 65_280 * recortes
+        ok(n_simb <= {esperado_simb},
+           f"{esperado_simb:_} símbolos por imagem ({recortes} × 65.280) (amostra de {len(amostra)}: {sorted(n_simb)})"
+           .replace("_", "."))
 
         # Brilho: a revelação sem brilho automático tende a escurecer as fotos, e o método A
         # (pixels) poderia separar as classes só por isso (plano de melhorias, item 1).
@@ -582,7 +595,8 @@ def folha_pareamento(linhas, der, n=8, destino=None):
     for i, c in enumerate(cenas):
         for j, k in enumerate(["foto", "principal", "externo"]):
             if k in por_cena[c]:
-                folha.paste(Image.open(config.RAIZ / por_cena[c][k]).convert("RGB"), (j * L, i * L))
+                im = Image.open(config.RAIZ / por_cena[c][k]).convert("RGB")
+                folha.paste(recorte_central(im, L)[0], (j * L, i * L))   # região de 4 recortes: o centro
     destino = destino or config.DATA / "amostra_pareamento.png"
     folha.save(destino)
     return destino
@@ -600,15 +614,18 @@ def main():
     for p in (d, au):
         p.add_argument("--escala-fotos", default="nativa", choices=config.ESCALAS_FOTOS,
                        help="reduzida: controle de escala (fotos no tamanho das sintéticas)")
+        p.add_argument("--recortes", type=int, default=1, choices=config.RECORTES_OPCOES,
+                       help="4: região central 512×512 com 4 recortes de 256 (plano de melhorias, item 4)")
     a = ap.parse_args()
 
     if a.etapa == "sortear":
         sortear()
     elif a.etapa == "derivados":
-        erros = derivados(particoes=a.particoes, trabalhadores=a.trabalhadores, escala=a.escala_fotos)
+        erros = derivados(particoes=a.particoes, trabalhadores=a.trabalhadores, escala=a.escala_fotos,
+                          recortes=a.recortes)
         sys.exit(1 if erros else 0)
     else:
-        sys.exit(1 if auditar(escala=a.escala_fotos) else 0)
+        sys.exit(1 if auditar(escala=a.escala_fotos, recortes=a.recortes) else 0)
 
 
 if __name__ == "__main__":

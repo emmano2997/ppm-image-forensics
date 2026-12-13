@@ -100,11 +100,10 @@ class Bootstrap:
 
 # =============================================================================
 def avaliar(pasta: Path, derivados_csv=None, figuras=True):
-    if derivados_csv is None:    # mesmos derivados que o experimento usou (escala das fotos)
+    if derivados_csv is None:    # mesmos derivados que o experimento usou (escala e recortes)
         execucao = pasta / "execucao.json"
-        escala = json.loads(execucao.read_text(encoding="utf-8")).get("escala_fotos", "nativa") \
-            if execucao.exists() else "nativa"
-        derivados_csv = config.caminhos_derivados(escala)[1]
+        info = json.loads(execucao.read_text(encoding="utf-8")) if execucao.exists() else {}
+        derivados_csv = config.caminhos_derivados(info.get("escala_fotos", "nativa"), info.get("recortes", 1))[1]
     linhas = ler(pasta / "escores.csv")
     metodos = [m for m in ROTULO_MET if any(r["metodo"] == m for r in linhas)]
     cenarios = [c for c in ROTULO_CEN if any(r["cenario"] == c for r in linhas)]

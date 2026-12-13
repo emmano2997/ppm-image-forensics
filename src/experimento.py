@@ -5,6 +5,7 @@
     python src/experimento.py --piloto          # 20 cenas de piloto: 10 treino / 5 validação / 5 teste
     python src/experimento.py --treino q85      # diagnóstico: treina, valida e testa em Q85
     python src/experimento.py --escala-fotos reduzida   # controle de escala (fotos reduzidas)
+    python src/experimento.py --recortes 4      # 4 recortes por imagem (resultados/principal_r4)
 
 Métodos (mesmas cenas, condições e regra de decisão para todos):
     A   PPM de pixels (tons de cinza)          K escolhido na validação
@@ -78,7 +79,11 @@ def reparticionar_piloto(linhas: list[dict]) -> list[dict]:
 
 
 class Simbolos:
-    """Lê cada recorte uma vez e devolve pixels ou resíduos (com cache pequeno)."""
+    """Lê cada recorte uma vez e devolve pixels ou resíduos (com cache pequeno).
+
+    Uma região com vários recortes (512 × 512 com --recortes 4) é dividida em recortes de
+    256 × 256 empilhados: o custo e o número de símbolos da imagem são as somas dos recortes.
+    """
 
     def __init__(self):
         self._cache: dict[str, np.ndarray] = {}
@@ -87,7 +92,7 @@ class Simbolos:
         Y = self._cache.get(caminho)
         if Y is None:
             with Image.open(config.RAIZ / caminho) as im:
-                Y = simbolos.luminancia(im.convert("RGB"))
+                Y = simbolos.empilhar_recortes(simbolos.luminancia(im.convert("RGB")))
             if len(self._cache) > 2000:
                 self._cache.clear()
             self._cache[caminho] = Y
@@ -157,10 +162,10 @@ def acuracia_balanceada(y_true: list[str], y_pred: list[str]) -> float:
 # Experimento
 # =============================================================================
 def executar(derivados_csv=None, saida=None, piloto=False, cond_treino="ref",
-             metodos=("A", "B", "C", "C0"), escala="nativa"):
-    derivados_csv = derivados_csv or config.caminhos_derivados(escala)[1]
+             metodos=("A", "B", "C", "C0"), escala="nativa", recortes=1):
+    derivados_csv = derivados_csv or config.caminhos_derivados(escala, recortes)[1]
     nome = "piloto" if piloto else "principal" if cond_treino == "ref" else f"treino_{cond_treino}"
-    saida = Path(saida or (config.RAIZ / "resultados" / (nome if escala == "nativa" else f"{nome}_{escala}")))
+    saida = Path(saida or (config.RAIZ / "resultados" / f"{nome}{config.sufixo(escala, recortes)}"))
     saida.mkdir(parents=True, exist_ok=True)
     linhas = carregar_tabela(derivados_csv)
     if piloto:
@@ -225,7 +230,7 @@ def executar(derivados_csv=None, saida=None, piloto=False, cond_treino="ref",
 
     _escrever(saida / "escores.csv", linhas_out)
     _escrever(saida / "validacao.csv", linhas_val)
-    info = dict(modo="piloto" if piloto else "principal", condicao_treino=cond_treino, escala_fotos=escala,
+    info = dict(modo="piloto" if piloto else "principal", condicao_treino=cond_treino, escala_fotos=escala, recortes=recortes,
                 K_escolhido=escolhido, acuracia_validacao=acc_val, tempos=tempos,
                 teste_segundos=round(t_teste, 1), n_treino=len(treino), n_validacao=len(valid),
                 pico_memoria_mb=pico_memoria_mb(),
@@ -260,9 +265,12 @@ def main():
     ap.add_argument("--metodos", nargs="+", default=["A", "B", "C", "C0"], choices=list(METODOS))
     ap.add_argument("--escala-fotos", default="nativa", choices=config.ESCALAS_FOTOS,
                     help="reduzida: usa data/derivados_reduzida.csv e grava em resultados/<modo>_reduzida")
+    ap.add_argument("--recortes", type=int, default=1, choices=config.RECORTES_OPCOES,
+                    help="4: usa data/derivados[_reduzida]_r4.csv e grava em resultados/<modo>[_reduzida]_r4")
     ap.add_argument("--saida", type=Path)
     a = ap.parse_args()
-    executar(saida=a.saida, piloto=a.piloto, cond_treino=a.treino, metodos=a.metodos, escala=a.escala_fotos)
+    executar(saida=a.saida, piloto=a.piloto, cond_treino=a.treino, metodos=a.metodos, escala=a.escala_fotos,
+             recortes=a.recortes)
 
 
 if __name__ == "__main__":
