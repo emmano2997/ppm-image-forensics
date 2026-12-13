@@ -14,6 +14,7 @@ Use `derivados --particoes piloto` para rodar só as 20 cenas do piloto.
 from __future__ import annotations
 
 import argparse
+import contextlib
 import csv
 import hashlib
 import io
@@ -316,9 +317,12 @@ def derivados(manifesto=config.MANIFESTO, saida=config.DERIVADOS, derivados_csv=
 
     anteriores = {(r["id_imagem"], r["condicao"]): r for r in ler_csv(derivados_csv)} if derivados_csv.exists() else {}
     novos, erros = {}, []
-    with ProcessPoolExecutor(trabalhadores) as ex:
-        for n, (linha, (out, sha, erro)) in enumerate(
-                zip(alvo, ex.map(_processar_tupla, [(r, saida) for r in alvo], chunksize=2)), 1):
+    tarefas = [(r, saida) for r in alvo]
+    # Com 1 trabalhador roda no próprio processo: no Windows (spawn) os processos filhos
+    # reimportam config e perderiam monkeypatches/estado do processo principal.
+    with (contextlib.nullcontext(None) if trabalhadores == 1 else ProcessPoolExecutor(trabalhadores)) as ex:
+        resultados = map(_processar_tupla, tarefas) if ex is None else ex.map(_processar_tupla, tarefas, chunksize=2)
+        for n, (linha, (out, sha, erro)) in enumerate(zip(alvo, resultados), 1):
             if erro:
                 erros.append((linha["id_imagem"], erro))
             else:

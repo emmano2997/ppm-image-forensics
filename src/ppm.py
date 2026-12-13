@@ -39,7 +39,8 @@ def compilar(forcar: bool = False) -> Path:
     if os.name != "nt":
         cmd.insert(3, "-fPIC")
     else:
-        cmd += ["-static-libgcc", "-static-libstdc++"]
+        # -static também embute libwinpthread-1.dll (o Python 3.8+ não procura DLLs no PATH)
+        cmd += ["-static"]
     subprocess.run(cmd, check=True)
     return _LIB_PATH
 
