@@ -64,19 +64,45 @@ def pp(x) -> str:
     return f"{100 * float(x):+.1f}".replace(".", ",")
 
 
-def pareado(versoes) -> list[str]:
-    """Diferença de acurácia balanceada (versão − primeira) por bootstrap pareado por cena."""
+def diferencas_pareadas(versoes) -> dict | None:
+    """{(cenario, qualidade, metodo, i): (d, inf, sup)} para cada versão i ≥ 1 menos a primeira, por
+    bootstrap pareado por cena. None se as versões não testam as mesmas imagens."""
     sys.path.insert(0, str(RAIZ / "src"))
     import avaliar
     esc = []
-    for i, (_, v) in enumerate(versoes):
+    for _, v in versoes:
         txt = ler(v["origem"], "escores.csv")
         if txt is None:
             sys.exit(f"escores.csv não encontrado em {v['origem']}")
         esc.append(list(csv.DictReader(io.StringIO(txt))))
-    chaves = [{(r["id_imagem"], r["cenario"]) for r in e if r["qualidade"] == "ref" and r["metodo"] == "C"}
-              for e in esc]
+    chaves = [{(r["id_imagem"], r["cenario"]) for r in e if r["metodo"] == "C"} for e in esc]
     if any(c != chaves[0] for c in chaves[1:]):
+        return None
+    res = {}
+    for cen in CENARIOS:
+        linhas = [{**r, "metodo": f"{i}|{r['metodo']}"} for i, e in enumerate(esc) for r in e
+                  if r["cenario"] == cen]
+        bs = avaliar.Bootstrap(linhas)
+        for q in CONDICOES:
+            for m in ("A", "B", "C"):
+                db = bs.dist.get((q, f"0|{m}"))
+                if db is None:
+                    continue
+                sub = lambda k: [r for r in linhas if r["qualidade"] == q and r["metodo"] == f"{k}|{m}"]
+                for i in range(1, len(versoes)):
+                    da = bs.dist.get((q, f"{i}|{m}"))
+                    if da is None:
+                        continue
+                    d = avaliar.bal(**avaliar.contagens(sub(i))) - avaliar.bal(**avaliar.contagens(sub(0)))
+                    lo, hi = np.nanpercentile(da - db, [2.5, 97.5])
+                    res[(cen, q, m, i)] = (d, lo, hi)
+    return res
+
+
+def pareado(versoes) -> list[str]:
+    """Tabela da diferença de acurácia balanceada (versão − primeira), pareada por cena."""
+    res = diferencas_pareadas(versoes)
+    if res is None:
         return ["## Comparação pareada entre versões\n",
                 "Não se aplica: as versões não testam as mesmas imagens (comparar só pelos intervalos).\n"]
     rot = [r for r, _ in versoes]
@@ -84,23 +110,19 @@ def pareado(versoes) -> list[str]:
            f"Diferença de acurácia balanceada em p.p. em relação a **{rot[0]}**, com IC 95% por bootstrap "
            "pareado por cena (mesmas cenas e imagens de teste); ✓ = intervalo sem zero.\n"]
     for cen, nome_cen in CENARIOS.items():
-        linhas = [{**r, "metodo": f"{i}|{r['metodo']}"} for i, e in enumerate(esc) for r in e
-                  if r["cenario"] == cen]
-        bs = avaliar.Bootstrap(linhas)
         out.append(f"**{nome_cen}**\n")
         out.append("| Condição | Método | " + " | ".join(rot[1:]) + " |")
         out.append("|---|---|" + "---|" * (len(rot) - 1))
         for q, nome_q in CONDICOES.items():
             for m in ("A", "B", "C"):
+                if not any((cen, q, m, i) in res for i in range(1, len(rot))):
+                    continue
                 cel = []
-                for i in range(1, len(versoes)):
-                    da, db = bs.dist.get((q, f"{i}|{m}")), bs.dist.get((q, f"0|{m}"))
-                    if da is None or db is None:
+                for i in range(1, len(rot)):
+                    if (cen, q, m, i) not in res:
                         cel.append("—")
                         continue
-                    sub = lambda k: [r for r in linhas if r["qualidade"] == q and r["metodo"] == f"{k}|{m}"]
-                    d = avaliar.bal(**avaliar.contagens(sub(i))) - avaliar.bal(**avaliar.contagens(sub(0)))
-                    lo, hi = np.nanpercentile(da - db, [2.5, 97.5])
+                    d, lo, hi = res[(cen, q, m, i)]
                     cel.append(f"{pp(d)} ({pp(lo)} a {pp(hi)})" + (" ✓" if lo > 0 or hi < 0 else ""))
                 out.append(f"| {nome_q} | {m} | " + " | ".join(cel) + " |")
         out.append("")
@@ -131,7 +153,7 @@ def main(args: list[str]) -> None:
         out.append(f"| {nome} | " + " | ".join(vals) + " |")
     n_teste = []
     for _, v in versoes:
-        r = v["met"].get(("principal", "ref", "C"))
+        r = next((v["met"][k] for q in CONDICOES if (k := ("principal", q, "C")) in v["met"]), None)
         n_teste.append(f"{int(r['VP']) + int(r['FN'])} IA + {int(r['VN']) + int(r['FP'])} fotos" if r else "—")
     out.append("| teste por cenário | " + " | ".join(n_teste) + " |\n")
 
@@ -147,6 +169,8 @@ def main(args: list[str]) -> None:
         out.append("|" + "---|" * len(cab))
         for q, nome_q in CONDICOES.items():
             for m in ("A", "B", "C"):
+                if not any((cen, q, m) in v["met"] for _, v in versoes):
+                    continue
                 base = versoes[0][1]["met"].get((cen, q, m))
                 cel = [nome_q, m]
                 for i, (_, v) in enumerate(versoes):

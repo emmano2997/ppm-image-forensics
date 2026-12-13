@@ -11,7 +11,7 @@ Situação: ⬜ pendente · ✅ feito
 | 1 | Controle de escala (e de brilho) das fotos | Acrescenta uma condição | Baixo | ✅ (13/12/2026) |
 | 2 | Aumentar a amostra de cenas | Muda os tamanhos das partições | Download | ✅ (13/12/2026, branch `amostra-maior`) |
 | 3 | Declarar JPEG prévio das imagens sintéticas | Não | Já feito na auditoria | ✅ auditoria · ⬜ relatório |
-| 4 | Vários recortes por imagem | Muda a medida por imagem | Baixo | ⬜ |
+| 4 | Vários recortes por imagem | Muda a medida por imagem | Baixo | ✅ (13/12/2026, branch `varios-recortes`) |
 | 5 | Contexto 2D no PPM (pixel de cima) | Novo método (extensão) | Médio | ⬜ |
 | — | Agrupar fotos em sequência na mesma partição | Não (já pedido na p. 3) | — | ✅ |
 
@@ -136,6 +136,26 @@ unidade de análise continua sendo a imagem, e o bootstrap continua por cena.
 **Como implementar.** `preparar.py`: gerar `ref/<id>_k.png` para k = 0..3 (e os JPEGs de cada um);
 `experimento.py`: somar custos e símbolos dos recortes de cada imagem antes de dividir. Atenção: as
 imagens sintéticas pequenas limitam quantos recortes cabem.
+
+**Feito (branch `varios-recortes`, sobre a amostra 580/190/190).** Em vez de arquivos separados, o
+derivado é a região central de 512 × 512 (o JPEG é aplicado à região). Na leitura, os 4 blocos de
+256 × 256 têm as linhas empilhadas (`simbolos.empilhar_recortes`). Como o PPM reinicia o contexto a
+cada linha, custo e símbolos são exatamente a soma dos 4 recortes (`tests/test_recortes.py` confere).
+Todas as imagens sintéticas usadas têm pelo menos 512 × 512. Uso: `--recortes 4` em `preparar.py
+derivados|auditar`, `experimento.py` e `classificar.py`; os resultados ficam em `resultados/*_r4`.
+Auditorias: 8.680 de 8.680 derivados por escala, sem problemas.
+
+As cenas de teste são as mesmas da amostra de 1 recorte, então a comparação é pareada por cena
+(`scripts/comparar_versoes.py --pareado`). Diferença 4 recortes − 1 recorte, método C, escala nativa:
+
+| | Geradores conhecidos | Midjourney v5 |
+|---|---|---|
+| Referência | +1,1 (−0,5 a +2,9) | −0,8 (−2,6 a +1,1) |
+| Q70 | +2,1 (−0,5 a +5,0) | −1,8 (−3,9 a +0,3) |
+
+Nos geradores conhecidos as diferenças tendem a ser positivas, e no Midjourney a negativas, quase
+sempre dentro do acaso. O custo é cerca de 5× mais tempo de teste e 2,6× mais memória. Comparação
+completa e metodologia: [apresentacao/comparacao_melhorias.md](apresentacao/comparacao_melhorias.md).
 
 ---
 

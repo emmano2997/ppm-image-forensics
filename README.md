@@ -250,6 +250,25 @@ python src/experimento.py --escala-fotos reduzida          # resultados/principa
 python src/avaliar.py resultados/principal_reduzida
 ```
 
+Vários recortes (item 4): `--recortes 4` lê a região central de 512 × 512 como 4 recortes de 256 × 256
+(custo e símbolos somados). Vale para `preparar.py derivados|auditar`, `experimento.py` e
+`classificar.py`, combinado ou não com `--escala-fotos reduzida`. Os derivados vão para
+`data/derivados[_reduzida]_r4/` (≈ 1,3 GB por escala) e os resultados para `resultados/<modo>[_reduzida]_r4`.
+
+```bash
+python src/preparar.py derivados --recortes 4 && python src/preparar.py auditar --recortes 4
+python src/experimento.py --recortes 4                     # resultados/principal_r4
+```
+
+Comparar versões (tabelas Markdown e diferença pareada por cena quando o teste é o mesmo); veja
+[`docs/apresentacao/comparacao_melhorias.md`](docs/apresentacao/comparacao_melhorias.md):
+
+```bash
+python scripts/comparar_versoes.py "1 recorte=amostra-maior:resultados/principal" "4 recortes=resultados/principal_r4"
+python scripts/comparar_versoes.py --pareado "1 recorte=amostra-maior:resultados/principal" "4 recortes=resultados/principal_r4"
+python scripts/figura_versoes.py
+```
+
 | Saída | Conteúdo |
 |---|---|
 | `escores.csv` | uma linha por imagem × método × condição × cenário: `h_foto`, `h_IA`, margem, decisão |

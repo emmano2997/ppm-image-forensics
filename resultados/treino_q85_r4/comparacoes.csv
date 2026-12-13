@@ -1,0 +1,7 @@
+cenario,comparacao,diferenca,ic95_inf,ic95_sup,cruza_zero
+principal,C-A (q85),0.0026,-0.0263,0.0316,1
+principal,C-B (q85),0.0763,0.0368,0.1158,0
+principal,C-C0 (q85),0.0763,0.0368,0.1158,0
+externo,C-A (q85),0.0132,-0.0158,0.0421,1
+externo,C-B (q85),0.0658,0.0341,0.0974,0
+externo,C-C0 (q85),0.0658,0.0341,0.0974,0

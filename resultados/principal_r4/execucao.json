@@ -1,0 +1,62 @@
+{
+  "modo": "principal",
+  "condicao_treino": "ref",
+  "escala_fotos": "nativa",
+  "recortes": 4,
+  "K_escolhido": {
+    "A": 2,
+    "B": 0,
+    "C": 2,
+    "C0": 0
+  },
+  "acuracia_validacao": {
+    "A_K1": 0.8236842105263158,
+    "A_K2": 0.8947368421052632,
+    "B_K0": 0.8026315789473684,
+    "C_K1": 0.8921052631578947,
+    "C_K2": 0.9263157894736842,
+    "C0_K0": 0.8026315789473684
+  },
+  "tempos": {
+    "A_K1": {
+      "treino_s": 37.54,
+      "validacao_img_s": 9.5,
+      "contextos": 257
+    },
+    "A_K2": {
+      "treino_s": 77.4,
+      "validacao_img_s": 6.2,
+      "contextos": 35399
+    },
+    "B_K0": {
+      "treino_s": 1.63,
+      "validacao_img_s": 281.5,
+      "contextos": null
+    },
+    "C_K1": {
+      "treino_s": 17.04,
+      "validacao_img_s": 8.5,
+      "contextos": 301
+    },
+    "C_K2": {
+      "treino_s": 58.06,
+      "validacao_img_s": 6.7,
+      "contextos": 26734
+    },
+    "C0_K0": {
+      "treino_s": 7.99,
+      "validacao_img_s": 6.4,
+      "contextos": 1
+    }
+  },
+  "teste_segundos": 1120.1,
+  "n_treino": 1160,
+  "n_validacao": 380,
+  "pico_memoria_mb": 1004.2,
+  "empates_teste": 0,
+  "versoes": {
+    "python": "3.13.14",
+    "numpy": "2.2.6"
+  },
+  "regra": "d = h_foto - h_IA; d > 0 -> IA; d <= 0 -> foto (empate atribuído a foto)"
+}
