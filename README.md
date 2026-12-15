@@ -284,10 +284,14 @@ python scripts/experimento_escala.py tudo        # ~45 min: IA ampliada × escal
 python scripts/baixar_openfake.py core --shards 0             # IA de 2025 (OpenFake, ~5 GB)
 python scripts/baixar_openfake.py reddit --shards 0 --reais   # IA e fotos do Reddit (~5 GB)
 python scripts/experimento_openfake.py tudo      # ~40 min: treino com e sem OpenFake
+python scripts/baixar_openfake.py core-treino --shards 0 3 --so-reais --modelos pexels
+python scripts/baixar_openfake.py reddit --shards 1 --so-reais
+python scripts/baixar_openfake.py core --shards 0 --so-reais --modelos docci
+python scripts/experimento_fotos.py tudo         # ~45 min: fotos variadas e dois modelos de foto
 ```
 
 Resultados em `resultados/celular_resumo.md`, `resultados/escala_resumo.md` e
-`resultados/openfake_resumo.md`; leitura em
+`resultados/openfake_resumo.md` e `resultados/fotos_resumo.md`; leitura em
 [`docs/limitacoes_classificador_geral.md`](docs/limitacoes_classificador_geral.md). O VISION
 (Shullani et al., 2017) tem licença CC BY-SA 4.0.
 

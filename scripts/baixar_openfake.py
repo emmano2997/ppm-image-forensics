@@ -3,6 +3,9 @@
 
     python scripts/baixar_openfake.py core --shards 0            # geradores recentes (teste OOD)
     python scripts/baixar_openfake.py reddit --shards 0 --reais  # IA e fotos "no mundo" (Reddit)
+    python scripts/baixar_openfake.py reddit --shards 1 --so-reais                 # mais fotos do Reddit
+    python scripts/baixar_openfake.py core-treino --shards 0 3 --so-reais --modelos pexels   # fotos Pexels
+    python scripts/baixar_openfake.py core --shards 0 --so-reais --modelos docci   # fotos DOCCI
 
 O OpenFake está no Hugging Face em parquet (~5 GB por arquivo). O script lê cada grupo de linhas
 pela rede (sem guardar o parquet), mantém os bytes originais da imagem (PNG/JPEG/WebP como vieram)
@@ -28,7 +31,8 @@ import config  # noqa: E402
 
 REPO = "datasets/ComplexDataLab/OpenFake"
 DESTINO = config.DATA / "raw" / "openfake"
-ARQUIVOS = {"core": "core/test-{i:05d}-of-00013.parquet", "reddit": "reddit/test-{i:05d}-of-00005.parquet"}
+ARQUIVOS = {"core": "core/test-{i:05d}-of-00013.parquet", "reddit": "reddit/test-{i:05d}-of-00005.parquet",
+            "core-treino": "core/train-{i:05d}-of-00032-{i:05d}.parquet"}   # Pexels e LAION como reais
 EXT = {"PNG": ".png", "JPEG": ".jpg", "WEBP": ".webp", "MPO": ".jpg"}
 
 
@@ -37,6 +41,8 @@ def main():
     ap.add_argument("config", choices=sorted(ARQUIVOS))
     ap.add_argument("--shards", type=int, nargs="+", default=[0])
     ap.add_argument("--reais", action="store_true", help="grava também as fotos reais")
+    ap.add_argument("--so-reais", action="store_true", help="grava só as fotos reais")
+    ap.add_argument("--modelos", nargs="+", help="só estas fontes (coluna model), ex.: pexels docci")
     ap.add_argument("--max-por-modelo", type=int, default=0, help="0 = sem limite")
     a = ap.parse_args()
 
@@ -64,7 +70,9 @@ def main():
                 n = pf.metadata.row_group(g).num_rows
                 rot, mod = meta["label"][inicio:inicio + n], meta["model"][inicio:inicio + n]
                 inicio += n
-                quer = [(l == "fake" or a.reais) and (not a.max_por_modelo or cont[(l, m)] < a.max_por_modelo)
+                quer = [((l == "fake" and not a.so_reais) or (l == "real" and (a.reais or a.so_reais)))
+                        and (not a.modelos or m in a.modelos)
+                        and (not a.max_por_modelo or cont[(l, m)] < a.max_por_modelo)
                         for l, m in zip(rot, mod)]
                 if not any(quer):
                     continue

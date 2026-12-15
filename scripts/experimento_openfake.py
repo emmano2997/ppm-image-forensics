@@ -98,6 +98,8 @@ def preparar_dados():
                     part = (("treino" if u < 0.6 else "validacao" if u < 0.75 else "teste")
                             if r["model"] in TREINO_OF else "teste")
                     cen = "of_treino" if r["model"] in TREINO_OF else "of_reservado"
+                elif r["shard"] != "0":
+                    continue   # outros arquivos do Reddit são fotos de treino (experimento_fotos.py)
                 else:
                     part, cen = "teste", "reddit"
                 imgs.append(dict(id=f"of_{r['row_id']}", classe="ia" if r["label"] == "fake" else "foto",

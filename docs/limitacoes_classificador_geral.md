@@ -184,11 +184,42 @@ As fotos de teste são as mesmas dos 7 celulares do VISION. Método C, acurácia
 3. **No Reddit as fotos verdadeiras viram IA:** só 22% a 53% delas são reconhecidas como foto, conforme o treino. Elas são grandes (≈ 3456 px), então não é o tamanho. São fotos de fotógrafos, com câmeras dedicadas e edição (redução de ruído, nitidez, exportação do Lightroom), muito mais lisas e compressíveis que as de celular de 2016. O modelo de "foto" só conhece o VISION, e **o gargalo passa a ser a diversidade de fotos**, não mais a de IA.
 4. Nos canais wa, n1024 e n256, incluir o OpenFake também melhora os geradores novos, mas troca parte da especificidade por sensibilidade (wa: 0,73 → 0,67). O canal nat continua o melhor lugar para esse ganho.
 
+### 3.6 Fotos verdadeiras mais variadas (Pexels, Reddit, DOCCI)
+
+`scripts/experimento_fotos.py`. As fotos vêm do próprio OpenFake, sempre JPEG e grandes:
+- **Pexels:** 1.943 fotos de banco de imagens, profissionais e editadas (lado maior mediano de 5478 px), divididas em treino, validação e teste (60/15/25).
+- **Reddit, arquivo 1:** 1.390 fotos de subreddits de fotografia, só no treino e na validação.
+- **Reddit, arquivo 0:** as mesmas 1.435 fotos de antes, só no teste. São imagens que o modelo nunca viu.
+- **DOCCI:** 1.179 fotos de 2048 px, só no teste. É uma fonte que o modelo nunca viu.
+
+A IA de treino é Synthbuster + OpenFake, como no treino `sbof`. Comparo três versões no método C:
+- **`vision`:** modelo de foto treinado só com o VISION;
+- **`variadas`:** um único modelo de foto treinado com VISION + Pexels + Reddit;
+- **`mistura`:** dois modelos de foto (celular = VISION; câmera = Pexels + Reddit), em que vale o que comprime melhor:
+  - regra: d = min(h_cel, h_cam) − h_IA − τ;
+  - o limiar τ é escolhido na validação pela acurácia balanceada.
+
+Acurácia balanceada de cada fonte de foto contra toda a IA de teste. A tabela completa, com especificidade e sensibilidade por grupo, está em `resultados/fotos_resumo.md`.
+
+| Canal nat | Celulares (novos aparelhos) | Pexels | Reddit | DOCCI (fonte nova) | Sensibilidade: OpenFake reservados / IA do Reddit |
+|---|---|---|---|---|---|
+| só VISION | **0,817** | 0,613 | 0,569 | 0,550 | 0,76 / 0,95 |
+| um modelo de foto variado | 0,636 | 0,832 | **0,769** | **0,777** | 0,73 / 0,66 |
+| **dois modelos de foto (mistura)** | 0,763 | **0,838** | 0,761 | 0,751 | 0,72 / 0,79 |
+
+1. **Treinar só com fotos de celular falha em qualquer outra foto:** de 64% a 76% das fotos de Pexels, Reddit e DOCCI viram IA.
+2. **Pôr fotos de câmera no treino resolve isso, inclusive numa fonte nunca vista** (DOCCI: 0,55 → 0,78). Mas um modelo único para tudo piora o celular (0,82 → 0,64): a mesma tabela de contextos não representa bem o ruído de sensor de celular e a foto lisa e editada.
+3. **Os dois modelos de foto são o melhor compromisso no canal nat:** 0,75 a 0,84 em todas as fontes de foto, contra 0,55 a 0,82 antes. A mistura entrou como medida recomendada para o classificador.
+4. **Depois do WhatsApp nada funciona bem.** Com qualquer uma das três versões, as fotos de câmera ficam entre 0,55 e 0,64. A recompressão do WhatsApp (1280 px, Q92) apaga quase tudo o que separa uma foto profissional editada de uma imagem de IA. Para imagens que passaram pelo WhatsApp, o resultado só deve valer como triagem, com resposta "inconclusiva".
+
 ---
 
 ## 4. O que ainda falta (em ordem de retorno esperado)
 
-- **(novo, prioridade)** **Fotos verdadeiras mais variadas no treino:** fotos de câmeras dedicadas e editadas (Reddit, Flickr, RAISE em JPEG, DOCCI) e de celulares recentes. A seção 3.5 mostra que é aí que o modelo erra agora.
+- **(feito em parte, seção 3.6)** **Fotos verdadeiras mais variadas no treino.** Pexels e Reddit já entraram, com dois modelos de foto. O que falta:
+  - levar a mistura para o `classificar.py`;
+  - acrescentar celulares recentes;
+  - incluir fotos de câmera que passaram pelo WhatsApp, onde a separação ainda é fraca (cerca de 0,60).
 - **(novo)** **Usar o OpenFake inteiro:** são 13 arquivos de teste e ~2,3 milhões de imagens no treino, com geradores mais variados. Deve entrar como padrão no `classificar.py --modelo celular`, canal nat.
 
 0. **Especialista para fotos reduzidas** (canal `red`): fotos redimensionadas sem o JPEG do
