@@ -11,6 +11,7 @@ Métodos (mesmas cenas, condições e regra de decisão para todos):
     B   histograma dos resíduos (Laplace)      sem contexto
     C   PPM de resíduos                         K escolhido na validação
     C0  PPM de resíduos de ordem 0 (opcional)  separa contexto de suavização
+    D   PPM de resíduos do preditor 2D MED     opcional (--metodos A B C C0 D); K na validação
 
 Saídas em resultados/ (ou resultados/piloto/, resultados/treino_q85/):
     escores.csv     uma linha por imagem × método × condição × cenário
@@ -91,7 +92,9 @@ class Simbolos:
             if len(self._cache) > 2000:
                 self._cache.clear()
             self._cache[caminho] = Y
-        return simbolos.pixels(Y) if rep == "pixels" else simbolos.residuos(Y)
+        if rep == "pixels":
+            return simbolos.pixels(Y)
+        return simbolos.residuos_med(Y) if rep == "residuos_med" else simbolos.residuos(Y)
 
 
 # =============================================================================
@@ -119,8 +122,10 @@ METODOS = {   # nome -> (representação, tipo, ordens candidatas)
     "B": ("residuos", "hist", [0]),
     "C": ("residuos", "ppm", ORDENS),
     "C0": ("residuos", "ppm", [0]),
+    "D": ("residuos_med", "ppm", ORDENS),   # opcional (--metodos ... D): resíduo do preditor 2D MED
 }
-ALFABETO = {"pixels": simbolos.ALFABETO_PIXELS, "residuos": simbolos.ALFABETO_RESIDUOS}
+ALFABETO = {"pixels": simbolos.ALFABETO_PIXELS, "residuos": simbolos.ALFABETO_RESIDUOS,
+            "residuos_med": simbolos.ALFABETO_RESIDUOS}
 
 
 def treinar_par(metodo: str, K: int, treino: list[dict], sim: Simbolos) -> dict:
