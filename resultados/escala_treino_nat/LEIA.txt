@@ -1,0 +1,1 @@
+Treino e validação nos canais nat; teste em nat, red, amp, ampF, n1024, n1024wa, n256, n256wa.

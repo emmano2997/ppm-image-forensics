@@ -119,6 +119,42 @@ renderam: partição por aparelho (mede o que importa), especialista por canal c
 arquivo e abstenção. O classificador de linha de comando já usa as três
 (`python src/classificar.py --modelo celular imagem.jpg`).
 
+### 3.4 Testes de escala: ampliar a IA × normalizar tudo (VISION)
+
+`scripts/experimento_escala.py`, mesmas partições, imagens e qualidades de JPEG da seção 3.3;
+método C, acurácia balanceada no teste (especificidade entre parênteses). Tabela completa em
+`resultados/escala_resumo.md`.
+
+**Teste 1: treinar com IA ampliada até o tamanho de foto** (LANCZOS até 3264 px, a mediana das fotos
+nativas, e JPEG na qualidade do aparelho).
+
+| Teste do modelo `amp` | Conhecidos | Reservados |
+|---|---|---|
+| foto nativa × IA ampliada (como no treino) | 0,974 (0,97) | 0,789 (0,97) |
+| **foto ampliada** (1024 px → tamanho original) × IA ampliada | 0,516 (**0,05**) | 0,332 (0,05) |
+| foto nativa × IA no tamanho do gerador | 0,522 (0,97) | 0,498 (0,97) |
+
+O modelo aprende "interpolação = IA": 95% das fotos verdadeiras ampliadas viram IA, e a IA que não
+foi ampliada passa como foto. A validação de 0,965 era ilusória. **Ampliar a IA não serve como
+correção.**
+
+**Teste 2: normalizar a escala de toda imagem antes de medir** (redução apenas, nunca ampliação;
+um modelo único treinado nas versões nat e WhatsApp, sem roteamento).
+
+| Classificador | nat | WhatsApp | foto reduzida (pior caso) | reservados nat / wa |
+|---|---|---|---|---|
+| Roteado, sem normalização (seção 3.3) | **0,764** | **0,764** | 0,637 | **0,742** / **0,740** |
+| Normalizado: lado maior 1024 px | 0,731 | 0,713 | **0,707** | 0,652 / 0,650 |
+| Normalizado: lado menor 256 px (cena inteira no recorte) | 0,703 | 0,731 | 0,661 | 0,718 / 0,723 |
+
+- **A normalização deixa o modelo mais uniforme:** um modelo único sem detector de canal melhora o pior caso (foto reduzida) de 0,637 para 0,707, mas perde 0,03 a 0,05 nos canais em que o roteado era bom.
+- **No nível 256 o atalho de tamanho do Firefly some quase todo:** o Firefly passa de 59% para 25% de erro, e os geradores reservados ficam perto dos conhecidos (0,72). O preço é a especificidade, que fica em 0,66 a 0,69.
+- **Esse nível cria um atalho novo:** o GLIDE (256 px) é a única fonte que não é redimensionada, e passa a ter 0% de erro.
+- **Conclusão:** normalizar não resolve sozinho, mas é o caminho certo para tirar o tamanho de jogo. Ampliar a IA cria outro atalho, e o modelo aprende "interpolação" em vez de IA. O que falta, nesta ordem:
+  1. imagens de IA grandes de origem (geradores que já entregam 2–4 MP);
+  2. um nível de normalização intermediário, como lado menor 512 px;
+  3. a escala da imagem como entrada do próprio modelo, em vez de descartá-la.
+
 ---
 
 ## 4. O que ainda falta (em ordem de retorno esperado)

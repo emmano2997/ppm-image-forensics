@@ -1,0 +1,17 @@
+cenario,comparacao,diferenca,ic95_inf,ic95_sup,cruza_zero
+principal,C-A (nat),0.0568,0.0298,0.0851,0
+principal,C-A (red),0.0275,0.0017,0.0533,0
+principal,C-A (amp),0.1190,0.0896,0.1492,0
+principal,C-A (ampF),0.0256,-0.0100,0.0629,1
+principal,C-A (n1024),0.0256,-0.0022,0.0534,1
+principal,C-A (n1024wa),0.0073,-0.0191,0.0326,1
+principal,C-A (n256),0.0403,0.0133,0.0673,0
+principal,C-A (n256wa),0.0421,0.0159,0.0689,0
+externo,C-A (nat),0.0549,0.0300,0.0813,0
+externo,C-A (red),0.0256,0.0013,0.0505,0
+externo,C-A (amp),0.0275,-0.0015,0.0574,1
+externo,C-A (ampF),-0.0659,-0.1019,-0.0283,0
+externo,C-A (n1024),0.0330,0.0092,0.0593,0
+externo,C-A (n1024wa),0.0385,0.0167,0.0623,0
+externo,C-A (n256),0.0440,0.0170,0.0719,0
+externo,C-A (n256wa),0.0440,0.0179,0.0693,0

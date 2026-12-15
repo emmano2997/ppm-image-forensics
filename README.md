@@ -280,9 +280,10 @@ Os modelos só viram três câmeras Nikon e dois geradores: fora dessas fontes, 
 python scripts/baixar_vision.py                  # 40 pares nat/WhatsApp por celular (~3 GB; servidor lento)
 python scripts/experimento_celular.py tudo       # ~40 min: treinos nat, wa, misto; roteamento; abstenção
 python src/classificar.py --modelo celular foto.jpg   # especialista do canal + "inconclusivo"
+python scripts/experimento_escala.py tudo        # ~45 min: IA ampliada × escala normalizada
 ```
 
-Resultados em `resultados/celular_resumo.md`; leitura em
+Resultados em `resultados/celular_resumo.md` e `resultados/escala_resumo.md`; leitura em
 [`docs/limitacoes_classificador_geral.md`](docs/limitacoes_classificador_geral.md). O VISION
 (Shullani et al., 2017) tem licença CC BY-SA 4.0.
 

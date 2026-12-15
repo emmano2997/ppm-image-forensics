@@ -1,0 +1,442 @@
+﻿
+===== Treino nat -> resultados/escala_treino_nat
+Treino: 1652 imagens | validação: 542 | condições de teste: ['nat', 'red', 'amp', 'ampF', 'n1024', 'n1024wa', 'n256', 'n256wa']
+  A K=1: acurácia balanceada na validação = 0.760  ({'treino_s': 10.88, 'validacao_img_s': 48.6, 'contextos': 257})
+  A K=2: acurácia balanceada na validação = 0.784  ({'treino_s': 23.71, 'validacao_img_s': 32.2, 'contextos': 52266})
+  -> A: K = 2
+  C K=1: acurácia balanceada na validação = 0.766  ({'treino_s': 7.64, 'validacao_img_s': 35.5, 'contextos': 381})
+  C K=2: acurácia balanceada na validação = 0.806  ({'treino_s': 17.84, 'validacao_img_s': 31.4, 'contextos': 59513})
+  -> C: K = 2
+  teste nat: 819 imagens
+  teste red: 819 imagens
+  teste amp: 819 imagens
+  teste ampF: 819 imagens
+  teste n1024: 819 imagens
+  teste n1024wa: 819 imagens
+  teste n256: 819 imagens
+  teste n256wa: 819 imagens
+
+Escores: C:\Users\CCO2\ppm-image-forensics\resultados\escala_treino_nat\escores.csv (17472 linhas). Empates: 0. Pico de memória: 513.9 MB.
+
+### Geradores conhecidos
+
+| Condição | Método | K | Acurácia bal. (IC 95%) | Sens. IA | Espec. foto | ROC-AUC | VP | FN | VN | FP |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Celular (nativa) | A | 2 | 0.712 (0.671–0.750) | 0.755 | 0.670 | 0.803 | 206 | 67 | 183 | 90 |
+| Celular (nativa) | C | 2 | 0.769 (0.733–0.805) | 0.791 | 0.747 | 0.870 | 216 | 57 | 204 | 69 |
+| Foto reduzida a 1024 px | A | 2 | 0.626 (0.585–0.668) | 0.755 | 0.498 | 0.655 | 206 | 67 | 136 | 137 |
+| Foto reduzida a 1024 px | C | 2 | 0.654 (0.613–0.693) | 0.791 | 0.516 | 0.665 | 216 | 57 | 141 | 132 |
+| IA ampliada · foto nativa | A | 2 | 0.381 (0.345–0.414) | 0.092 | 0.670 | 0.314 | 25 | 248 | 183 | 90 |
+| IA ampliada · foto nativa | C | 2 | 0.500 (0.462–0.534) | 0.253 | 0.747 | 0.581 | 69 | 204 | 204 | 69 |
+| IA ampliada · foto ampliada | A | 2 | 0.516 (0.492–0.539) | 0.092 | 0.941 | 0.462 | 25 | 248 | 257 | 16 |
+| IA ampliada · foto ampliada | C | 2 | 0.542 (0.507–0.576) | 0.253 | 0.832 | 0.584 | 69 | 204 | 227 | 46 |
+| Normalizada 1024 · nat | A | 2 | 0.621 (0.579–0.662) | 0.733 | 0.509 | 0.661 | 200 | 73 | 139 | 134 |
+| Normalizada 1024 · nat | C | 2 | 0.647 (0.605–0.686) | 0.769 | 0.524 | 0.671 | 210 | 63 | 143 | 130 |
+| Normalizada 1024 · WhatsApp | A | 2 | 0.606 (0.566–0.647) | 0.725 | 0.487 | 0.635 | 198 | 75 | 133 | 140 |
+| Normalizada 1024 · WhatsApp | C | 2 | 0.614 (0.572–0.655) | 0.718 | 0.509 | 0.651 | 196 | 77 | 139 | 134 |
+| Normalizada 256 · nat | A | 2 | 0.570 (0.528–0.608) | 0.744 | 0.396 | 0.617 | 203 | 70 | 108 | 165 |
+| Normalizada 256 · nat | C | 2 | 0.610 (0.571–0.647) | 0.802 | 0.418 | 0.610 | 219 | 54 | 114 | 159 |
+| Normalizada 256 · WhatsApp | A | 2 | 0.577 (0.537–0.617) | 0.766 | 0.388 | 0.621 | 209 | 64 | 106 | 167 |
+| Normalizada 256 · WhatsApp | C | 2 | 0.619 (0.580–0.656) | 0.806 | 0.432 | 0.622 | 220 | 53 | 118 | 155 |
+
+| Comparação | Diferença | IC 95% | Cruza zero? |
+|---|---|---|---|
+| C-A (nat) | +0.057 | +0.030 a +0.085 | não |
+| C-A (red) | +0.027 | +0.002 a +0.053 | não |
+| C-A (amp) | +0.119 | +0.090 a +0.149 | não |
+| C-A (ampF) | +0.026 | -0.010 a +0.063 | sim |
+| C-A (n1024) | +0.026 | -0.002 a +0.053 | sim |
+| C-A (n1024wa) | +0.007 | -0.019 a +0.033 | sim |
+| C-A (n256) | +0.040 | +0.013 a +0.067 | não |
+| C-A (n256wa) | +0.042 | +0.016 a +0.069 | não |
+
+### Gerador reservado
+
+| Condição | Método | K | Acurácia bal. (IC 95%) | Sens. IA | Espec. foto | ROC-AUC | VP | FN | VN | FP |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Celular (nativa) | A | 2 | 0.689 (0.649–0.727) | 0.707 | 0.670 | 0.756 | 193 | 80 | 183 | 90 |
+| Celular (nativa) | C | 2 | 0.744 (0.706–0.780) | 0.740 | 0.747 | 0.858 | 202 | 71 | 204 | 69 |
+| Foto reduzida a 1024 px | A | 2 | 0.603 (0.561–0.643) | 0.707 | 0.498 | 0.602 | 193 | 80 | 136 | 137 |
+| Foto reduzida a 1024 px | C | 2 | 0.628 (0.587–0.667) | 0.740 | 0.516 | 0.651 | 202 | 71 | 141 | 132 |
+| IA ampliada · foto nativa | A | 2 | 0.403 (0.366–0.438) | 0.136 | 0.670 | 0.430 | 37 | 236 | 183 | 90 |
+| IA ampliada · foto nativa | C | 2 | 0.430 (0.399–0.461) | 0.114 | 0.747 | 0.434 | 31 | 242 | 204 | 69 |
+| IA ampliada · foto ampliada | A | 2 | 0.538 (0.513–0.563) | 0.136 | 0.941 | 0.648 | 37 | 236 | 257 | 16 |
+| IA ampliada · foto ampliada | C | 2 | 0.473 (0.445–0.504) | 0.114 | 0.832 | 0.412 | 31 | 242 | 227 | 46 |
+| Normalizada 1024 · nat | A | 2 | 0.593 (0.552–0.636) | 0.678 | 0.509 | 0.601 | 185 | 88 | 139 | 134 |
+| Normalizada 1024 · nat | C | 2 | 0.626 (0.586–0.667) | 0.729 | 0.524 | 0.640 | 199 | 74 | 143 | 130 |
+| Normalizada 1024 · WhatsApp | A | 2 | 0.588 (0.545–0.630) | 0.689 | 0.487 | 0.586 | 188 | 85 | 133 | 140 |
+| Normalizada 1024 · WhatsApp | C | 2 | 0.626 (0.586–0.666) | 0.744 | 0.509 | 0.623 | 203 | 70 | 139 | 134 |
+| Normalizada 256 · nat | A | 2 | 0.579 (0.542–0.620) | 0.762 | 0.396 | 0.571 | 208 | 65 | 108 | 165 |
+| Normalizada 256 · nat | C | 2 | 0.623 (0.585–0.660) | 0.828 | 0.418 | 0.568 | 226 | 47 | 114 | 159 |
+| Normalizada 256 · WhatsApp | A | 2 | 0.579 (0.541–0.620) | 0.769 | 0.388 | 0.568 | 210 | 63 | 106 | 167 |
+| Normalizada 256 · WhatsApp | C | 2 | 0.623 (0.584–0.660) | 0.813 | 0.432 | 0.571 | 222 | 51 | 118 | 155 |
+
+| Comparação | Diferença | IC 95% | Cruza zero? |
+|---|---|---|---|
+| C-A (nat) | +0.055 | +0.030 a +0.081 | não |
+| C-A (red) | +0.026 | +0.001 a +0.051 | não |
+| C-A (amp) | +0.027 | -0.001 a +0.057 | sim |
+| C-A (ampF) | -0.066 | -0.102 a -0.028 | não |
+| C-A (n1024) | +0.033 | +0.009 a +0.059 | não |
+| C-A (n1024wa) | +0.038 | +0.017 a +0.062 | não |
+| C-A (n256) | +0.044 | +0.017 a +0.072 | não |
+| C-A (n256wa) | +0.044 | +0.018 a +0.069 | não |
+
+### Erros por fonte — método C
+
+| Fonte | Classe | Celular (nativa) | Foto reduzida a 1024 px | IA ampliada · foto nativa | IA ampliada · foto ampliada | Normalizada 1024 · nat | Normalizada 1024 · WhatsApp | Normalizada 256 · nat | Normalizada 256 · WhatsApp |
+|---|---|---|---|---|---|---|---|---|---|
+| D02_Apple_iPhone4s | foto | 15/40 | 27/40 | 15/40 | 3/40 | 26/40 | 26/40 | 30/40 | 28/40 |
+| D05_Apple_iPhone5c | foto | 4/39 | 9/39 | 4/39 | 0/39 | 9/39 | 9/39 | 14/39 | 14/39 |
+| D08_Samsung_GalaxyTab3 | foto | 12/39 | 14/39 | 12/39 | 0/39 | 14/39 | 14/39 | 22/39 | 22/39 |
+| D16_Huawei_P9Lite | foto | 3/38 | 11/38 | 3/38 | 25/38 | 11/38 | 11/38 | 16/38 | 14/38 |
+| D18_Apple_iPhone5c | foto | 0/40 | 4/40 | 0/40 | 0/40 | 3/40 | 6/40 | 8/40 | 8/40 |
+| D24_Xiaomi_RedmiNote3 | foto | 15/39 | 29/39 | 15/39 | 18/39 | 29/39 | 30/39 | 34/39 | 34/39 |
+| D35_Samsung_GalaxyTabA | foto | 20/38 | 38/38 | 20/38 | 0/38 | 38/38 | 38/38 | 35/38 | 35/38 |
+| dalle2 | ia | 15/45 | 15/45 | 44/45 | 44/45 | 15/45 | 23/45 | 13/45 | 13/45 |
+| dalle3 | ia | 4/91 | 4/91 | 78/91 | 78/91 | 5/91 | 5/91 | 7/91 | 8/91 |
+| firefly | ia | 54/91 | 54/91 | 83/91 | 83/91 | 48/91 | 44/91 | 24/91 | 26/91 |
+| glide | ia | 24/45 | 24/45 | 0/45 | 0/45 | 24/45 | 23/45 | 24/45 | 23/45 |
+| midjourney-v5 | ia | 13/91 | 13/91 | 81/91 | 81/91 | 21/91 | 21/91 | 16/91 | 17/91 |
+| stable-diffusion-1-3 | ia | 1/46 | 1/46 | 35/46 | 35/46 | 1/46 | 2/46 | 0/46 | 0/46 |
+| stable-diffusion-1-4 | ia | 2/46 | 2/46 | 38/46 | 38/46 | 2/46 | 4/46 | 3/46 | 3/46 |
+| stable-diffusion-2 | ia | 3/46 | 3/46 | 45/46 | 45/46 | 5/46 | 6/46 | 2/46 | 2/46 |
+| stable-diffusion-xl | ia | 12/45 | 12/45 | 42/45 | 42/45 | 16/45 | 19/45 | 12/45 | 12/45 |
+
+
+===== Treino amp -> resultados/escala_treino_amp
+Treino: 1652 imagens | validação: 542 | condições de teste: ['nat', 'red', 'amp', 'ampF', 'n1024', 'n1024wa', 'n256', 'n256wa']
+  A K=1: acurácia balanceada na validação = 0.627  ({'treino_s': 9.69, 'validacao_img_s': 61.7, 'contextos': 257})
+  A K=2: acurácia balanceada na validação = 0.919  ({'treino_s': 16.99, 'validacao_img_s': 56.0, 'contextos': 52266})
+  -> A: K = 2
+  C K=1: acurácia balanceada na validação = 0.908  ({'treino_s': 5.99, 'validacao_img_s': 53.8, 'contextos': 381})
+  C K=2: acurácia balanceada na validação = 0.965  ({'treino_s': 10.47, 'validacao_img_s': 58.7, 'contextos': 59513})
+  -> C: K = 2
+  teste nat: 819 imagens
+  teste red: 819 imagens
+  teste amp: 819 imagens
+  teste ampF: 819 imagens
+  teste n1024: 819 imagens
+  teste n1024wa: 819 imagens
+  teste n256: 819 imagens
+  teste n256wa: 819 imagens
+
+Escores: C:\Users\CCO2\ppm-image-forensics\resultados\escala_treino_amp\escores.csv (17472 linhas). Empates: 0. Pico de memória: 513.9 MB.
+
+### Geradores conhecidos
+
+| Condição | Método | K | Acurácia bal. (IC 95%) | Sens. IA | Espec. foto | ROC-AUC | VP | FN | VN | FP |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Celular (nativa) | A | 2 | 0.511 (0.494–0.529) | 0.062 | 0.960 | 0.306 | 17 | 256 | 262 | 11 |
+| Celular (nativa) | C | 2 | 0.522 (0.505–0.541) | 0.077 | 0.967 | 0.291 | 21 | 252 | 264 | 9 |
+| Foto reduzida a 1024 px | A | 2 | 0.515 (0.498–0.532) | 0.062 | 0.967 | 0.422 | 17 | 256 | 264 | 9 |
+| Foto reduzida a 1024 px | C | 2 | 0.529 (0.512–0.548) | 0.077 | 0.982 | 0.423 | 21 | 252 | 268 | 5 |
+| IA ampliada · foto nativa | A | 2 | 0.949 (0.930–0.967) | 0.938 | 0.960 | 0.980 | 256 | 17 | 262 | 11 |
+| IA ampliada · foto nativa | C | 2 | 0.974 (0.961–0.987) | 0.982 | 0.967 | 0.995 | 268 | 5 | 264 | 9 |
+| IA ampliada · foto ampliada | A | 2 | 0.564 (0.536–0.593) | 0.938 | 0.190 | 0.667 | 256 | 17 | 52 | 221 |
+| IA ampliada · foto ampliada | C | 2 | 0.516 (0.501–0.532) | 0.982 | 0.051 | 0.647 | 268 | 5 | 14 | 259 |
+| Normalizada 1024 · nat | A | 2 | 0.526 (0.511–0.541) | 0.062 | 0.989 | 0.427 | 17 | 256 | 270 | 3 |
+| Normalizada 1024 · nat | C | 2 | 0.538 (0.524–0.555) | 0.077 | 1.000 | 0.430 | 21 | 252 | 273 | 0 |
+| Normalizada 1024 · WhatsApp | A | 2 | 0.529 (0.513–0.547) | 0.070 | 0.989 | 0.472 | 19 | 254 | 270 | 3 |
+| Normalizada 1024 · WhatsApp | C | 2 | 0.533 (0.518–0.548) | 0.070 | 0.996 | 0.486 | 19 | 254 | 272 | 1 |
+| Normalizada 256 · nat | A | 2 | 0.529 (0.513–0.548) | 0.070 | 0.989 | 0.454 | 19 | 254 | 270 | 3 |
+| Normalizada 256 · nat | C | 2 | 0.538 (0.523–0.556) | 0.081 | 0.996 | 0.457 | 22 | 251 | 272 | 1 |
+| Normalizada 256 · WhatsApp | A | 2 | 0.533 (0.517–0.551) | 0.070 | 0.996 | 0.463 | 19 | 254 | 272 | 1 |
+| Normalizada 256 · WhatsApp | C | 2 | 0.535 (0.519–0.551) | 0.073 | 0.996 | 0.467 | 20 | 253 | 272 | 1 |
+
+| Comparação | Diferença | IC 95% | Cruza zero? |
+|---|---|---|---|
+| C-A (nat) | +0.011 | -0.002 a +0.024 | sim |
+| C-A (red) | +0.015 | +0.001 a +0.028 | não |
+| C-A (amp) | +0.026 | +0.013 a +0.040 | não |
+| C-A (ampF) | -0.048 | -0.073 a -0.024 | não |
+| C-A (n1024) | +0.013 | -0.000 a +0.026 | sim |
+| C-A (n1024wa) | +0.004 | -0.007 a +0.015 | sim |
+| C-A (n256) | +0.009 | -0.006 a +0.024 | sim |
+| C-A (n256wa) | +0.002 | -0.010 a +0.014 | sim |
+
+### Gerador reservado
+
+| Condição | Método | K | Acurácia bal. (IC 95%) | Sens. IA | Espec. foto | ROC-AUC | VP | FN | VN | FP |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Celular (nativa) | A | 2 | 0.511 (0.494–0.530) | 0.062 | 0.960 | 0.340 | 17 | 256 | 262 | 11 |
+| Celular (nativa) | C | 2 | 0.498 (0.485–0.513) | 0.029 | 0.967 | 0.315 | 8 | 265 | 264 | 9 |
+| Foto reduzida a 1024 px | A | 2 | 0.515 (0.497–0.533) | 0.062 | 0.967 | 0.458 | 17 | 256 | 264 | 9 |
+| Foto reduzida a 1024 px | C | 2 | 0.505 (0.493–0.518) | 0.029 | 0.982 | 0.453 | 8 | 265 | 268 | 5 |
+| IA ampliada · foto nativa | A | 2 | 0.734 (0.703–0.766) | 0.509 | 0.960 | 0.831 | 139 | 134 | 262 | 11 |
+| IA ampliada · foto nativa | C | 2 | 0.789 (0.762–0.817) | 0.612 | 0.967 | 0.914 | 167 | 106 | 264 | 9 |
+| IA ampliada · foto ampliada | A | 2 | 0.350 (0.312–0.389) | 0.509 | 0.190 | 0.267 | 139 | 134 | 52 | 221 |
+| IA ampliada · foto ampliada | C | 2 | 0.332 (0.303–0.361) | 0.612 | 0.051 | 0.299 | 167 | 106 | 14 | 259 |
+| Normalizada 1024 · nat | A | 2 | 0.507 (0.495–0.520) | 0.026 | 0.989 | 0.471 | 7 | 266 | 270 | 3 |
+| Normalizada 1024 · nat | C | 2 | 0.507 (0.502–0.515) | 0.015 | 1.000 | 0.483 | 4 | 269 | 273 | 0 |
+| Normalizada 1024 · WhatsApp | A | 2 | 0.513 (0.500–0.527) | 0.037 | 0.989 | 0.497 | 10 | 263 | 270 | 3 |
+| Normalizada 1024 · WhatsApp | C | 2 | 0.507 (0.498–0.518) | 0.018 | 0.996 | 0.516 | 5 | 268 | 272 | 1 |
+| Normalizada 256 · nat | A | 2 | 0.513 (0.499–0.529) | 0.037 | 0.989 | 0.504 | 10 | 263 | 270 | 3 |
+| Normalizada 256 · nat | C | 2 | 0.513 (0.502–0.526) | 0.029 | 0.996 | 0.535 | 8 | 265 | 272 | 1 |
+| Normalizada 256 · WhatsApp | A | 2 | 0.515 (0.503–0.528) | 0.033 | 0.996 | 0.515 | 9 | 264 | 272 | 1 |
+| Normalizada 256 · WhatsApp | C | 2 | 0.511 (0.502–0.524) | 0.026 | 0.996 | 0.550 | 7 | 266 | 272 | 1 |
+
+| Comparação | Diferença | IC 95% | Cruza zero? |
+|---|---|---|---|
+| C-A (nat) | -0.013 | -0.027 a -0.002 | não |
+| C-A (red) | -0.009 | -0.025 a +0.004 | sim |
+| C-A (amp) | +0.055 | +0.030 a +0.080 | não |
+| C-A (ampF) | -0.018 | -0.052 a +0.014 | sim |
+| C-A (n1024) | +0.000 | -0.009 a +0.009 | sim |
+| C-A (n1024wa) | -0.005 | -0.015 a +0.004 | sim |
+| C-A (n256) | -0.000 | -0.011 a +0.012 | sim |
+| C-A (n256wa) | -0.004 | -0.013 a +0.005 | sim |
+
+### Erros por fonte — método C
+
+| Fonte | Classe | Celular (nativa) | Foto reduzida a 1024 px | IA ampliada · foto nativa | IA ampliada · foto ampliada | Normalizada 1024 · nat | Normalizada 1024 · WhatsApp | Normalizada 256 · nat | Normalizada 256 · WhatsApp |
+|---|---|---|---|---|---|---|---|---|---|
+| D02_Apple_iPhone4s | foto | 0/40 | 0/40 | 0/40 | 40/40 | 0/40 | 0/40 | 0/40 | 0/40 |
+| D05_Apple_iPhone5c | foto | 4/39 | 0/39 | 4/39 | 39/39 | 0/39 | 0/39 | 0/39 | 0/39 |
+| D08_Samsung_GalaxyTab3 | foto | 0/39 | 0/39 | 0/39 | 30/39 | 0/39 | 1/39 | 0/39 | 0/39 |
+| D16_Huawei_P9Lite | foto | 0/38 | 5/38 | 0/38 | 38/38 | 0/38 | 0/38 | 0/38 | 0/38 |
+| D18_Apple_iPhone5c | foto | 5/40 | 0/40 | 5/40 | 40/40 | 0/40 | 0/40 | 1/40 | 1/40 |
+| D24_Xiaomi_RedmiNote3 | foto | 0/39 | 0/39 | 0/39 | 39/39 | 0/39 | 0/39 | 0/39 | 0/39 |
+| D35_Samsung_GalaxyTabA | foto | 0/38 | 0/38 | 0/38 | 33/38 | 0/38 | 0/38 | 0/38 | 0/38 |
+| dalle2 | ia | 45/45 | 45/45 | 0/45 | 0/45 | 45/45 | 45/45 | 43/45 | 43/45 |
+| dalle3 | ia | 90/91 | 90/91 | 14/91 | 14/91 | 90/91 | 90/91 | 91/91 | 91/91 |
+| firefly | ia | 86/91 | 86/91 | 78/91 | 78/91 | 91/91 | 90/91 | 89/91 | 89/91 |
+| glide | ia | 25/45 | 25/45 | 0/45 | 0/45 | 25/45 | 27/45 | 25/45 | 27/45 |
+| midjourney-v5 | ia | 89/91 | 89/91 | 14/91 | 14/91 | 88/91 | 88/91 | 85/91 | 86/91 |
+| stable-diffusion-1-3 | ia | 46/46 | 46/46 | 0/46 | 0/46 | 46/46 | 46/46 | 46/46 | 46/46 |
+| stable-diffusion-1-4 | ia | 46/46 | 46/46 | 0/46 | 0/46 | 46/46 | 46/46 | 46/46 | 46/46 |
+| stable-diffusion-2 | ia | 46/46 | 46/46 | 4/46 | 4/46 | 46/46 | 46/46 | 46/46 | 46/46 |
+| stable-diffusion-xl | ia | 44/45 | 44/45 | 1/45 | 1/45 | 44/45 | 44/45 | 45/45 | 45/45 |
+
+
+===== Treino n1024 -> resultados/escala_treino_n1024
+Treino: 3304 imagens | validação: 1084 | condições de teste: ['nat', 'red', 'amp', 'ampF', 'n1024', 'n1024wa', 'n256', 'n256wa']
+  A K=1: acurácia balanceada na validação = 0.697  ({'treino_s': 21.48, 'validacao_img_s': 46.1, 'contextos': 257})
+  A K=2: acurácia balanceada na validação = 0.753  ({'treino_s': 49.69, 'validacao_img_s': 28.1, 'contextos': 61477})
+  -> A: K = 2
+  C K=1: acurácia balanceada na validação = 0.719  ({'treino_s': 16.17, 'validacao_img_s': 32.0, 'contextos': 469})
+  C K=2: acurácia balanceada na validação = 0.752  ({'treino_s': 40.46, 'validacao_img_s': 26.5, 'contextos': 106866})
+  -> C: K = 2
+  teste nat: 819 imagens
+  teste red: 819 imagens
+  teste amp: 819 imagens
+  teste ampF: 819 imagens
+  teste n1024: 819 imagens
+  teste n1024wa: 819 imagens
+  teste n256: 819 imagens
+  teste n256wa: 819 imagens
+
+Escores: C:\Users\CCO2\ppm-image-forensics\resultados\escala_treino_n1024\escores.csv (17472 linhas). Empates: 0. Pico de memória: 699.7 MB.
+
+### Geradores conhecidos
+
+| Condição | Método | K | Acurácia bal. (IC 95%) | Sens. IA | Espec. foto | ROC-AUC | VP | FN | VN | FP |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Celular (nativa) | A | 2 | 0.742 (0.702–0.777) | 0.773 | 0.711 | 0.838 | 211 | 62 | 194 | 79 |
+| Celular (nativa) | C | 2 | 0.782 (0.747–0.817) | 0.817 | 0.747 | 0.866 | 223 | 50 | 204 | 69 |
+| Foto reduzida a 1024 px | A | 2 | 0.668 (0.629–0.707) | 0.773 | 0.564 | 0.762 | 211 | 62 | 154 | 119 |
+| Foto reduzida a 1024 px | C | 2 | 0.707 (0.667–0.745) | 0.817 | 0.597 | 0.792 | 223 | 50 | 163 | 110 |
+| IA ampliada · foto nativa | A | 2 | 0.463 (0.427–0.499) | 0.216 | 0.711 | 0.543 | 59 | 214 | 194 | 79 |
+| IA ampliada · foto nativa | C | 2 | 0.758 (0.722–0.794) | 0.769 | 0.747 | 0.871 | 210 | 63 | 204 | 69 |
+| IA ampliada · foto ampliada | A | 2 | 0.485 (0.449–0.521) | 0.216 | 0.755 | 0.466 | 59 | 214 | 206 | 67 |
+| IA ampliada · foto ampliada | C | 2 | 0.520 (0.480–0.556) | 0.769 | 0.271 | 0.545 | 210 | 63 | 74 | 199 |
+| Normalizada 1024 · nat | A | 2 | 0.690 (0.650–0.728) | 0.755 | 0.626 | 0.782 | 206 | 67 | 171 | 102 |
+| Normalizada 1024 · nat | C | 2 | 0.731 (0.691–0.769) | 0.769 | 0.692 | 0.817 | 210 | 63 | 189 | 84 |
+| Normalizada 1024 · WhatsApp | A | 2 | 0.665 (0.624–0.704) | 0.758 | 0.571 | 0.761 | 207 | 66 | 156 | 117 |
+| Normalizada 1024 · WhatsApp | C | 2 | 0.712 (0.674–0.750) | 0.810 | 0.615 | 0.809 | 221 | 52 | 168 | 105 |
+| Normalizada 256 · nat | A | 2 | 0.663 (0.622–0.702) | 0.751 | 0.575 | 0.712 | 205 | 68 | 157 | 116 |
+| Normalizada 256 · nat | C | 2 | 0.685 (0.644–0.725) | 0.769 | 0.601 | 0.735 | 210 | 63 | 164 | 109 |
+| Normalizada 256 · WhatsApp | A | 2 | 0.672 (0.632–0.711) | 0.766 | 0.579 | 0.727 | 209 | 64 | 158 | 115 |
+| Normalizada 256 · WhatsApp | C | 2 | 0.707 (0.667–0.746) | 0.780 | 0.634 | 0.765 | 213 | 60 | 173 | 100 |
+
+| Comparação | Diferença | IC 95% | Cruza zero? |
+|---|---|---|---|
+| C-A (nat) | +0.040 | +0.015 a +0.070 | não |
+| C-A (red) | +0.038 | +0.011 a +0.067 | não |
+| C-A (amp) | +0.295 | +0.260 a +0.330 | não |
+| C-A (ampF) | +0.035 | -0.012 a +0.083 | sim |
+| C-A (n1024) | +0.040 | +0.012 a +0.069 | não |
+| C-A (n1024wa) | +0.048 | +0.022 a +0.074 | não |
+| C-A (n256) | +0.022 | -0.007 a +0.053 | sim |
+| C-A (n256wa) | +0.035 | +0.008 a +0.064 | não |
+
+### Gerador reservado
+
+| Condição | Método | K | Acurácia bal. (IC 95%) | Sens. IA | Espec. foto | ROC-AUC | VP | FN | VN | FP |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Celular (nativa) | A | 2 | 0.701 (0.662–0.739) | 0.692 | 0.711 | 0.775 | 189 | 84 | 194 | 79 |
+| Celular (nativa) | C | 2 | 0.742 (0.706–0.780) | 0.736 | 0.747 | 0.840 | 201 | 72 | 204 | 69 |
+| Foto reduzida a 1024 px | A | 2 | 0.628 (0.587–0.670) | 0.692 | 0.564 | 0.681 | 189 | 84 | 154 | 119 |
+| Foto reduzida a 1024 px | C | 2 | 0.667 (0.629–0.707) | 0.736 | 0.597 | 0.751 | 201 | 72 | 163 | 110 |
+| IA ampliada · foto nativa | A | 2 | 0.484 (0.444–0.519) | 0.256 | 0.711 | 0.574 | 70 | 203 | 194 | 79 |
+| IA ampliada · foto nativa | C | 2 | 0.590 (0.549–0.631) | 0.432 | 0.747 | 0.731 | 118 | 155 | 204 | 69 |
+| IA ampliada · foto ampliada | A | 2 | 0.505 (0.469–0.542) | 0.256 | 0.755 | 0.527 | 70 | 203 | 206 | 67 |
+| IA ampliada · foto ampliada | C | 2 | 0.352 (0.308–0.393) | 0.432 | 0.271 | 0.286 | 118 | 155 | 74 | 199 |
+| Normalizada 1024 · nat | A | 2 | 0.617 (0.577–0.660) | 0.608 | 0.626 | 0.685 | 166 | 107 | 171 | 102 |
+| Normalizada 1024 · nat | C | 2 | 0.652 (0.613–0.692) | 0.612 | 0.692 | 0.733 | 167 | 106 | 189 | 84 |
+| Normalizada 1024 · WhatsApp | A | 2 | 0.612 (0.569–0.654) | 0.652 | 0.571 | 0.677 | 178 | 95 | 156 | 117 |
+| Normalizada 1024 · WhatsApp | C | 2 | 0.650 (0.609–0.691) | 0.685 | 0.615 | 0.746 | 187 | 86 | 168 | 105 |
+| Normalizada 256 · nat | A | 2 | 0.636 (0.592–0.675) | 0.696 | 0.575 | 0.651 | 190 | 83 | 157 | 116 |
+| Normalizada 256 · nat | C | 2 | 0.689 (0.648–0.726) | 0.777 | 0.601 | 0.707 | 212 | 61 | 164 | 109 |
+| Normalizada 256 · WhatsApp | A | 2 | 0.630 (0.586–0.670) | 0.681 | 0.579 | 0.652 | 186 | 87 | 158 | 115 |
+| Normalizada 256 · WhatsApp | C | 2 | 0.696 (0.652–0.734) | 0.758 | 0.634 | 0.717 | 207 | 66 | 173 | 100 |
+
+| Comparação | Diferença | IC 95% | Cruza zero? |
+|---|---|---|---|
+| C-A (nat) | +0.040 | +0.016 a +0.067 | não |
+| C-A (red) | +0.038 | +0.013 a +0.065 | não |
+| C-A (amp) | +0.106 | +0.068 a +0.144 | não |
+| C-A (ampF) | -0.154 | -0.201 a -0.105 | não |
+| C-A (n1024) | +0.035 | +0.008 a +0.062 | não |
+| C-A (n1024wa) | +0.038 | +0.011 a +0.067 | não |
+| C-A (n256) | +0.053 | +0.019 a +0.088 | não |
+| C-A (n256wa) | +0.066 | +0.033 a +0.099 | não |
+
+### Erros por fonte — método C
+
+| Fonte | Classe | Celular (nativa) | Foto reduzida a 1024 px | IA ampliada · foto nativa | IA ampliada · foto ampliada | Normalizada 1024 · nat | Normalizada 1024 · WhatsApp | Normalizada 256 · nat | Normalizada 256 · WhatsApp |
+|---|---|---|---|---|---|---|---|---|---|
+| D02_Apple_iPhone4s | foto | 14/40 | 22/40 | 14/40 | 28/40 | 18/40 | 22/40 | 21/40 | 18/40 |
+| D05_Apple_iPhone5c | foto | 5/39 | 7/39 | 5/39 | 38/39 | 3/39 | 8/39 | 6/39 | 6/39 |
+| D08_Samsung_GalaxyTab3 | foto | 8/39 | 10/39 | 8/39 | 10/39 | 11/39 | 13/39 | 15/39 | 15/39 |
+| D16_Huawei_P9Lite | foto | 5/38 | 16/38 | 5/38 | 36/38 | 8/38 | 10/38 | 15/38 | 11/38 |
+| D18_Apple_iPhone5c | foto | 4/40 | 5/40 | 4/40 | 39/40 | 3/40 | 6/40 | 6/40 | 6/40 |
+| D24_Xiaomi_RedmiNote3 | foto | 13/39 | 19/39 | 13/39 | 34/39 | 14/39 | 17/39 | 14/39 | 13/39 |
+| D35_Samsung_GalaxyTabA | foto | 20/38 | 31/38 | 20/38 | 14/38 | 27/38 | 29/38 | 32/38 | 31/38 |
+| dalle2 | ia | 22/45 | 22/45 | 7/45 | 7/45 | 22/45 | 18/45 | 22/45 | 23/45 |
+| dalle3 | ia | 4/91 | 4/91 | 38/91 | 38/91 | 7/91 | 5/91 | 12/91 | 13/91 |
+| firefly | ia | 54/91 | 54/91 | 62/91 | 62/91 | 72/91 | 58/91 | 32/91 | 34/91 |
+| glide | ia | 5/45 | 5/45 | 0/45 | 0/45 | 5/45 | 5/45 | 5/45 | 5/45 |
+| midjourney-v5 | ia | 14/91 | 14/91 | 55/91 | 55/91 | 27/91 | 23/91 | 17/91 | 19/91 |
+| stable-diffusion-1-3 | ia | 1/46 | 1/46 | 1/46 | 1/46 | 1/46 | 0/46 | 3/46 | 2/46 |
+| stable-diffusion-1-4 | ia | 4/46 | 4/46 | 2/46 | 2/46 | 4/46 | 4/46 | 6/46 | 6/46 |
+| stable-diffusion-2 | ia | 2/46 | 2/46 | 32/46 | 32/46 | 6/46 | 4/46 | 5/46 | 5/46 |
+| stable-diffusion-xl | ia | 16/45 | 16/45 | 21/45 | 21/45 | 25/45 | 21/45 | 22/45 | 19/45 |
+
+
+===== Treino n256 -> resultados/escala_treino_n256
+Treino: 3304 imagens | validação: 1084 | condições de teste: ['nat', 'red', 'amp', 'ampF', 'n1024', 'n1024wa', 'n256', 'n256wa']
+  A K=1: acurácia balanceada na validação = 0.683  ({'treino_s': 21.66, 'validacao_img_s': 46.3, 'contextos': 257})
+  A K=2: acurácia balanceada na validação = 0.745  ({'treino_s': 53.33, 'validacao_img_s': 25.9, 'contextos': 60002})
+  -> A: K = 2
+  C K=1: acurácia balanceada na validação = 0.708  ({'treino_s': 16.65, 'validacao_img_s': 33.5, 'contextos': 431})
+  C K=2: acurácia balanceada na validação = 0.710  ({'treino_s': 42.85, 'validacao_img_s': 25.1, 'contextos': 100385})
+  -> C: K = 2
+  teste nat: 819 imagens
+  teste red: 819 imagens
+  teste amp: 819 imagens
+  teste ampF: 819 imagens
+  teste n1024: 819 imagens
+  teste n1024wa: 819 imagens
+  teste n256: 819 imagens
+  teste n256wa: 819 imagens
+
+Escores: C:\Users\CCO2\ppm-image-forensics\resultados\escala_treino_n256\escores.csv (17472 linhas). Empates: 0. Pico de memória: 716.7 MB.
+
+### Geradores conhecidos
+
+| Condição | Método | K | Acurácia bal. (IC 95%) | Sens. IA | Espec. foto | ROC-AUC | VP | FN | VN | FP |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Celular (nativa) | A | 2 | 0.731 (0.692–0.769) | 0.696 | 0.766 | 0.810 | 190 | 83 | 209 | 64 |
+| Celular (nativa) | C | 2 | 0.683 (0.645–0.723) | 0.623 | 0.744 | 0.740 | 170 | 103 | 203 | 70 |
+| Foto reduzida a 1024 px | A | 2 | 0.694 (0.654–0.732) | 0.696 | 0.692 | 0.736 | 190 | 83 | 189 | 84 |
+| Foto reduzida a 1024 px | C | 2 | 0.661 (0.621–0.701) | 0.623 | 0.700 | 0.697 | 170 | 103 | 191 | 82 |
+| IA ampliada · foto nativa | A | 2 | 0.634 (0.595–0.671) | 0.502 | 0.766 | 0.753 | 137 | 136 | 209 | 64 |
+| IA ampliada · foto nativa | C | 2 | 0.859 (0.831–0.886) | 0.974 | 0.744 | 0.970 | 266 | 7 | 203 | 70 |
+| IA ampliada · foto ampliada | A | 2 | 0.465 (0.424–0.508) | 0.502 | 0.429 | 0.485 | 137 | 136 | 117 | 156 |
+| IA ampliada · foto ampliada | C | 2 | 0.502 (0.488–0.516) | 0.974 | 0.029 | 0.618 | 266 | 7 | 8 | 265 |
+| Normalizada 1024 · nat | A | 2 | 0.703 (0.662–0.741) | 0.678 | 0.729 | 0.769 | 185 | 88 | 199 | 74 |
+| Normalizada 1024 · nat | C | 2 | 0.685 (0.645–0.726) | 0.619 | 0.751 | 0.736 | 169 | 104 | 205 | 68 |
+| Normalizada 1024 · WhatsApp | A | 2 | 0.703 (0.662–0.741) | 0.703 | 0.703 | 0.767 | 192 | 81 | 192 | 81 |
+| Normalizada 1024 · WhatsApp | C | 2 | 0.701 (0.661–0.740) | 0.670 | 0.733 | 0.761 | 183 | 90 | 200 | 73 |
+| Normalizada 256 · nat | A | 2 | 0.723 (0.686–0.760) | 0.784 | 0.663 | 0.786 | 214 | 59 | 181 | 92 |
+| Normalizada 256 · nat | C | 2 | 0.703 (0.666–0.742) | 0.751 | 0.656 | 0.770 | 205 | 68 | 179 | 94 |
+| Normalizada 256 · WhatsApp | A | 2 | 0.734 (0.697–0.771) | 0.777 | 0.692 | 0.806 | 212 | 61 | 189 | 84 |
+| Normalizada 256 · WhatsApp | C | 2 | 0.731 (0.693–0.767) | 0.773 | 0.689 | 0.805 | 211 | 62 | 188 | 85 |
+
+| Comparação | Diferença | IC 95% | Cruza zero? |
+|---|---|---|---|
+| C-A (nat) | -0.048 | -0.079 a -0.016 | não |
+| C-A (red) | -0.033 | -0.067 a +0.002 | sim |
+| C-A (amp) | +0.225 | +0.190 a +0.262 | não |
+| C-A (ampF) | +0.037 | -0.006 a +0.077 | sim |
+| C-A (n1024) | -0.018 | -0.052 a +0.015 | sim |
+| C-A (n1024wa) | -0.002 | -0.034 a +0.031 | sim |
+| C-A (n256) | -0.020 | -0.053 a +0.013 | sim |
+| C-A (n256wa) | -0.004 | -0.037 a +0.029 | sim |
+
+### Gerador reservado
+
+| Condição | Método | K | Acurácia bal. (IC 95%) | Sens. IA | Espec. foto | ROC-AUC | VP | FN | VN | FP |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Celular (nativa) | A | 2 | 0.652 (0.610–0.691) | 0.538 | 0.766 | 0.745 | 147 | 126 | 209 | 64 |
+| Celular (nativa) | C | 2 | 0.617 (0.577–0.658) | 0.491 | 0.744 | 0.713 | 134 | 139 | 203 | 70 |
+| Foto reduzida a 1024 px | A | 2 | 0.615 (0.571–0.656) | 0.538 | 0.692 | 0.646 | 147 | 126 | 189 | 84 |
+| Foto reduzida a 1024 px | C | 2 | 0.595 (0.554–0.635) | 0.491 | 0.700 | 0.652 | 134 | 139 | 191 | 82 |
+| IA ampliada · foto nativa | A | 2 | 0.634 (0.592–0.674) | 0.502 | 0.766 | 0.737 | 137 | 136 | 209 | 64 |
+| IA ampliada · foto nativa | C | 2 | 0.767 (0.731–0.803) | 0.791 | 0.744 | 0.864 | 216 | 57 | 203 | 70 |
+| IA ampliada · foto ampliada | A | 2 | 0.465 (0.423–0.506) | 0.502 | 0.429 | 0.460 | 137 | 136 | 117 | 156 |
+| IA ampliada · foto ampliada | C | 2 | 0.410 (0.385–0.435) | 0.791 | 0.029 | 0.314 | 216 | 57 | 8 | 265 |
+| Normalizada 1024 · nat | A | 2 | 0.626 (0.583–0.667) | 0.524 | 0.729 | 0.676 | 143 | 130 | 199 | 74 |
+| Normalizada 1024 · nat | C | 2 | 0.619 (0.579–0.657) | 0.487 | 0.751 | 0.687 | 133 | 140 | 205 | 68 |
+| Normalizada 1024 · WhatsApp | A | 2 | 0.636 (0.594–0.676) | 0.568 | 0.703 | 0.688 | 155 | 118 | 192 | 81 |
+| Normalizada 1024 · WhatsApp | C | 2 | 0.647 (0.606–0.684) | 0.560 | 0.733 | 0.721 | 153 | 120 | 200 | 73 |
+| Normalizada 256 · nat | A | 2 | 0.687 (0.646–0.726) | 0.711 | 0.663 | 0.732 | 194 | 79 | 181 | 92 |
+| Normalizada 256 · nat | C | 2 | 0.718 (0.680–0.756) | 0.780 | 0.656 | 0.802 | 213 | 60 | 179 | 94 |
+| Normalizada 256 · WhatsApp | A | 2 | 0.692 (0.651–0.731) | 0.692 | 0.692 | 0.747 | 189 | 84 | 189 | 84 |
+| Normalizada 256 · WhatsApp | C | 2 | 0.723 (0.686–0.761) | 0.758 | 0.689 | 0.818 | 207 | 66 | 188 | 85 |
+
+| Comparação | Diferença | IC 95% | Cruza zero? |
+|---|---|---|---|
+| C-A (nat) | -0.035 | -0.071 a +0.001 | sim |
+| C-A (red) | -0.020 | -0.058 a +0.017 | sim |
+| C-A (amp) | +0.134 | +0.099 a +0.169 | não |
+| C-A (ampF) | -0.055 | -0.098 a -0.014 | não |
+| C-A (n1024) | -0.007 | -0.039 a +0.024 | sim |
+| C-A (n1024wa) | +0.011 | -0.022 a +0.044 | sim |
+| C-A (n256) | +0.031 | -0.004 a +0.067 | sim |
+| C-A (n256wa) | +0.031 | -0.004 a +0.067 | sim |
+
+### Erros por fonte — método C
+
+| Fonte | Classe | Celular (nativa) | Foto reduzida a 1024 px | IA ampliada · foto nativa | IA ampliada · foto ampliada | Normalizada 1024 · nat | Normalizada 1024 · WhatsApp | Normalizada 256 · nat | Normalizada 256 · WhatsApp |
+|---|---|---|---|---|---|---|---|---|---|
+| D02_Apple_iPhone4s | foto | 14/40 | 16/40 | 14/40 | 40/40 | 14/40 | 16/40 | 19/40 | 18/40 |
+| D05_Apple_iPhone5c | foto | 5/39 | 1/39 | 5/39 | 39/39 | 1/39 | 1/39 | 0/39 | 0/39 |
+| D08_Samsung_GalaxyTab3 | foto | 9/39 | 9/39 | 9/39 | 31/39 | 10/39 | 12/39 | 11/39 | 12/39 |
+| D16_Huawei_P9Lite | foto | 5/38 | 17/38 | 5/38 | 38/38 | 7/38 | 9/38 | 18/38 | 12/38 |
+| D18_Apple_iPhone5c | foto | 7/40 | 7/40 | 7/40 | 40/40 | 6/40 | 5/40 | 13/40 | 12/40 |
+| D24_Xiaomi_RedmiNote3 | foto | 10/39 | 10/39 | 10/39 | 39/39 | 8/39 | 8/39 | 13/39 | 10/39 |
+| D35_Samsung_GalaxyTabA | foto | 20/38 | 22/38 | 20/38 | 38/38 | 22/38 | 22/38 | 20/38 | 21/38 |
+| dalle2 | ia | 39/45 | 39/45 | 1/45 | 1/45 | 39/45 | 35/45 | 16/45 | 16/45 |
+| dalle3 | ia | 25/91 | 25/91 | 0/91 | 0/91 | 27/91 | 24/91 | 16/91 | 15/91 |
+| firefly | ia | 71/91 | 71/91 | 52/91 | 52/91 | 70/91 | 59/91 | 23/91 | 30/91 |
+| glide | ia | 0/45 | 0/45 | 0/45 | 0/45 | 0/45 | 0/45 | 0/45 | 0/45 |
+| midjourney-v5 | ia | 43/91 | 43/91 | 5/91 | 5/91 | 43/91 | 37/91 | 21/91 | 21/91 |
+| stable-diffusion-1-3 | ia | 12/46 | 12/46 | 0/46 | 0/46 | 12/46 | 10/46 | 13/46 | 11/46 |
+| stable-diffusion-1-4 | ia | 10/46 | 10/46 | 0/46 | 0/46 | 10/46 | 7/46 | 11/46 | 10/46 |
+| stable-diffusion-2 | ia | 10/46 | 10/46 | 1/46 | 1/46 | 10/46 | 8/46 | 6/46 | 5/46 |
+| stable-diffusion-xl | ia | 32/45 | 32/45 | 5/45 | 5/45 | 33/45 | 30/45 | 22/45 | 20/45 |
+
+# Testes de escala (VISION) — resumo
+
+Acurácia balanceada no teste (IC 95% por bootstrap de cena); entre parênteses, a especificidade (fotos verdadeiras chamadas de foto). Método C; `—` = condição fora do propósito do treino.
+
+## Geradores conhecidos
+
+| Treino | Celular (nativa) | Foto reduzida a 1024 px | IA ampliada · foto nativa | IA ampliada · foto ampliada | Normalizada 1024 · nat | Normalizada 1024 · WhatsApp | Normalizada 256 · nat | Normalizada 256 · WhatsApp |
+|---|---|---|---|---|---|---|---|---|
+| nat | 0.769 (0.75) | 0.654 (0.52) | 0.500 (0.75) | 0.542 (0.83) | 0.646 (0.52) | 0.614 (0.51) | 0.610 (0.42) | 0.619 (0.43) |
+| amp | 0.522 (0.97) | 0.529 (0.98) | 0.974 (0.97) | 0.516 (0.05) | 0.538 (1.00) | 0.533 (1.00) | 0.538 (1.00) | 0.535 (1.00) |
+| n1024 | 0.782 (0.75) | 0.707 (0.60) | 0.758 (0.75) | 0.520 (0.27) | 0.731 (0.69) | 0.713 (0.62) | 0.685 (0.60) | 0.707 (0.63) |
+| n256 | 0.683 (0.74) | 0.661 (0.70) | 0.859 (0.74) | 0.502 (0.03) | 0.685 (0.75) | 0.702 (0.73) | 0.703 (0.66) | 0.731 (0.69) |
+
+## Geradores reservados
+
+| Treino | Celular (nativa) | Foto reduzida a 1024 px | IA ampliada · foto nativa | IA ampliada · foto ampliada | Normalizada 1024 · nat | Normalizada 1024 · WhatsApp | Normalizada 256 · nat | Normalizada 256 · WhatsApp |
+|---|---|---|---|---|---|---|---|---|
+| nat | 0.744 (0.75) | 0.628 (0.52) | 0.430 (0.75) | 0.472 (0.83) | 0.626 (0.52) | 0.626 (0.51) | 0.623 (0.42) | 0.623 (0.43) |
+| amp | 0.498 (0.97) | 0.505 (0.98) | 0.789 (0.97) | 0.332 (0.05) | 0.507 (1.00) | 0.507 (1.00) | 0.513 (1.00) | 0.511 (1.00) |
+| n1024 | 0.742 (0.75) | 0.667 (0.60) | 0.590 (0.75) | 0.352 (0.27) | 0.652 (0.69) | 0.650 (0.62) | 0.689 (0.60) | 0.696 (0.63) |
+| n256 | 0.617 (0.74) | 0.595 (0.70) | 0.767 (0.74) | 0.410 (0.03) | 0.619 (0.75) | 0.646 (0.73) | 0.718 (0.66) | 0.723 (0.69) |
+
