@@ -1,0 +1,1 @@
+Treino e validação nos canais wa; teste em nat, wa, red (execucao.json diz 'ref' por construção).

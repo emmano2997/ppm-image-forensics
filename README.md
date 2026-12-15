@@ -11,6 +11,7 @@ O protocolo completo está em [`docs/Projeto_PPM_Imagens_e_JPEG.pdf`](docs/Proje
 |---|---|
 | [`docs/Projeto_PPM_Imagens_e_JPEG.pdf`](docs/Projeto_PPM_Imagens_e_JPEG.pdf) | protocolo experimental |
 | [`docs/plano_melhorias.md`](docs/plano_melhorias.md) | melhorias ao protocolo: controle de escala (feito, com resultado), roteiro da amostra maior, ... |
+| [`docs/limitacoes_classificador_geral.md`](docs/limitacoes_classificador_geral.md) | limitações para um classificador geral; experimento com celulares e WhatsApp real (VISION), roteamento por canal, abstenção e método D |
 | [`docs/relatorio/relatorio.md`](docs/relatorio/relatorio.md) | relatório completo com os resultados da amostra 180/60/60 (revisar antes de entregar) |
 | [`docs/apresentacao/roteiro.md`](docs/apresentacao/roteiro.md) | roteiro da apresentação de 10 min, figuras e demonstração ao vivo |
 | [`docs/ppm-c.docx`](docs/ppm-c.docx) | como o PPM-C do projeto anterior foi reaproveitado |
@@ -272,6 +273,18 @@ python src/classificar.py --pasta minhas_imagens/
 ```
 
 Os modelos só viram três câmeras Nikon e dois geradores: fora dessas fontes, é uma demonstração.
+
+### Fotos de celular e WhatsApp (VISION)
+
+```bash
+python scripts/baixar_vision.py                  # 40 pares nat/WhatsApp por celular (~3 GB; servidor lento)
+python scripts/experimento_celular.py tudo       # ~40 min: treinos nat, wa, misto; roteamento; abstenção
+python src/classificar.py --modelo celular foto.jpg   # especialista do canal + "inconclusivo"
+```
+
+Resultados em `resultados/celular_resumo.md`; leitura em
+[`docs/limitacoes_classificador_geral.md`](docs/limitacoes_classificador_geral.md). O VISION
+(Shullani et al., 2017) tem licença CC BY-SA 4.0.
 
 ### Amostra e resultados
 

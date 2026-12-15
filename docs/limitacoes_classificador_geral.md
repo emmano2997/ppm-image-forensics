@@ -68,12 +68,65 @@ preserva essa informação no contexto em vez de subtraí-la, continua como trab
 
 ### 3.3 Fotos de celular reais (VISION)
 
-<!-- RESULTADOS_VISION -->
+**Dados.** 1.371 pares nat/natWA de 35 celulares (37–40 por aparelho; 1 foto truncada descartada).
+Teste com 7 aparelhos nunca vistos (iPhone 4s, 2 × iPhone 5c, Galaxy Tab 3, Galaxy Tab A, P9 Lite,
+Redmi Note 3): 273 fotos × 546 imagens de IA por canal. O WhatsApp real do VISION reduz para
+**1280 px e JPEG Q92** (a simulação usou 1600 px e Q75: mais agressiva que o real). A qualidade
+nativa dos celulares fica em Q95–96 na maioria. Luminância igual entre classes (~115): sem o
+problema de brilho do RAISE. Tempo total: 36 min (`resultados/celular_execucao.log`).
+
+Acurácia balanceada, método C (IC 95% por bootstrap de cena; tabela completa, com A e D, em
+`resultados/celular_resumo.md`):
+
+| Modelo | Conhecidos · nat | Conhecidos · WhatsApp | Conhecidos · red | Reservados · nat | Reservados · WhatsApp |
+|---|---|---|---|---|---|
+| Treino nat | **0,769** (0,73–0,81) | 0,586 (0,54–0,63) | 0,654 | 0,744 | 0,604 |
+| Treino WhatsApp | 0,727 | **0,764** (0,73–0,80) | 0,711 | 0,656 | 0,740 |
+| Treino misto (nat + wa + red) | 0,751 | 0,663 | 0,692 | 0,709 | 0,637 |
+| **Roteado** (detector de canal → especialista) | **0,764** | **0,764** | 0,637 | **0,742** | **0,740** |
+
+Leituras:
+
+1. **Celular é muito mais difícil que o RAISE** (0,77 contra 0,94 no melhor caso). Parte é o
+   domínio (fotos já em JPEG, processamento do aparelho), parte é que o RAISE tinha os atalhos de
+   escala e brilho.
+2. **WhatsApp derruba o modelo de celular nativo para 0,586**, perto do acaso, principalmente por
+   falsos positivos: a especificidade cai de 0,747 para 0,436 (mais da metade das fotos vira IA),
+   enquanto a sensibilidade cai pouco (0,791 → 0,736). É o mesmo efeito da simulação.
+3. **Rotear resolve o canal**: o detector (qualidade JPEG ≤ 94 e lado ≤ 1344 px) acertou todas as
+   546 fotos de teste e 1.047 de 1.092 imagens de IA (as 45 restantes são IA pequena com Q90–93,
+   genuinamente ambíguas). O roteado fica em 0,764 nos dois canais, contra 0,586 (só nat) e 0,663
+   (misto) no WhatsApp. **O misto confirma a simulação: um modelo único perde para especialistas.**
+4. **Controle de escala (`red`)**: reduzir a foto nativa a 1024 px leva C de 0,769 para 0,654
+   (modelo nat; especificidade 0,747 → 0,517). Como no RAISE, parte do sinal é "ruído de sensor
+   em resolução nativa". Uma foto
+   reduzida e não comprimida pelo WhatsApp é hoje o pior caso do roteador (0,637): ela vai para o
+   especialista nat, que não viu fotos reduzidas.
+5. **Abstenção funciona**: rejeitando os 30% de menor |d| (limiar da validação), C sobe de 0,769
+   para 0,867 (nat) e de 0,764 para 0,804 (WhatsApp); nos geradores reservados, de 0,744 para
+   0,847 (nat). A cobertura no teste ficou próxima da alvo (70% → 62–71%).
+6. **Erros concentrados** (roteado, C, taxa de erro):
+   - aparelhos: Galaxy Tab A 53% (nat) e 100% (red), iPhone 4s 38%, Redmi Note 3 38%; iPhone 5c
+     0–10%. A especificidade depende muito do aparelho, então a validação precisa ser por aparelho.
+   - geradores: **Firefly 59%** (JPEG na origem, 2048–2688 px, escala de foto), GLIDE 47% no canal
+     nat (256 px: imagem inteira no recorte), SDXL 31–44%, DALL·E 2 36–53%. SD 1.x e DALL·E 3 ≤ 7%.
+7. **Método D** não melhora C nos celulares (diferenças dentro do IC), exceto um pouco no treino
+   misto e no controle `red` (+0,01 a +0,03, sem significância).
+
+**Conclusão prática.** Para foto de celular e WhatsApp, o PPM de resíduos funciona como
+**triagem** (≈ 0,76; ≈ 0,80–0,87 com 30% de "inconclusivo"), não como veredito. As medidas que mais
+renderam: partição por aparelho (mede o que importa), especialista por canal com detector pelo
+arquivo e abstenção. O classificador de linha de comando já usa as três
+(`python src/classificar.py --modelo celular imagem.jpg`).
 
 ---
 
 ## 4. O que ainda falta (em ordem de retorno esperado)
 
+0. **Especialista para fotos reduzidas** (canal `red`): fotos redimensionadas sem o JPEG do
+   WhatsApp (redes sociais, captura de tela, edição) caem no especialista nat e erram mais. O
+   próximo passo natural é um terceiro especialista e um detector que use também a presença de
+   EXIF da câmera (fotos reduzidas por apps costumam perder o EXIF).
 1. **Juntar os ramos** `amostra-maior` e `varios-recortes` a este: amostra maior e média de
    recortes reduzem o ruído da medida (L8, L10) e valem para todos os canais.
 2. **Mais canais reais**: Facebook (o VISION tem `natFBH`/`natFBL`), Instagram, capturas de tela.

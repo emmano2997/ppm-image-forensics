@@ -12,7 +12,8 @@ Situação: ⬜ pendente · ✅ feito
 | 2 | Aumentar a amostra de cenas | Muda os tamanhos das partições | Download | ⬜ (roteiro abaixo) |
 | 3 | Declarar JPEG prévio das imagens sintéticas | Não | Já feito na auditoria | ✅ auditoria · ⬜ relatório |
 | 4 | Vários recortes por imagem | Muda a medida por imagem | Baixo | ⬜ |
-| 5 | Contexto 2D no PPM (pixel de cima) | Novo método (extensão) | Médio | ⬜ |
+| 5 | Contexto 2D no PPM (pixel de cima) | Novo método (extensão) | Médio | ⬜ contexto · ✅ predição 2D (método D, não supera C) |
+| 6 | Fotos de celular, WhatsApp real, roteamento e abstenção | Novo experimento | Download | ✅ ver [`limitacoes_classificador_geral.md`](limitacoes_classificador_geral.md) |
 | — | Agrupar fotos em sequência na mesma partição | Não (já pedido na p. 3) | — | ✅ |
 
 ---
@@ -132,6 +133,12 @@ acima seria uma extensão natural, bem dentro de teoria da informação.
 **Como implementar.** `StaticPPM` já aceita chaves de 64 bits; bastaria montar a chave com
 (esquerda, acima) em vez de (esquerda, esquerda²), num novo método "D". Melhor como trabalho futuro
 no relatório do que dentro do prazo.
+
+**Feito em parte (15/12/2026).** Como primeiro passo, sem mexer no C++, o método **D** usa o
+contexto 2D na *predição*: PPM do resíduo do preditor MED do JPEG-LS (esquerda, cima, diagonal),
+com o mesmo alfabeto e orçamento de C (`--metodos A B C C0 D`). No RAISE, D − C = −0,033 na
+referência (IC −0,075 a 0,000) e −0,050 com as fotos reduzidas (IC sem zero); nos celulares, D ≈ C.
+O contexto 2D dentro do PPM continua pendente.
 
 ---
 

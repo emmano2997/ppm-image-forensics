@@ -202,18 +202,24 @@ def preparar_dados():
     n_fotos = Counter(f["particao"] for f in fotos)
     ias = []
     for part, lista in cenas_part.items():
+        # Uma imagem de IA por foto. Se houver mais fotos que cenas, a cena volta com outro gerador
+        # (i e i + len(lista) caem em geradores diferentes); cenas nunca cruzam partições e o
+        # bootstrap reamostra por cena, então as imagens da mesma cena ficam juntas.
         n = n_fotos[part]
-        if n > len(lista):
-            sys.exit(f"Cenas insuficientes em {part}: {len(lista)} < {n}")
-        for i, c in enumerate(lista[:n]):
-            g = CONHECIDOS[i % len(CONHECIDOS)]
+        if n > len(lista) * (len(RESERVADOS) if part == "teste" else len(CONHECIDOS)):
+            sys.exit(f"Cenas insuficientes em {part}: {len(lista)} para {n} fotos")
+        for i in range(n):
+            c, g = lista[i % len(lista)], CONHECIDOS[i % len(CONHECIDOS)]
             ias.append(dict(id=f"{c}_{g}", cena=c, gerador=g, cenario="principal", particao=part,
                             arquivo=str(disponiveis[g][c])))
         if part == "teste":
-            for i, c in enumerate(lista[:n]):
-                g = RESERVADOS[i % len(RESERVADOS)]
+            for i in range(n):
+                c, g = lista[i % len(lista)], RESERVADOS[i % len(RESERVADOS)]
                 ias.append(dict(id=f"{c}_{g}", cena=c, gerador=g, cenario="externo", particao=part,
                                 arquivo=str(disponiveis[g][c])))
+    repetidas = [k for k, v in Counter(r["id"] for r in ias).items() if v > 1]
+    if repetidas:  # acontece se len(cenas da partição) e o número de geradores não forem coprimos
+        sys.exit(f"Imagens de IA repetidas: {repetidas[:5]}")
     print(f"IA: {len(ias)} imagens ({Counter((r['particao'], r['cenario']) for r in ias)})")
 
     # --- processamento -----------------------------------------------------------------------------
@@ -306,8 +312,10 @@ def roteamento(avaliar):
     base = preparar.ler_csv(CSV_BASE)
     pred = detector_canal(base)
     teste = [r for r in base if r["particao"] == "teste"]
-    ok = sum(pred[(r["id_imagem"], r["condicao"])] == r["condicao"] for r in teste)
-    print(f"  acerto do detector no teste: {ok}/{len(teste)}")
+    # o controle red não é um canal que o detector prevê: o acerto só conta nat e wa
+    real = [r for r in teste if r["condicao"] in ("nat", "wa")]
+    ok = sum(pred[(r["id_imagem"], r["condicao"])] == r["condicao"] for r in real)
+    print(f"  acerto do detector no teste (nat e wa): {ok}/{len(real)}")
     por_classe = Counter((r["classe"], r["condicao"], pred[(r["id_imagem"], r["condicao"])]) for r in teste)
     for k, v in sorted(por_classe.items()):
         print(f"    {k[0]:5s} canal real {k[1]:3s} -> previsto {k[2]:3s}: {v}")
@@ -322,7 +330,7 @@ def roteamento(avaliar):
         w.writerows(linhas)
     (saida / "execucao.json").write_text(json.dumps(dict(
         modo="roteado: cada imagem de teste pontuada pelo especialista do canal previsto",
-        acerto_detector=f"{ok}/{len(teste)}"), indent=2, ensure_ascii=False), encoding="utf-8")
+        acerto_detector_nat_wa=f"{ok}/{len(real)}"), indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"\n===== Roteado (especialista do canal previsto) -> {preparar.rel(saida)}")
     avaliar.avaliar(saida, derivados_csv=CSV_BASE, figuras=False)
 
