@@ -7,3 +7,5 @@ scikit-learn==1.7.2
 matplotlib==3.10.9
 pytest==9.2.0
 psutil                 # opcional: pico de memória no Windows
+pyarrow==26.0.1        # opcional: scripts/baixar_openfake.py
+huggingface_hub==2.7.0 # opcional: scripts/baixar_openfake.py

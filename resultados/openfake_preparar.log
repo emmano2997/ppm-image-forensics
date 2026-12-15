@@ -1,0 +1,28 @@
+﻿OpenFake: 6336 imagens; Counter({('of_treino', 'treino', 'ia'): 1551, ('reddit', 'teste', 'ia'): 1435, ('reddit', 'teste', 'foto'): 1435, ('of_reservado', 'teste', 'ia'): 841, ('of_treino', 'teste', 'ia'): 666, ('of_treino', 'validacao', 'ia'): 408})
+  500/6336 (0 erros)
+  1000/6336 (0 erros)
+  1500/6336 (0 erros)
+  2000/6336 (0 erros)
+  2500/6336 (0 erros)
+  3000/6336 (0 erros)
+  3500/6336 (0 erros)
+  4000/6336 (0 erros)
+.\.venv\Scripts\python.exe : C:\Users\CCO2\ppm-image-forensics\.venv\Lib\site-packages\PIL\Image.py:3578: 
+DecompressionBombWarning: Image size (97783752 pixels) exceeds limit of 89478485 pixels, could be decompression bomb 
+DOS attack.
+No linha:2 caractere:1
++ .\.venv\Scripts\python.exe scripts\experimento_openfake.py preparar * ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\CCO2\p...omb DOS attack.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+  4500/6336 (0 erros)
+C:\Users\CCO2\ppm-image-forensics\.venv\Lib\site-packages\PIL\Image.py:3578: DecompressionBombWarning: Image size 
+(130153189 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+  5000/6336 (0 erros)
+  5500/6336 (0 erros)
+  6000/6336 (0 erros)
+  6336/6336 (0 erros)
+56094 recortes em data/derivados_openfake.csv; 0 erros

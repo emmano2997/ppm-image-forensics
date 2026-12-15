@@ -155,9 +155,41 @@ um modelo único treinado nas versões nat e WhatsApp, sem roteamento).
   2. um nível de normalização intermediário, como lado menor 512 px;
   3. a escala da imagem como entrada do próprio modelo, em vez de descartá-la.
 
+### 3.5 IA recente e maior de origem (OpenFake) × fotos de celular
+
+`scripts/baixar_openfake.py` + `scripts/experimento_openfake.py`. Fontes de IA, todas do OpenFake (Livernoche et al., 2025, CC BY-NC 4.0), um arquivo de cada:
+- **`core`:** 3.466 imagens de 20 geradores de 2025.
+  - 13 geradores entram no treino: Z-Image, FLUX.2-klein, Illustrious, Veo 3 etc.
+  - 7 ficam reservados, só no teste: GPT-Image-1.5/2, Midjourney 7, Nano Banana Pro, Seedream 5, Sora 2 e Ideogram 2.
+  - O lado maior mediano fica entre 1024 e 1536 px, com uma parte de até 6144 px.
+- **`reddit`:** 1.435 imagens de IA e 1.435 fotos postadas em subreddits, usadas como vieram. As fotos são JPEG com lado maior mediano de 3456 px.
+
+As fotos de teste são as mesmas dos 7 celulares do VISION. Método C, acurácia balanceada (especificidade / sensibilidade). Tabela completa e erro por gerador em `resultados/openfake_resumo.md`.
+
+| Canal nat | Synthbuster conhecidos | Synthbuster reservados | OpenFake reservados | OpenFake ≥ 2000 px | Reddit |
+|---|---|---|---|---|---|
+| treino só Synthbuster | 0,769 | 0,744 | 0,689 | 0,591 (0,75 / 0,43) | 0,489 (0,53 / 0,44) |
+| **+ OpenFake no treino** | **0,793** | **0,777** | **0,765** | **0,733** (0,77 / 0,70) | 0,614 (**0,27** / 0,95) |
+
+1. **O modelo treinado no Synthbuster não reconhece geradores recentes:**
+   - imagens de IA com tamanho de foto (≥ 2000 px): 0,59;
+   - por gerador, erram muito Seedream 5 (82%), Veo 3 (62%), Nano Banana Pro (63%) e Midjourney 7 (43%).
+2. **Treinar com IA maior e recente de origem melhora tudo no canal nat, até o Synthbuster:**
+   - geradores do OpenFake nunca vistos: 0,689 → 0,765;
+   - imagens de IA com tamanho de foto: 0,59 → 0,73;
+   - especificidade: 0,75 → 0,77;
+   - Nano Banana Pro: erro de 63% para 5%; Midjourney 7: de 43% para 21%.
+
+   É a versão correta da ideia "IA no tamanho de foto": com imagens que já nascem grandes, e não ampliadas.
+3. **No Reddit as fotos verdadeiras viram IA:** só 22% a 53% delas são reconhecidas como foto, conforme o treino. Elas são grandes (≈ 3456 px), então não é o tamanho. São fotos de fotógrafos, com câmeras dedicadas e edição (redução de ruído, nitidez, exportação do Lightroom), muito mais lisas e compressíveis que as de celular de 2016. O modelo de "foto" só conhece o VISION, e **o gargalo passa a ser a diversidade de fotos**, não mais a de IA.
+4. Nos canais wa, n1024 e n256, incluir o OpenFake também melhora os geradores novos, mas troca parte da especificidade por sensibilidade (wa: 0,73 → 0,67). O canal nat continua o melhor lugar para esse ganho.
+
 ---
 
 ## 4. O que ainda falta (em ordem de retorno esperado)
+
+- **(novo, prioridade)** **Fotos verdadeiras mais variadas no treino:** fotos de câmeras dedicadas e editadas (Reddit, Flickr, RAISE em JPEG, DOCCI) e de celulares recentes. A seção 3.5 mostra que é aí que o modelo erra agora.
+- **(novo)** **Usar o OpenFake inteiro:** são 13 arquivos de teste e ~2,3 milhões de imagens no treino, com geradores mais variados. Deve entrar como padrão no `classificar.py --modelo celular`, canal nat.
 
 0. **Especialista para fotos reduzidas** (canal `red`): fotos redimensionadas sem o JPEG do
    WhatsApp (redes sociais, captura de tela, edição) caem no especialista nat e erram mais. O

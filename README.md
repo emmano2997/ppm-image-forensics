@@ -281,9 +281,13 @@ python scripts/baixar_vision.py                  # 40 pares nat/WhatsApp por cel
 python scripts/experimento_celular.py tudo       # ~40 min: treinos nat, wa, misto; roteamento; abstenção
 python src/classificar.py --modelo celular foto.jpg   # especialista do canal + "inconclusivo"
 python scripts/experimento_escala.py tudo        # ~45 min: IA ampliada × escala normalizada
+python scripts/baixar_openfake.py core --shards 0             # IA de 2025 (OpenFake, ~5 GB)
+python scripts/baixar_openfake.py reddit --shards 0 --reais   # IA e fotos do Reddit (~5 GB)
+python scripts/experimento_openfake.py tudo      # ~40 min: treino com e sem OpenFake
 ```
 
-Resultados em `resultados/celular_resumo.md` e `resultados/escala_resumo.md`; leitura em
+Resultados em `resultados/celular_resumo.md`, `resultados/escala_resumo.md` e
+`resultados/openfake_resumo.md`; leitura em
 [`docs/limitacoes_classificador_geral.md`](docs/limitacoes_classificador_geral.md). O VISION
 (Shullani et al., 2017) tem licença CC BY-SA 4.0.
 
