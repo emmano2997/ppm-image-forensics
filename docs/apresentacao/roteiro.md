@@ -1,5 +1,11 @@
 # Roteiro da apresentação (10 min)
 
+> **Slides prontos:** [`slides.pdf`](slides.pdf) (18 slides). Os slides 1 a 11 são os do deck
+> original ([`slides_v1.pdf`](slides_v1.pdf), com as versões V2 e V3 da amostra); os slides 12 a 18
+> (extensão, conclusões, demonstração e próximos passos) vêm de
+> [`slides_extensao.html`](slides_extensao.html), com o mesmo design. Para regerar:
+> `pip install pymupdf` e `python docs/apresentacao/montar_slides.py docs/apresentacao/slides_v1.pdf docs/apresentacao/slides.pdf`.
+
 Proposta de 13 slides com o tempo de cada um, as figuras que já existem em `resultados/` e a
 demonstração ao vivo no fim. Os números dos slides 6 a 8 são da amostra 180 / 60 / 60, conferidos
 contra `resultados/*/metricas.md` (versão commitada, gerada com os 320 NEF completos); os dos slides

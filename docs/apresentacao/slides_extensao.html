@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Slides da extensão (12 a 18)</title>
+<!-- Slides 12 a 18 do deck "Fotografia ou imagem de IA? Classificação por compressão PPM".
+     Os slides 1 a 11 são os originais. Gerar o PDF completo:
+     python docs/apresentacao/montar_slides.py <pdf antigo> <saida.pdf> -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@500;700&display=block" rel="stylesheet">
+<style>
+  :root {
+    --navy: #14213d; --bg: #f7f6f2; --alt: #eceae3; --card: #fffdf9; --green: #00795f; --mint: #5fd4b4;
+    --body: #4a5568; --muted: #6b7280; --pale: #bfd0e0; --code: #0b1528; --head-dark: #202c46;
+    --blue: #257de0; --orange: #f47230; --teal: #00b894; --border: #d6d4ce; --head-light: #e1dfd8; --track: #e3e1d9;
+  }
+  @page { size: 1920px 1080px; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Inter", sans-serif; color: var(--body); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .slide { width: 1920px; height: 1080px; padding: 134px 128px 0; position: relative; overflow: hidden;
+           background: var(--bg); page-break-after: always; break-after: page; }
+  .slide.alt { background: var(--alt); }
+  .slide.dark { background: var(--navy); color: var(--pale); }
+  .eyebrow { font-weight: 600; font-size: 23px; letter-spacing: .08em; text-transform: uppercase; color: var(--green); line-height: 1; }
+  .dark .eyebrow { color: var(--mint); }
+  h1 { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 64px; line-height: 1.1; color: var(--navy);
+       margin: 26px 0 0; letter-spacing: -.005em; }
+  .dark h1 { color: var(--bg); }
+  h3 { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 30px; color: var(--navy); margin: 0 0 10px; line-height: 1.2; }
+  .dark h3 { color: var(--bg); }
+  p { margin: 0; font-size: 27px; line-height: 1.45; }
+  b { color: var(--navy); font-weight: 700; }
+  .dark b { color: var(--bg); }
+  .card { background: var(--card); border-radius: 12px; padding: 34px 40px; }
+  .foot { position: absolute; left: 128px; right: 128px; bottom: 74px; font-size: 21px; color: var(--muted); line-height: 1.4; }
+  .dark .foot { color: var(--pale); }
+  .mono { font-family: "JetBrains Mono", monospace; }
+
+  /* barras (como no slide de resultado) */
+  .bars { display: grid; grid-template-columns: 330px 390px 150px; align-items: center; row-gap: 30px; column-gap: 24px; }
+  .bars .lab { font-size: 28px; color: var(--body); line-height: 1.2; }
+  .bars .lab b { font-weight: 700; }
+  .track { height: 54px; background: var(--track); border-radius: 8px; position: relative; overflow: hidden; }
+  .fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 8px; }
+  .val { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 36px; color: var(--navy); }
+  .note { font-size: 22px; color: var(--body); line-height: 1.45; margin-top: 28px; }
+  .stack { display: flex; flex-direction: column; gap: 24px; }
+  .stack .card h3 { font-family: "Space Grotesk", sans-serif; font-size: 29px; margin-bottom: 8px; }
+  .stack .card p { font-size: 25px; }
+
+  /* tabela clara (como "O que mudamos depois") */
+  .tbl { border: 1.5px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .tbl.tdark { border-color: #2c3a57; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: 15px 22px; font-size: 26px; border-bottom: 1.5px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  th { background: var(--head-light); font-weight: 400; color: var(--navy); }
+  td { color: var(--body); }
+  td:first-child { font-weight: 700; color: #4a5568; }
+  tr.best td { background: var(--card); color: var(--navy); box-shadow: 2px 0 0 var(--card); }
+  tr.best td:first-child { color: var(--navy); }
+  td.num, th.num { text-align: center; }
+
+  /* tabela escura (demonstração) */
+  .tdark th { background: var(--head-dark); color: var(--bg); border-bottom-color: #2c3a57; }
+  .tdark td { color: var(--bg); border-bottom-color: #2c3a57; font-weight: 400; }
+  .tdark td:first-child { color: var(--bg); font-weight: 400; }
+  .code { background: var(--code); border-radius: 10px; padding: 38px 32px; font-family: "JetBrains Mono", monospace;
+          font-size: 24px; line-height: 1.55; color: var(--pale); white-space: pre; }
+
+  /* números grandes */
+  .big { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 84px; line-height: 1; color: var(--navy); letter-spacing: -.02em; }
+  .dark .big { color: var(--bg); }
+  .accent { height: 8px; border-radius: 12px 12px 0 0; }
+  .cards4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 50px; }
+  .cards4 .card { border-radius: 0 0 12px 12px; padding: 30px 32px 36px; min-height: 290px; }
+  .cards4 .card h3 { font-size: 30px; }
+  .cards4 .card p { font-size: 25px; }
+  ul.bul { margin: 44px 0 0; padding-left: 36px; }
+  ul.bul li { font-size: 30px; line-height: 1.4; margin-bottom: 18px; color: var(--body); }
+</style>
+</head>
+<body>
+
+<!-- 12 · celular e WhatsApp -->
+<section class="slide">
+  <div class="eyebrow">Extensão · fotos de celular (VISION)</div>
+  <h1>No celular, o WhatsApp faz a foto parecer IA</h1>
+  <div style="display:grid; grid-template-columns: 920px 1fr; gap: 80px; margin-top: 52px;">
+    <div style="padding-top: 70px;">
+      <div class="bars">
+        <div class="lab"><b>Nativo</b> · foto nativa</div>
+        <div class="track"><div class="fill" style="width:53.8%; background:var(--blue)"></div></div><div class="val">76,9%</div>
+        <div class="lab"><b>Nativo</b> · WhatsApp</div>
+        <div class="track"><div class="fill" style="width:17.2%; background:var(--orange)"></div></div><div class="val">58,6%</div>
+        <div class="lab"><b>Roteado</b> · foto nativa</div>
+        <div class="track"><div class="fill" style="width:52.8%; background:var(--teal)"></div></div><div class="val">76,4%</div>
+        <div class="lab"><b>Roteado</b> · WhatsApp</div>
+        <div class="track"><div class="fill" style="width:52.8%; background:var(--teal)"></div></div><div class="val">76,4%</div>
+      </div>
+      <div class="note">Acurácia balanceada, método C; barras de 50% (acaso) a 100%. <b style="color:var(--body)">Nativo</b>: um modelo treinado só com fotos nativas. <b style="color:var(--body)">Roteado</b>: um especialista por canal. Teste: 7 celulares nunca vistos, 273 fotos e 546 imagens de IA por canal.</div>
+    </div>
+    <div class="stack">
+      <div class="card"><h3>35 celulares, partição por aparelho</h3><p>Cada foto na versão nativa e na que passou pelo WhatsApp real (1280 px, Q92). A IA recebe o mesmo JPEG.</p></div>
+      <div class="card"><h3>WhatsApp: 56% das fotos viram IA</h3><p>A redução apaga o ruído de sensor. A especificidade cai de 75 para 44%.</p></div>
+      <div class="card"><h3>Detector de canal + especialista</h3><p>Pela qualidade JPEG e pelo tamanho do arquivo. Com 30% de “inconclusivo”: 76,9 → 86,7%.</p></div>
+    </div>
+  </div>
+  <div class="foot">VISION (Shullani et al., 2017). IA: 6 geradores do Synthbuster no treino; DALL·E 3, Midjourney v5 e Firefly só no teste.</div>
+</section>
+
+<!-- 13 · ampliar a IA -->
+<section class="slide dark">
+  <div class="eyebrow">Extensão · e se a IA tiver tamanho de foto?</div>
+  <h1>Ampliar a IA ensina interpolação, não IA</h1>
+  <p style="margin-top: 40px; font-size: 28px; max-width: 1500px;">Teste: treinar com as imagens de IA ampliadas (LANCZOS) até o tamanho das fotos de celular, 3264 px.</p>
+  <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap: 64px; margin-top: 70px;">
+    <div><div class="big">97,4%</div><h3 style="margin-top: 26px;">Como no treino</h3><p style="font-size: 25px;">Foto nativa × IA ampliada. A validação parecia ótima.</p></div>
+    <div><div class="big">5%</div><h3 style="margin-top: 26px;">Foto ampliada vira IA</h3><p style="font-size: 25px;">Só 5% das fotos reduzidas e ampliadas de volta são reconhecidas como foto.</p></div>
+    <div><div class="big">52,2%</div><h3 style="margin-top: 26px;">IA sem ampliar passa</h3><p style="font-size: 25px;">Com a IA no tamanho do próprio gerador, o modelo fica perto do acaso.</p></div>
+  </div>
+  <p style="margin-top: 76px; font-size: 28px;"><b>Saída:</b> usar imagens de IA que já nascem grandes, em vez de ampliar as pequenas.</p>
+</section>
+
+<!-- 14 · OpenFake -->
+<section class="slide">
+  <div class="eyebrow">Extensão · IA de 2025 (OpenFake)</div>
+  <h1>IA recente e grande de origem no treino</h1>
+  <div style="display:grid; grid-template-columns: 920px 1fr; gap: 80px; margin-top: 52px;">
+    <div style="padding-top: 20px;">
+      <div style="display:flex; gap: 36px; font-size: 22px; margin-bottom: 26px;">
+        <span><span style="display:inline-block;width:22px;height:22px;border-radius:5px;background:var(--blue);vertical-align:-4px;margin-right:10px"></span>treino só com Synthbuster</span>
+        <span><span style="display:inline-block;width:22px;height:22px;border-radius:5px;background:var(--teal);vertical-align:-4px;margin-right:10px"></span>+ OpenFake no treino</span>
+      </div>
+      <div class="bars" style="row-gap: 14px;">
+        <div class="lab" style="grid-row: span 2;">Synthbuster<br>conhecidos</div>
+        <div class="track"><div class="fill" style="width:53.8%; background:var(--blue)"></div></div><div class="val">76,9%</div>
+        <div class="track"><div class="fill" style="width:58.6%; background:var(--teal)"></div></div><div class="val">79,3%</div>
+        <div class="lab" style="grid-row: span 2; margin-top: 24px;">OpenFake<br>nunca vistos</div>
+        <div class="track" style="margin-top: 24px;"><div class="fill" style="width:37.8%; background:var(--blue)"></div></div><div class="val" style="margin-top: 24px;">68,9%</div>
+        <div class="track"><div class="fill" style="width:53%; background:var(--teal)"></div></div><div class="val">76,5%</div>
+        <div class="lab" style="grid-row: span 2; margin-top: 24px;">IA com tamanho<br>de foto (≥ 2000 px)</div>
+        <div class="track" style="margin-top: 24px;"><div class="fill" style="width:18.2%; background:var(--blue)"></div></div><div class="val" style="margin-top: 24px;">59,1%</div>
+        <div class="track"><div class="fill" style="width:46.6%; background:var(--teal)"></div></div><div class="val">73,3%</div>
+      </div>
+      <div class="note">Acurácia balanceada, método C, canal nativo; mesmas fotos de celular no teste.</div>
+    </div>
+    <div class="stack">
+      <div class="card"><h3>Nano Banana Pro: 63% → 5% de erro</h3><p>Midjourney 7: de 43% para 21%. Seedream 5 errava 82% só com o Synthbuster.</p></div>
+      <div class="card"><h3>Novo gargalo: fotos de câmera</h3><p>Só 27% das fotos postadas no Reddit foram reconhecidas como foto. O modelo de foto só conhecia celulares de 2016.</p></div>
+    </div>
+  </div>
+  <div class="foot">OpenFake (Livernoche et al., 2025): 20 geradores de 2025, lado maior de 1024 a 6144 px; 13 no treino e 7 só no teste.</div>
+</section>
+
+<!-- 15 · dois modelos de foto -->
+<section class="slide alt">
+  <div class="eyebrow">Extensão · fotos de câmera (Pexels, Reddit, DOCCI)</div>
+  <h1>Dois modelos de foto: celular e câmera</h1>
+  <p style="margin-top: 34px; font-size: 28px; color: var(--navy);">Vale o modelo de foto que comprime melhor: <span class="mono" style="font-size: 27px;">d = min(h_celular, h_câmera) − h_IA − τ</span></p>
+  <div class="tbl" style="margin-top: 34px;"><table>
+    <tr><th>Modelo de foto</th><th class="num">Celulares (novos)</th><th class="num">Pexels</th><th class="num">Reddit</th><th class="num">DOCCI (nunca visto)</th></tr>
+    <tr><td>Só celulares (VISION)</td><td class="num">81,7%</td><td class="num">61,3%</td><td class="num">56,9%</td><td class="num">55,0%</td></tr>
+    <tr><td>Um modelo único com tudo</td><td class="num">63,6%</td><td class="num">83,2%</td><td class="num">76,9%</td><td class="num">77,7%</td></tr>
+    <tr class="best"><td>Dois modelos de foto</td><td class="num"><b>76,3%</b></td><td class="num"><b>83,8%</b></td><td class="num"><b>76,1%</b></td><td class="num"><b>75,1%</b></td></tr>
+    <tr><td>Dois modelos + “inconclusivo”</td><td class="num">81,7%</td><td class="num">89,1%</td><td class="num">82,1%</td><td class="num">80,3%</td></tr>
+  </table></div>
+  <p style="margin-top: 40px; font-size: 30px; color: var(--navy); max-width: 1600px;">Fora do WhatsApp: de 75 a 84% em todas as fontes de foto. <b>Depois do WhatsApp, foto de câmera e IA se confundem (~60%).</b></p>
+  <div class="foot">Acurácia balanceada de cada fonte de foto contra toda a IA de teste, canal nativo. Fotos: Pexels 1.943, Reddit 1.390 (treino) e 1.435 (teste), DOCCI 1.179 (só teste). “Inconclusivo”: 20% das margens menores na validação.</div>
+</section>
+
+<!-- 16 · conclusões -->
+<section class="slide">
+  <div class="eyebrow">Conclusões</div>
+  <h1>O que se sustenta e o que depende</h1>
+  <div class="cards4">
+    <div><div class="accent" style="background:var(--teal)"></div><div class="card"><h3>Robusto</h3><p>O contexto entre resíduos ajuda: C supera B nas três versões e nas duas escalas.</p></div></div>
+    <div><div class="accent" style="background:var(--orange)"></div><div class="card"><h3>Depende da escala</h3><p>A vantagem de C sobre os pixels some quando as fotos são reduzidas ao tamanho das sintéticas.</p></div></div>
+    <div><div class="accent" style="background:var(--blue)"></div><div class="card"><h3>JPEG desloca o limiar</h3><p>Os erros vão de IA para foto, mas a ordem das margens se mantém (AUC alta).</p></div></div>
+    <div><div class="accent" style="background:var(--navy)"></div><div class="card"><h3>Fora do laboratório</h3><p>Triagem, não veredito: 75 a 84% sem WhatsApp; ~60% depois dele.</p></div></div>
+  </div>
+  <p style="margin-top: 50px; font-size: 32px; color: var(--navy); line-height: 1.4; max-width: 1560px;">O modelo aprende o que separa as classes no treino: sinal de geração ou atalho (escala, interpolação, tipo de câmera). Cada atalho só apareceu ao testar com uma fonte que não o tinha.</p>
+  <p style="margin-top: 34px; font-size: 23px;"><b>Limitações:</b> protocolo com 3 câmeras Nikon e 3 geradores; celulares de 2016–2017 (VISION); WhatsApp ainda perto de 60%; a margem d não é uma probabilidade calibrada.</p>
+</section>
+
+<!-- 17 · demonstração -->
+<section class="slide dark">
+  <div class="eyebrow">Demonstração ao vivo</div>
+  <h1>Classificar uma imagem de origem desconhecida</h1>
+  <div style="display:grid; grid-template-columns: 820px 1fr; gap: 56px; margin-top: 48px;">
+    <div>
+      <div class="code">$O = "data/raw/openfake"
+python src/classificar.py `
+  --modelo geral `
+  "$O/core-treino/real_pexels/…de33.jpg" `
+  "$O/core/real_docci/…2ecf.jpg" `
+  "$O/reddit/reddit/…468b.jpg" `
+  "$O/core/gpt-image-1.5/…12b4.jpg"</div>
+      <p style="margin-top: 26px; font-size: 23px;">Detecta o canal pelo arquivo, treina os modelos (~1 min) e mostra h_celular, h_câmera, h_IA e d.</p>
+    </div>
+    <div>
+      <div class="tbl tdark"><table>
+        <tr><th>Imagem do teste</th><th>d</th><th>Decisão</th></tr>
+        <tr><td>Foto do Pexels, 6000 px</td><td>−0,125</td><td>fotografia</td></tr>
+        <tr><td>Foto do DOCCI (nunca visto)</td><td>−0,062</td><td>fotografia</td></tr>
+        <tr><td>IA postada no Reddit</td><td>+0,057</td><td>IA</td></tr>
+        <tr><td>GPT-Image-1.5 (2025, não visto)</td><td>+0,015</td><td>inconclusivo</td></tr>
+      </table></div>
+      <p style="margin-top: 26px; font-size: 23px;">“Inconclusivo” quando |d| &lt; 0,029. Imagens do WhatsApp vão para o canal WhatsApp, onde o programa avisa que foto de câmera e IA se confundem.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 18 · próximos passos -->
+<section class="slide alt">
+  <div class="eyebrow">Próximos passos</div>
+  <h1>Para onde levar o trabalho</h1>
+  <div style="display:grid; grid-template-columns: 960px 1fr; gap: 40px;">
+    <ul class="bul">
+      <li>Celulares recentes (fusão de exposições, redução de ruído por rede neural)</li>
+      <li>Fotos de câmera que passaram pelo WhatsApp no treino</li>
+      <li>O OpenFake inteiro no treino, com mais geradores</li>
+      <li>Contexto 2D no PPM: o resíduo de cima junto com o da esquerda</li>
+      <li>Calibrar a margem como probabilidade, para “inconclusivo” ter um risco explícito</li>
+    </ul>
+    <div style="align-self: center; padding-top: 120px;">
+      <div style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:120px; color:var(--navy); line-height:1;">Perguntas?</div>
+      <p style="margin-top: 26px; font-size: 23px;">github.com/emmano2997/ppm-image-forensics</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
