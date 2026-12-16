@@ -191,18 +191,20 @@
   <h1>Classificar uma imagem de origem desconhecida</h1>
   <div style="display:grid; grid-template-columns: 820px 1fr; gap: 56px; margin-top: 48px;">
     <div>
-      <div class="code">$O = "data/raw/openfake"
-python src/classificar.py `
-  --modelo geral `
-  "$O/core-treino/real_pexels/…de33.jpg" `
-  "$O/core/real_docci/…2ecf.jpg" `
-  "$O/reddit/reddit/…468b.jpg" `
-  "$O/core/gpt-image-1.5/…12b4.jpg"</div>
-      <p style="margin-top: 26px; font-size: 23px;">Detecta o canal pelo arquivo, treina os modelos (~1 min) e mostra h_celular, h_câmera, h_IA e d.</p>
+      <div class="code">python src/classificar.py `
+  --modelo geral --interativo
+
+<span style="color:#6f7c8e">[canal nat pronto em 55 s]</span>
+<span style="color:#6f7c8e">[canal wa pronto em 65 s]</span>
+Pronto. Cole ou arraste o caminho
+de uma imagem e aperte Enter.
+
+<span style="color:#5fd4b4">Imagem:</span> <span style="color:#f7f6f2">minha_imagem.jpg</span></div>
+      <p style="margin-top: 26px; font-size: 23px;">Treina os modelos uma vez, antes de começar (~2 min). Depois, cada imagem arrastada para o terminal sai em menos de 1 s, com h_celular, h_câmera, h_IA e d.</p>
     </div>
     <div>
       <div class="tbl tdark"><table>
-        <tr><th>Imagem do teste</th><th>d</th><th>Decisão</th></tr>
+        <tr><th>Exemplos do teste</th><th>d</th><th>Decisão</th></tr>
         <tr><td>Foto do Pexels, 6000 px</td><td>−0,125</td><td>fotografia</td></tr>
         <tr><td>Foto do DOCCI (nunca visto)</td><td>−0,062</td><td>fotografia</td></tr>
         <tr><td>IA postada no Reddit</td><td>+0,057</td><td>IA</td></tr>
