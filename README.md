@@ -12,8 +12,8 @@ O protocolo completo está em [`docs/Projeto_PPM_Imagens_e_JPEG.pdf`](docs/Proje
 | [`docs/Projeto_PPM_Imagens_e_JPEG.pdf`](docs/Projeto_PPM_Imagens_e_JPEG.pdf) | protocolo experimental |
 | [`docs/plano_melhorias.md`](docs/plano_melhorias.md) | melhorias ao protocolo: controle de escala (feito, com resultado), roteiro da amostra maior, ... |
 | [`docs/limitacoes_classificador_geral.md`](docs/limitacoes_classificador_geral.md) | limitações para um classificador geral; experimento com celulares e WhatsApp real (VISION), roteamento por canal, abstenção e método D |
-| [`docs/relatorio/relatorio.md`](docs/relatorio/relatorio.md) | relatório completo com os resultados da amostra 180/60/60 (revisar antes de entregar) |
-| [`docs/apresentacao/roteiro.md`](docs/apresentacao/roteiro.md) | roteiro da apresentação de 10 min, figuras e demonstração ao vivo |
+| [`docs/relatorio/relatorio.md`](docs/relatorio/relatorio.md) | relatório completo com os resultados da amostra 180/60/60 e a extensão para celular, WhatsApp e IA de 2025 (seção 5; revisar antes de entregar) |
+| [`docs/apresentacao/roteiro.md`](docs/apresentacao/roteiro.md) | roteiro da apresentação de 10 min (13 slides, com a extensão), figuras e demonstração ao vivo |
 | [`docs/ppm-c.docx`](docs/ppm-c.docx) | como o PPM-C do projeto anterior foi reaproveitado |
 
 ## Ideia em uma linha

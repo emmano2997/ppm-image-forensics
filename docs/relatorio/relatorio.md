@@ -6,7 +6,10 @@
 > `resultados/principal_reduzida/` e `resultados/treino_q85/` (`metricas.md`, `comparacoes.csv`,
 > `erros_por_fonte.csv`, `execucao.json`); os dados, de `data/auditoria.txt` e
 > `data/auditoria_reduzida.txt`. Se a amostra for ampliada (`docs/plano_melhorias.md`, item 2), as
-> tabelas devem ser refeitas a partir desses arquivos.
+> tabelas devem ser refeitas a partir desses arquivos. A seção 5 (extensão para fotos de celular,
+> WhatsApp e IA recente) usa `resultados/celular_resumo.md`, `escala_resumo.md`,
+> `openfake_resumo.md` e `fotos_resumo.md`; a análise detalhada está em
+> `docs/limitacoes_classificador_geral.md`.
 
 ## 1. Introdução
 
@@ -77,6 +80,8 @@ Quando todos os símbolos ainda permitidos já foram vistos, o escape é imposs�
 - Comparar três métodos nas mesmas cenas: PPM de pixels (A), histograma de resíduos (B) e PPM de
   resíduos (C).
 - Medir a robustez a JPEG Q95, Q85 e Q70 e a generalização para um gerador não visto no treino.
+- Na extensão (seção 5), verificar se o método funciona fora do cenário controlado: fotos de
+  celular, imagens que passaram pelo WhatsApp, geradores de 2025 e fotos de câmera editadas.
 
 | Hipótese | Observação esperada |
 | --- | --- |
@@ -100,8 +105,10 @@ está em [github.com/emmano2997/ppm-image-forensics](https://github.com/emmano29
 | `src/ppm.py` | interface Python do núcleo C++: `treinar(linhas)`, `custo(linhas)` |
 | `src/experimento.py` | treino por classe, escolha de K na validação e escores por imagem |
 | `src/avaliar.py` | métricas, bootstrap por cena e figuras |
-| `src/classificar.py` | classifica imagens avulsas com os modelos treinados no experimento principal |
+| `src/classificar.py` | classifica imagens avulsas: modelos do experimento principal, de celular (`--modelo celular`) ou geral (`--modelo geral`) |
 | `scripts/baixar_raise.py` | download dos NEF do RAISE-1k |
+| `scripts/baixar_vision.py`, `scripts/baixar_openfake.py` | download das fotos de celular (VISION) e da IA e das fotos do OpenFake (extensão, seção 5) |
+| `scripts/experimento_celular.py`, `experimento_escala.py`, `experimento_openfake.py`, `experimento_fotos.py` | experimentos da extensão (seção 5) |
 | `tests/` | testes da p. 6 do protocolo e ensaio de ponta a ponta com dados falsos (32 testes) |
 
 **Reaproveitamento do trabalho anterior.** O modelo partiu do compressor PPM-C da disciplina
@@ -435,6 +442,8 @@ Uma margem de, por exemplo, 0,2 bit/símbolo expressa uma diferença de custo de
 - Um único recorte central por imagem e brilho não normalizado entre as classes.
 - O controle de escala usa um único filtro de redução (LANCZOS); outro filtro, ou reduzir também as
   sintéticas, pode mudar os números.
+- A seção 5 testa parte dessas limitações com outras bases (celulares, WhatsApp, geradores de 2025 e
+  fotos de câmera editadas).
 
 ### 4.4 Problemas e dificuldades
 
@@ -453,7 +462,152 @@ Uma margem de, por exemplo, 0,2 bit/símbolo expressa uma diferença de custo de
   cenas que haviam saído do manifesto, o que contaminaria um experimento refeito após novo sorteio.
   Isso foi corrigido antes da rodada final, e os derivados foram regenerados do zero.
 
-## 5. Conclusão
+## 5. Extensão: rumo a um classificador geral
+
+O experimento principal mede o método num cenário controlado: fotos RAW de três câmeras Nikon,
+reveladas por nós, contra imagens de três geradores de 2023. Para saber se o PPM de resíduos serve
+para uma imagem qualquer, como uma foto de celular ou uma imagem recebida pelo WhatsApp, o trabalho
+foi estendido com outras bases e outras cadeias de compressão. Nesta seção, todos os resultados são
+do método C com K = 2 (a ordem escolhida na validação em todos os treinos), em acurácia balanceada
+no teste; as tabelas completas, com A, D, especificidade e sensibilidade, estão nos arquivos citados
+no início do relatório.
+
+### 5.1 Dados da extensão
+
+**Fotos de celular.** VISION (Shullani et al., 2017): 1.371 pares de fotos de 35 celulares de 11
+marcas, cada foto na versão nativa e na versão que passou de fato pelo WhatsApp. A partição é **por
+aparelho** (21 / 7 / 7): o teste tem só celulares nunca vistos (iPhone 4s, dois iPhone 5c, Galaxy
+Tab 3, Galaxy Tab A, P9 Lite e Redmi Note 3). O WhatsApp real reduz a foto para lado maior de
+1.280 pixels e JPEG Q92; a qualidade nativa dos celulares fica em Q95–96. As classes têm luminância
+média igual (cerca de 115), o que elimina a diferença de brilho do RAISE.
+
+**IA de 2023.** Synthbuster com seis geradores conhecidos (Stable Diffusion 1.3, 1.4, 2 e XL,
+DALL·E 2 e GLIDE) e três reservados (DALL·E 3, Midjourney v5 e Firefly).
+
+**IA de 2025.** OpenFake (Livernoche et al., 2025): 3.466 imagens de 20 geradores, das quais 13
+geradores entram no treino e 7 ficam só no teste (entre eles GPT-Image, Midjourney 7, Nano Banana
+Pro, Seedream 5 e Sora 2). O lado maior mediano fica entre 1.024 e 1.536 pixels, com imagens de até
+6.144. O OpenFake traz ainda 1.435 imagens de IA e 1.435 fotos postadas em subreddits, usadas como
+vieram.
+
+**Fotos de câmera variadas.** Também do OpenFake, sempre em JPEG: 1.943 fotos do Pexels
+(profissionais e editadas, lado maior mediano de 5.478 pixels), 1.390 fotos do Reddit só para treino
+e validação, as 1.435 fotos do Reddit acima só para teste e 1.179 fotos do DOCCI (Onoe et al., 2024),
+de 2.048 pixels, só para teste, como fonte nunca vista.
+
+**Mesma cadeia para as duas classes.** Em cada canal, a IA recebe o mesmo processamento que as
+fotos: no canal nativo (`nat`), um JPEG na qualidade sorteada entre as dos celulares; no canal
+WhatsApp (`wa`), a mesma redução e o mesmo JPEG medidos no WhatsApp real.
+
+### 5.2 Fotos de celular e WhatsApp
+
+| Modelo | Conhecidos · nat | Conhecidos · WhatsApp | Conhecidos · foto reduzida | Reservados · nat | Reservados · WhatsApp |
+| --- | --- | --- | --- | --- | --- |
+| Treino nat | **0,769** (0,73–0,81) | 0,586 (0,54–0,63) | 0,654 | 0,744 | 0,604 |
+| Treino WhatsApp | 0,727 | **0,764** (0,73–0,80) | 0,711 | 0,656 | 0,740 |
+| Treino misto (nat + WhatsApp + reduzida) | 0,751 | 0,663 | 0,692 | 0,709 | 0,637 |
+| **Roteado** (detector de canal → especialista) | **0,764** | **0,764** | 0,637 | **0,742** | **0,740** |
+
+Com fotos de celular, o melhor resultado cai de 0,94 para cerca de 0,77. Parte da queda é o domínio
+(fotos já em JPEG e processadas pelo aparelho), parte é que o RAISE tinha as pistas de escala e de
+brilho. O WhatsApp leva o modelo nativo a 0,586, quase só por falsos positivos: a especificidade cai
+de 0,747 para 0,436, porque a redução apaga o ruído de sensor e a foto passa a "parecer IA". Um
+modelo único treinado nos três canais fica abaixo de cada especialista no seu canal. Por isso o
+classificador usa um **detector de canal** pelo próprio arquivo (qualidade JPEG estimada pela tabela
+de quantização ≤ 94 e lado maior ≤ 1.344 pixels → WhatsApp), que acertou as 546 fotos de teste e
+1.047 das 1.092 imagens de IA, e um especialista por canal. Com uma resposta **"inconclusivo"**
+para os 30% de menor |d| (limiar escolhido na validação), C sobe de 0,769 para 0,867 no canal nativo
+e de 0,764 para 0,804 no WhatsApp.
+
+Os erros se concentram em alguns aparelhos (Galaxy Tab A erra 53% das fotos nativas; iPhone 5c,
+menos de 10%) e em alguns geradores. O Firefly, que já sai em JPEG e com 2.048 a 2.688 pixels, erra
+59%: é o caso em que a IA tem tamanho de foto.
+
+### 5.3 Ampliar a IA ou normalizar a escala
+
+Uma correção natural para a pista de escala seria treinar com imagens de IA ampliadas até o tamanho
+das fotos. O teste mostrou que isso cria outro atalho:
+
+| Teste do modelo treinado com IA ampliada (3.264 px) | Conhecidos | Especificidade |
+| --- | --- | --- |
+| foto nativa × IA ampliada (como no treino) | 0,974 | 0,97 |
+| foto reduzida e ampliada de volta × IA ampliada | 0,516 | **0,05** |
+| foto nativa × IA no tamanho do gerador | 0,522 | 0,97 |
+
+O modelo aprende "interpolação = IA": 95% das fotos verdadeiras ampliadas viram IA, e a IA não
+ampliada passa como foto. A alternativa, reduzir toda imagem a uma escala comum antes de medir,
+deixa um modelo único mais uniforme (o pior caso, foto reduzida, vai de 0,637 para 0,707 com lado
+maior de 1.024 pixels), mas perde de 0,03 a 0,05 nos canais em que o roteado era bom. Com o lado
+menor reduzido a 256 pixels, o recorte cobre a cena inteira, o erro do Firefly cai de 59% para 25% e
+os geradores reservados ficam perto dos conhecidos (0,72), ao custo de especificidade de 0,66 a 0,69.
+A forma correta de ter "IA no tamanho de foto" é usar imagens que já nascem grandes.
+
+### 5.4 IA recente e grande de origem
+
+| Canal nativo | Synthbuster conhecidos | Synthbuster reservados | OpenFake reservados | OpenFake ≥ 2.000 px | Reddit |
+| --- | --- | --- | --- | --- | --- |
+| Treino só com Synthbuster | 0,769 | 0,744 | 0,689 | 0,591 | 0,489 |
+| **+ OpenFake no treino** | **0,793** | **0,777** | **0,765** | **0,733** | 0,614 |
+
+O modelo treinado só no Synthbuster não reconhece geradores de 2025 com tamanho de foto (0,591):
+Seedream 5 erra 82%, Nano Banana Pro 63% e Veo 3 62%. Com o OpenFake no treino, tudo melhora no canal
+nativo, até o próprio Synthbuster, e geradores nunca vistos passam de 0,689 para 0,765 (Nano Banana
+Pro: de 63% para 5% de erro). O Reddit, porém, mostrou o próximo gargalo: só 27% das fotos postadas
+lá foram reconhecidas como foto. Elas são grandes, então o problema não é o tamanho. São fotos de
+câmeras dedicadas, editadas (redução de ruído, nitidez, exportação do Lightroom), mais lisas e
+compressíveis que as de celular de 2016, e o modelo de "foto" só conhecia o VISION.
+
+### 5.5 Fotos variadas e dois modelos de foto
+
+Foram comparadas três formas de modelar a classe foto, todas com a IA de treino do Synthbuster e do
+OpenFake: só celulares (VISION); um modelo único com celulares, Pexels e Reddit; e **dois modelos de
+foto**, um de celular (VISION) e outro de câmera (Pexels + Reddit), em que vale o que comprime
+melhor:
+
+$$
+d(x) = \min\big(h_{\text{celular}}(x),\, h_{\text{câmera}}(x)\big) - h_{\text{IA}}(x) - \tau
+$$
+
+O deslocamento τ é escolhido na validação pela maior acurácia balanceada, dando o mesmo peso às fotos
+de celular e às de câmera (τ = −0,018 bit/símbolo no canal nativo).
+
+Acurácia balanceada de cada fonte de foto contra toda a IA de teste, canal nativo:
+
+| Modelo de foto | Celulares (aparelhos novos) | Pexels | Reddit | DOCCI (fonte nova) |
+| --- | --- | --- | --- | --- |
+| Só VISION | **0,817** | 0,613 | 0,569 | 0,550 |
+| Modelo único variado | 0,636 | 0,832 | **0,769** | **0,777** |
+| **Dois modelos de foto** | 0,763 | **0,838** | 0,761 | 0,751 |
+| Dois modelos, com "inconclusivo" (20% da validação) | 0,817 | 0,891 | 0,821 | 0,803 |
+
+Treinar só com celulares faz de 64% a 76% das fotos de câmera virarem IA. Pôr fotos de câmera no
+treino resolve isso, inclusive no DOCCI, que o modelo nunca viu (0,55 → 0,78), mas um modelo único
+piora o celular (0,82 → 0,64): a mesma tabela de contextos não representa bem o ruído de sensor do
+celular e a foto lisa e editada. Os dois modelos de foto ficam entre 0,75 e 0,84 em todas as fontes,
+mantendo a detecção de IA (sensibilidade 0,72 nos geradores reservados do OpenFake e 0,79 na IA do
+Reddit). Com "inconclusivo" para as margens pequenas, o acerto sobe para 0,80 a 0,89, com 70% a 83%
+das fotos recebendo veredito.
+
+**Depois do WhatsApp nenhuma das versões funciona bem.** As fotos de câmera ficam entre 0,55 e 0,64,
+e a abstenção quase não ajuda (0,55 a 0,64 também). A recompressão do WhatsApp apaga quase tudo o que
+separa uma foto profissional editada de uma imagem de IA; para essas imagens, o resultado só serve
+como triagem.
+
+### 5.6 Classificador resultante
+
+O `src/classificar.py --modelo geral` reúne as medidas que funcionaram: detector de canal pelo
+arquivo, os dois modelos de foto e o modelo de IA de cada canal, o deslocamento τ e a resposta
+"inconclusivo". Os modelos são treinados no primeiro uso (cerca de 1 min por canal), e as margens
+reproduzem as do experimento. Quando uma imagem do canal WhatsApp é classificada como IA mas se
+parece mais com foto de câmera, o programa avisa que, nesse caso, o acerto no teste foi de cerca de
+0,6.
+
+As principais limitações que restam são: o VISION é de 2016–2017, e celulares atuais fazem fusão de
+exposições e redução de ruído por rede neural; só um arquivo de cada configuração do OpenFake foi
+usado; não há fotos de câmera que passaram pelo WhatsApp no treino; e a margem d ainda não é uma
+probabilidade calibrada.
+
+## 6. Conclusão
 
 O PPM de resíduos separou fotografias de imagens geradas por IA melhor que o PPM de pixels e que o
 histograma dos mesmos resíduos: 94,2% de acurácia balanceada na referência, tanto nos geradores do
@@ -467,10 +621,19 @@ e Q70), principalmente deslocando as sintéticas para o lado das fotos; a ordena
 manteve (ROC-AUC 0,96 em Q70), e treinar na mesma qualidade recuperou a maior parte da perda. No
 gerador reservado, a queda não foi significativa.
 
-Próximos passos: ampliar a amostra (580 / 190 / 190) para estreitar os intervalos; normalizar o
-brilho e testar outros filtros de redução (ou reduzir as duas classes) para isolar a pista de escala;
-usar vários recortes por imagem; acrescentar contexto 2D (pixel de cima) ao PPM; e calibrar o limiar
-por qualidade JPEG, já que a ordenação das margens se mantém.
+Fora do cenário controlado, o método funciona como triagem, não como veredito. Com fotos de celular
+nunca vistas, geradores de 2023 a 2025 e fotos de câmera editadas, a melhor versão (detector de
+canal, dois modelos de foto, IA recente e grande de origem no treino) acerta de 0,75 a 0,84 em
+imagens que não passaram pelo WhatsApp, e de 0,80 a 0,89 quando pode responder "inconclusivo".
+As extensões mostraram que o modelo aprende o que separa as classes no treino, seja o sinal de
+geração, seja um atalho: a escala, a interpolação de uma imagem ampliada ou o tipo de câmera. Cada
+atalho só apareceu ao testar com uma fonte que não o tinha. Depois do WhatsApp, fotos de câmera e
+imagens de IA continuam difíceis de separar (cerca de 0,6).
+
+Próximos passos: ampliar a amostra (580 / 190 / 190) para estreitar os intervalos; usar vários
+recortes por imagem; acrescentar contexto 2D (pixel de cima) ao PPM; incluir celulares recentes,
+fotos de câmera que passaram pelo WhatsApp e o OpenFake inteiro no treino; e calibrar a margem como
+probabilidade, para que "inconclusivo" tenha um significado de risco explícito.
 
 ## Referências
 
@@ -480,7 +643,10 @@ por qualidade JPEG, já que a ordenação das margens se mantém.
 - DANG-NGUYEN, D.-T. et al. RAISE: a raw images dataset for digital image forensics. *ACM Multimedia Systems Conference*, 2015.
 - FRANK, E.; CHUI, C.; WITTEN, I. H. Text categorization using compression models. *Data Compression Conference*, 2000.
 - GROMMELT, P. et al. Fake or JPEG? Revealing common biases in generated image detection datasets. *ECCV Workshops*, 2024.
+- LIVERNOCHE, V. et al. OpenFake: an open dataset and platform toward real-world deepfake detection. arXiv:2509.09495, 2025. Conjunto de dados: [huggingface.co/datasets/ComplexDataLab/OpenFake](https://huggingface.co/datasets/ComplexDataLab/OpenFake) (CC BY-NC 4.0).
 - MOFFAT, A. Implementing the PPM data compression scheme. *IEEE Transactions on Communications*, v. 38, n. 11, p. 1917–1921, 1990.
+- ONOE, Y. et al. DOCCI: descriptions of connected and contrasting images. *ECCV*, 2024.
+- SHULLANI, D. et al. VISION: a video and image dataset for source identification. *EURASIP Journal on Information Security*, 2017. doi:10.1186/s13635-017-0067-2.
 - WALLACE, G. K. The JPEG still picture compression standard. *IEEE Transactions on Consumer Electronics*, v. 38, n. 1, 1992.
 - Código-fonte do trabalho: [github.com/emmano2997/ppm-image-forensics](https://github.com/emmano2997/ppm-image-forensics).
 - Código do trabalho anterior: [github.com/kaiocesarb15/PPM-C](https://github.com/kaiocesarb15/PPM-C).
