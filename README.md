@@ -14,6 +14,7 @@ O protocolo completo está em [`docs/Projeto_PPM_Imagens_e_JPEG.pdf`](docs/Proje
 | [`docs/limitacoes_classificador_geral.md`](docs/limitacoes_classificador_geral.md) | limitações para um classificador geral; experimento com celulares e WhatsApp real (VISION), roteamento por canal, abstenção e método D |
 | [`docs/relatorio/relatorio.md`](docs/relatorio/relatorio.md) | relatório completo com os resultados da amostra 180/60/60 e a extensão para celular, WhatsApp e IA de 2025 (seção 5; revisar antes de entregar) |
 | [`docs/apresentacao/slides.pdf`](docs/apresentacao/slides.pdf) | slides da apresentação (18), com a extensão para celular, WhatsApp e IA de 2025 |
+| [`docs/apresentacao/roteiro_dupla.md`](docs/apresentacao/roteiro_dupla.md) | falas da apresentação de 10 min divididas entre duas pessoas, com a demonstração ao vivo |
 | [`docs/apresentacao/roteiro.md`](docs/apresentacao/roteiro.md) | roteiro da apresentação de 10 min (13 slides, com a extensão), figuras e demonstração ao vivo |
 | [`docs/ppm-c.docx`](docs/ppm-c.docx) | como o PPM-C do projeto anterior foi reaproveitado |
 
@@ -288,6 +289,7 @@ python scripts/experimento_openfake.py tudo      # ~40 min: treino com e sem Ope
 python scripts/baixar_openfake.py core-treino --shards 0 3 --so-reais --modelos pexels
 # depois de experimento_fotos.py mistura (abaixo): classificador recomendado para origem desconhecida
 python src/classificar.py --modelo geral foto.jpg imagem_ia.png   # celular + câmera × IA 2022–2025
+python src/classificar.py --modelo geral --interativo            # treina 1 vez e pede imagens (demonstração)
 python scripts/baixar_openfake.py reddit --shards 1 --so-reais
 python scripts/baixar_openfake.py core --shards 0 --so-reais --modelos docci
 python scripts/experimento_fotos.py tudo         # ~45 min: fotos variadas e dois modelos de foto

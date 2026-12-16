@@ -26,6 +26,9 @@ Modelo geral (depois de scripts/experimento_fotos.py mistura):
 Mesmo detector de canal, mas com dois modelos de foto (celular e câmera/foto editada) e IA de
 2022–2025 (Synthbuster + OpenFake): d = min(h_celular, h_câmera) − h_IA − τ. Recomendado para
 imagens de origem desconhecida; no canal WhatsApp, fotos de câmera e IA ainda se confundem.
+
+Modo interativo (apresentação): treina os dois canais uma vez (~2 min) e fica pedindo imagens:
+    python src/classificar.py --modelo geral --interativo
 """
 from __future__ import annotations
 
@@ -117,6 +120,40 @@ def carregar_geral(canal: str) -> dict:
                 abst=float(np.quantile(val, 1 - COBERTURA_CELULAR)), n=(len(cel), len(cam), len(ia)))
 
 
+def treinar_canal(geral: dict, canal: str) -> dict:
+    """Treina (uma vez) os modelos do canal e guarda em `geral`."""
+    if canal not in geral:
+        t1 = time.perf_counter()
+        print(f"[treinando os modelos do canal {'WhatsApp' if canal == 'wa' else 'nativo'}...]", flush=True)
+        g = geral[canal] = carregar_geral(canal)
+        print(f"[canal {canal} pronto em {time.perf_counter() - t1:.1f} s: {g['n'][0]} fotos de celular, "
+              f"{g['n'][1]} de câmera, {g['n'][2]} IA; K = {g['K']}, τ = {g['tau']:+.4f}]\n", flush=True)
+    return geral[canal]
+
+
+def classificar_geral(p: Path, canais_p: dict, geral: dict) -> str | None:
+    """Classifica uma imagem com o modelo geral, imprime o resultado e devolve o veredito."""
+    try:
+        canal, desc = canal_do_arquivo(p, canais_p)
+        rec, _ = abrir(p)
+    except Exception as e:  # noqa: BLE001
+        print(f"{p.name}: não foi possível classificar ({e})\n")
+        return None
+    g = treinar_canal(geral, canal)
+    x = simbolos.extrair(rec, METODOS["C"][0])
+    hv, hc, hi = (g[k].custo(x) / x.size for k in ("celular", "camera", "ia"))
+    d = min(hv, hc) - hi - g["tau"]
+    veredito = "inconclusivo" if abs(d) < g["abst"] else ("IA" if d > 0 else "fotografia")
+    print(f"{p.name}  ({desc}) -> canal {'WhatsApp' if canal == 'wa' else 'nativo'}")
+    print(f"   h_celular = {hv:.3f}  h_câmera = {hc:.3f}  h_IA = {hi:.3f}  "
+          f"(foto mais parecida: {'celular' if hv <= hc else 'câmera'})")
+    print(f"   d = {d:+.3f}  (limiar {g['abst']:.3f})  ->  {veredito}")
+    if canal == "wa" and veredito == "IA" and hc < hv:
+        print("   aviso: depois do WhatsApp, fotos de câmera e IA se confundem (acerto ~0,6 no teste)")
+    print(flush=True)
+    return veredito
+
+
 def canal_do_arquivo(p: Path, cel: dict) -> tuple[str, str]:
     """('nat' | 'wa', descrição) pela qualidade JPEG estimada e pelo lado maior do arquivo."""
     import numpy as np
@@ -153,48 +190,42 @@ def main():
     ap.add_argument("--metodos", nargs="+", default=None, choices=["A", "B", "C", "D"],
                     help="padrão: A B C (principal) ou C (celular)")
     ap.add_argument("--modelo", default="principal", choices=["principal", "celular", "geral"])
+    ap.add_argument("--interativo", action="store_true",
+                    help="(--modelo geral) treina uma vez e fica pedindo caminhos de imagens")
     a = ap.parse_args()
     a.metodos = a.metodos or (["C"] if a.modelo == "celular" else ["A", "B", "C"])
     if a.modelo == "geral" and a.metodos != ["A", "B", "C"] and a.metodos != ["C"]:
         ap.error("--modelo geral usa só o método C")
+    if a.interativo and a.modelo != "geral":
+        ap.error("--interativo só existe com --modelo geral")
 
     imagens = list(a.imagens)
     if a.pasta:
         imagens += sorted(p for p in a.pasta.iterdir() if p.suffix.lower() in EXTENSOES | {".nef"})
-    if not imagens:
-        ap.error("informe ao menos uma imagem ou --pasta")
+    if not imagens and not a.interativo:
+        ap.error("informe ao menos uma imagem, --pasta ou --interativo")
 
     t0 = time.perf_counter()
     if a.modelo == "geral":
         canais_p, geral = parametros_canal(), {}
         print(f"Canal WhatsApp se Q ≤ {canais_p['limiar_q']:.1f} e lado maior ≤ "
-              f"{1.05 * canais_p['lado_wa']:.0f} px; os modelos de cada canal são treinados no primeiro uso.\n")
+              f"{1.05 * canais_p['lado_wa']:.0f} px.\n")
+        if a.interativo:
+            for canal in ("nat", "wa"):
+                treinar_canal(geral, canal)
+            print("Pronto. Cole ou arraste o caminho de uma imagem e aperte Enter (Enter vazio ou 'sair' encerra).\n")
+            while True:
+                try:
+                    linha = input("Imagem: ").replace("﻿", "").strip()
+                    linha = linha.removeprefix("& ").strip().strip('"').strip("'").strip()
+                except (EOFError, KeyboardInterrupt):
+                    break
+                if linha.lower() in ("", "sair", "q"):
+                    break
+                classificar_geral(Path(linha), canais_p, geral)
+            return
         for p in imagens:
-            try:
-                canal, desc = canal_do_arquivo(p, canais_p)
-                rec, _ = abrir(p)
-            except Exception as e:  # noqa: BLE001
-                print(f"{p.name}: não foi possível classificar ({e})")
-                continue
-            if canal not in geral:
-                t1 = time.perf_counter()
-                geral[canal] = carregar_geral(canal)
-                g = geral[canal]
-                print(f"[modelos do canal {canal} treinados em {time.perf_counter() - t1:.1f} s: "
-                      f"{g['n'][0]} fotos de celular, {g['n'][1]} de câmera, {g['n'][2]} IA; "
-                      f"K = {g['K']}, τ = {g['tau']:+.4f}]\n")
-            g = geral[canal]
-            x = simbolos.extrair(rec, METODOS["C"][0])
-            hv, hc, hi = (g[k].custo(x) / x.size for k in ("celular", "camera", "ia"))
-            d = min(hv, hc) - hi - g["tau"]
-            veredito = "inconclusivo" if abs(d) < g["abst"] else ("IA" if d > 0 else "fotografia")
-            print(f"{p.name}  ({desc}) -> canal {'WhatsApp' if canal == 'wa' else 'nativo'}")
-            print(f"   h_celular = {hv:.3f}  h_câmera = {hc:.3f}  h_IA = {hi:.3f}  "
-                  f"(foto mais parecida: {'celular' if hv <= hc else 'câmera'})")
-            print(f"   d = {d:+.3f}  (limiar {g['abst']:.3f})  ->  {veredito}")
-            if canal == "wa" and veredito == "IA" and hc < hv:
-                print("   aviso: depois do WhatsApp, fotos de câmera e IA se confundem (acerto ~0,6 no teste)")
-            print()
+            classificar_geral(p, canais_p, geral)
         return
     if a.modelo == "celular":
         cel = carregar_celular(a.metodos)
