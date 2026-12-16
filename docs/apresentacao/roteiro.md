@@ -1,10 +1,10 @@
 # Roteiro da apresentação (10 min)
 
-> **Slides prontos:** [`slides.pdf`](slides.pdf) (18 slides). Os slides 1 a 11 são os do deck
-> original ([`slides_v1.pdf`](slides_v1.pdf), com as versões V2 e V3 da amostra); os slides 12 a 18
-> (extensão, conclusões, demonstração e próximos passos) vêm de
-> [`slides_extensao.html`](slides_extensao.html), com o mesmo design. Para regerar:
-> `pip install pymupdf` e `python docs/apresentacao/montar_slides.py docs/apresentacao/slides_v1.pdf docs/apresentacao/slides.pdf`.
+> **Este é o planejamento antigo.** A apresentação atual é [`slides.pdf`](slides.pdf): 11 slides que
+> contam o trabalho como uma história só, gerados de [`slides.html`](slides.html) com
+> `python docs/apresentacao/gerar_slides.py`. As falas estão em [`roteiro_dupla.md`](roteiro_dupla.md).
+> Versões anteriores: [`slides_v2.pdf`](slides_v2.pdf) (18 slides, deck original + extensão, montado
+> por `montar_slides.py`) e [`slides_v1.pdf`](slides_v1.pdf) (deck original).
 
 Proposta de 13 slides com o tempo de cada um, as figuras que já existem em `resultados/` e a
 demonstração ao vivo no fim. Os números dos slides 6 a 8 são da amostra 180 / 60 / 60, conferidos

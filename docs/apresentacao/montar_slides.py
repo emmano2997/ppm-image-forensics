@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Monta o PDF da apresentação: slides 1 a 11 do deck original + slides 12 a 18 de slides_extensao.html.
+"""Monta a versão anterior do deck (slides_v2.pdf, 18 slides): slides 1 a 11 do deck original + 12 a 18
+de slides_extensao.html. O deck atual (11 slides) sai de gerar_slides.py.
 
     pip install pymupdf
-    python docs/apresentacao/montar_slides.py "<deck original.pdf>" docs/apresentacao/slides.pdf
+    python docs/apresentacao/montar_slides.py docs/apresentacao/slides_v1.pdf docs/apresentacao/slides_v2.pdf
 
 O HTML é impresso pelo Microsoft Edge em modo headless (páginas de 1920 × 1080 px, fontes do
 Google Fonts, então precisa de internet) e cada página é encaixada no tamanho das páginas do deck
