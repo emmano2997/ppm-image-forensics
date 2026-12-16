@@ -20,6 +20,12 @@ Modelo de celular (depois de scripts/experimento_celular.py):
 Detecta o canal pelo arquivo (qualidade JPEG estimada e tamanho), usa o especialista do canal
 (celular nativo ou WhatsApp, treinados com o VISION e 6 geradores do Synthbuster) e responde
 "inconclusivo" quando |d| fica abaixo do limiar que, na validação, rejeita 20% das imagens.
+
+Modelo geral (depois de scripts/experimento_fotos.py mistura):
+    python src/classificar.py --modelo geral foto.jpg imagem_gerada.png
+Mesmo detector de canal, mas com dois modelos de foto (celular e câmera/foto editada) e IA de
+2022–2025 (Synthbuster + OpenFake): d = min(h_celular, h_câmera) − h_IA − τ. Recomendado para
+imagens de origem desconhecida; no canal WhatsApp, fotos de câmera e IA ainda se confundem.
 """
 from __future__ import annotations
 
@@ -53,8 +59,8 @@ def carregar_modelos(escala: str, metodos: list[str]) -> tuple[dict, dict]:
 COBERTURA_CELULAR = 0.8      # fração da validação que recebe veredito (o resto é "inconclusivo")
 
 
-def carregar_celular(metodos: list[str]) -> dict:
-    """Especialistas por canal do experimento de celular + detector de canal + limiares de abstenção."""
+def parametros_canal() -> dict:
+    """Limiar de qualidade JPEG e lado do WhatsApp usados por canal_do_arquivo (experimento de celular)."""
     import numpy as np
     params_p = config.DATA / "derivados_celular" / "parametros.json"
     if not params_p.exists():
@@ -63,7 +69,13 @@ def carregar_celular(metodos: list[str]) -> dict:
     base = carregar_tabela(config.DATA / "derivados_celular.csv")
     tr = [r for r in base if r["particao"] == "treino" and r["classe"] == "foto"]
     med = {c: float(np.median([int(r["qualidade_est"]) for r in tr if r["condicao"] == c])) for c in ("nat", "wa")}
-    out = dict(limiar_q=(med["nat"] + med["wa"]) / 2, lado_wa=params["lado_wa"], canais={})
+    return dict(limiar_q=(med["nat"] + med["wa"]) / 2, lado_wa=params["lado_wa"])
+
+
+def carregar_celular(metodos: list[str]) -> dict:
+    """Especialistas por canal do experimento de celular + detector de canal + limiares de abstenção."""
+    import numpy as np
+    out = dict(parametros_canal(), canais={})
     sim = Simbolos()
     for canal in ("nat", "wa"):
         pasta = config.RAIZ / "resultados" / f"celular_treino_{canal}"
@@ -77,6 +89,32 @@ def carregar_celular(metodos: list[str]) -> dict:
                for m in metodos}
         out["canais"][canal] = dict(modelos={m: treinar_par(m, K[m], treino, sim) for m in metodos}, K=K, tau=tau)
     return out
+
+
+FOTOS_CAMERA = {"pexels", "reddit_treino"}     # cenários das fotos de câmera no treino (experimento_fotos)
+
+
+def carregar_geral(canal: str) -> dict:
+    """Mistura de scripts/experimento_fotos.py, canal 'nat' ou 'wa': dois modelos de foto (celular =
+    VISION; câmera = Pexels + Reddit) e um de IA (Synthbuster + 13 geradores do OpenFake), método C.
+    d = min(h_celular, h_câmera) − h_IA − τ, com τ e K do execucao.json; o limiar de abstenção vem
+    das margens da validação gravadas em escores.csv (mesma cobertura do modelo de celular)."""
+    import numpy as np
+    pasta = config.RAIZ / "resultados" / f"fotos_{canal}_mistura"
+    if not (pasta / "execucao.json").exists():
+        sys.exit("Rode antes: python scripts/experimento_fotos.py mistura")
+    ex = json.loads((pasta / "execucao.json").read_text(encoding="utf-8"))
+    base = [r for r in carregar_tabela(config.DATA / "derivados_fotos.csv")
+            if r["condicao"] == canal and r["particao"] == "treino"]
+    ia = [r for r in base if r["classe"] == "ia" and r["cenario"] in ("sb_principal", "of_treino")]
+    cel = [r for r in base if r["classe"] == "foto" and r["cenario"] == "vision"]
+    cam = [r for r in base if r["classe"] == "foto" and r["cenario"] in FOTOS_CAMERA]
+    sim = Simbolos()
+    m_cel = treinar_par("C", ex["K"], cel + ia, sim)
+    m_cam = treinar_par("C", ex["K"], cam, sim)
+    val = [abs(float(r["margem"])) for r in carregar_tabela(pasta / "escores.csv") if r["particao"] == "validacao"]
+    return dict(celular=m_cel["foto"], camera=m_cam["foto"], ia=m_cel["ia"], tau=ex["tau"], K=ex["K"],
+                abst=float(np.quantile(val, 1 - COBERTURA_CELULAR)), n=(len(cel), len(cam), len(ia)))
 
 
 def canal_do_arquivo(p: Path, cel: dict) -> tuple[str, str]:
@@ -114,9 +152,11 @@ def main():
     ap.add_argument("--escala-fotos", default="nativa", choices=config.ESCALAS_FOTOS)
     ap.add_argument("--metodos", nargs="+", default=None, choices=["A", "B", "C", "D"],
                     help="padrão: A B C (principal) ou C (celular)")
-    ap.add_argument("--modelo", default="principal", choices=["principal", "celular"])
+    ap.add_argument("--modelo", default="principal", choices=["principal", "celular", "geral"])
     a = ap.parse_args()
     a.metodos = a.metodos or (["C"] if a.modelo == "celular" else ["A", "B", "C"])
+    if a.modelo == "geral" and a.metodos != ["A", "B", "C"] and a.metodos != ["C"]:
+        ap.error("--modelo geral usa só o método C")
 
     imagens = list(a.imagens)
     if a.pasta:
@@ -125,6 +165,37 @@ def main():
         ap.error("informe ao menos uma imagem ou --pasta")
 
     t0 = time.perf_counter()
+    if a.modelo == "geral":
+        canais_p, geral = parametros_canal(), {}
+        print(f"Canal WhatsApp se Q ≤ {canais_p['limiar_q']:.1f} e lado maior ≤ "
+              f"{1.05 * canais_p['lado_wa']:.0f} px; os modelos de cada canal são treinados no primeiro uso.\n")
+        for p in imagens:
+            try:
+                canal, desc = canal_do_arquivo(p, canais_p)
+                rec, _ = abrir(p)
+            except Exception as e:  # noqa: BLE001
+                print(f"{p.name}: não foi possível classificar ({e})")
+                continue
+            if canal not in geral:
+                t1 = time.perf_counter()
+                geral[canal] = carregar_geral(canal)
+                g = geral[canal]
+                print(f"[modelos do canal {canal} treinados em {time.perf_counter() - t1:.1f} s: "
+                      f"{g['n'][0]} fotos de celular, {g['n'][1]} de câmera, {g['n'][2]} IA; "
+                      f"K = {g['K']}, τ = {g['tau']:+.4f}]\n")
+            g = geral[canal]
+            x = simbolos.extrair(rec, METODOS["C"][0])
+            hv, hc, hi = (g[k].custo(x) / x.size for k in ("celular", "camera", "ia"))
+            d = min(hv, hc) - hi - g["tau"]
+            veredito = "inconclusivo" if abs(d) < g["abst"] else ("IA" if d > 0 else "fotografia")
+            print(f"{p.name}  ({desc}) -> canal {'WhatsApp' if canal == 'wa' else 'nativo'}")
+            print(f"   h_celular = {hv:.3f}  h_câmera = {hc:.3f}  h_IA = {hi:.3f}  "
+                  f"(foto mais parecida: {'celular' if hv <= hc else 'câmera'})")
+            print(f"   d = {d:+.3f}  (limiar {g['abst']:.3f})  ->  {veredito}")
+            if canal == "wa" and veredito == "IA" and hc < hv:
+                print("   aviso: depois do WhatsApp, fotos de câmera e IA se confundem (acerto ~0,6 no teste)")
+            print()
+        return
     if a.modelo == "celular":
         cel = carregar_celular(a.metodos)
         print(f"Especialistas de celular treinados em {time.perf_counter() - t0:.1f} s. Canal WhatsApp se "

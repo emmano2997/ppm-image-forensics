@@ -217,10 +217,10 @@ Acurácia balanceada de cada fonte de foto contra toda a IA de teste. A tabela c
 ## 4. O que ainda falta (em ordem de retorno esperado)
 
 - **(feito em parte, seção 3.6)** **Fotos verdadeiras mais variadas no treino.** Pexels e Reddit já entraram, com dois modelos de foto. O que falta:
-  - levar a mistura para o `classificar.py`;
+  - ~~levar a mistura para o `classificar.py`~~ feito: `python src/classificar.py --modelo geral imagem.jpg` (mesmo detector de canal e abstenção do modelo de celular; reproduz as margens do experimento);
   - acrescentar celulares recentes;
   - incluir fotos de câmera que passaram pelo WhatsApp, onde a separação ainda é fraca (cerca de 0,60).
-- **(novo)** **Usar o OpenFake inteiro:** são 13 arquivos de teste e ~2,3 milhões de imagens no treino, com geradores mais variados. Deve entrar como padrão no `classificar.py --modelo celular`, canal nat.
+- **(novo)** **Usar o OpenFake inteiro:** são 13 arquivos de teste e ~2,3 milhões de imagens no treino, com geradores mais variados. Deve entrar no treino do `classificar.py --modelo geral`.
 
 0. **Especialista para fotos reduzidas** (canal `red`): fotos redimensionadas sem o JPEG do
    WhatsApp (redes sociais, captura de tela, edição) caem no especialista nat e erram mais. O
