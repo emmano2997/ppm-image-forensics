@@ -1,0 +1,25 @@
+qualidade,metodo,classe,fonte,n,erros,taxa_erro
+whatsapp,A,foto,Nikon D40,1,0,0.0000
+whatsapp,A,foto,Nikon D7000,52,11,0.2115
+whatsapp,A,foto,Nikon D90,7,1,0.1429
+whatsapp,A,ia,dalle2,30,4,0.1333
+whatsapp,A,ia,midjourney_v5,60,7,0.1167
+whatsapp,A,ia,sdxl,30,4,0.1333
+whatsapp,B,foto,Nikon D40,1,0,0.0000
+whatsapp,B,foto,Nikon D7000,52,22,0.4231
+whatsapp,B,foto,Nikon D90,7,2,0.2857
+whatsapp,B,ia,dalle2,30,13,0.4333
+whatsapp,B,ia,midjourney_v5,60,11,0.1833
+whatsapp,B,ia,sdxl,30,9,0.3000
+whatsapp,C,foto,Nikon D40,1,0,0.0000
+whatsapp,C,foto,Nikon D7000,52,7,0.1346
+whatsapp,C,foto,Nikon D90,7,2,0.2857
+whatsapp,C,ia,dalle2,30,15,0.5000
+whatsapp,C,ia,midjourney_v5,60,7,0.1167
+whatsapp,C,ia,sdxl,30,9,0.3000
+whatsapp,C0,foto,Nikon D40,1,0,0.0000
+whatsapp,C0,foto,Nikon D7000,52,22,0.4231
+whatsapp,C0,foto,Nikon D90,7,2,0.2857
+whatsapp,C0,ia,dalle2,30,13,0.4333
+whatsapp,C0,ia,midjourney_v5,60,11,0.1833
+whatsapp,C0,ia,sdxl,30,9,0.3000

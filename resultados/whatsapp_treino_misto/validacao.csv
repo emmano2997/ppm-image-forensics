@@ -1,0 +1,1441 @@
+id_imagem,id_cena,fonte,classe,cenario,foto_reutilizada,particao,qualidade,metodo,ordem,N,h_foto,h_IA,margem,decisao,empate
+r012d1dbet_foto,r012d1dbet,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.571447,4.592225,-0.020778,foto,0
+r012d1dbet_sdxl,r012d1dbet,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.765142,4.711022,0.054120,ia,0
+r01d0b83bt_foto,r01d0b83bt,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.099878,4.093352,0.006527,ia,0
+r01d0b83bt_sdxl,r01d0b83bt,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.759672,5.453740,0.305932,ia,0
+r0207a52ct_foto,r0207a52ct,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,4.253929,4.339786,-0.085857,foto,0
+r0207a52ct_dalle2,r0207a52ct,dalle2,ia,principal,0,validacao,ref,A,1,65280,3.472555,3.740641,-0.268086,foto,0
+r02210c2at_foto,r02210c2at,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.518506,3.919845,-0.401339,foto,0
+r02210c2at_sdxl,r02210c2at,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.480126,4.459535,0.020591,ia,0
+r0287344at_foto,r0287344at,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.295604,4.365641,-0.070037,foto,0
+r0287344at_dalle2,r0287344at,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.723729,5.328042,0.395687,ia,0
+r02a21f6ct_foto,r02a21f6ct,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.600505,3.949849,-0.349344,foto,0
+r02a21f6ct_dalle2,r02a21f6ct,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.252866,4.951640,0.301227,ia,0
+r03995a8ct_foto,r03995a8ct,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.208498,3.787768,-0.579270,foto,0
+r03995a8ct_dalle2,r03995a8ct,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.023800,3.511076,0.512725,ia,0
+r050e1024t_foto,r050e1024t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,2.979263,3.242651,-0.263388,foto,0
+r050e1024t_dalle2,r050e1024t,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.574415,4.466584,0.107831,ia,0
+r056c0ee6t_foto,r056c0ee6t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.119115,3.697612,-0.578497,foto,0
+r056c0ee6t_dalle2,r056c0ee6t,dalle2,ia,principal,0,validacao,ref,A,1,65280,6.449451,5.932349,0.517102,ia,0
+r05718fd6t_foto,r05718fd6t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.524675,3.899533,-0.374858,foto,0
+r05718fd6t_sdxl,r05718fd6t,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.179679,5.013329,0.166349,ia,0
+r0589558at_foto,r0589558at,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.811109,4.100201,-0.289093,foto,0
+r0589558at_dalle2,r0589558at,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.611195,5.246148,0.365047,ia,0
+r059ce7d0t_foto,r059ce7d0t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.696446,3.984591,-0.288145,foto,0
+r059ce7d0t_sdxl,r059ce7d0t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.461329,4.475308,-0.013979,foto,0
+r06691aa5t_foto,r06691aa5t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.666090,3.979145,-0.313055,foto,0
+r06691aa5t_sdxl,r06691aa5t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.474748,4.494458,-0.019710,foto,0
+r08079988t_foto,r08079988t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.651595,4.500555,0.151040,ia,0
+r08079988t_dalle2,r08079988t,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.338261,4.302444,0.035818,ia,0
+r08307e1at_foto,r08307e1at,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.261616,3.481513,-0.219898,foto,0
+r08307e1at_sdxl,r08307e1at,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.342808,4.394751,-0.051943,foto,0
+r09445479t_foto,r09445479t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,5.065629,4.845148,0.220482,ia,0
+r09445479t_dalle2,r09445479t,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.084512,4.056567,0.027945,ia,0
+r097088c1t_foto,r097088c1t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.648398,3.749906,-0.101508,foto,0
+r097088c1t_sdxl,r097088c1t,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.392775,5.097450,0.295325,ia,0
+r097555c4t_foto,r097555c4t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.622201,3.872526,-0.250325,foto,0
+r097555c4t_sdxl,r097555c4t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.985524,4.790837,0.194687,ia,0
+r09a79474t_foto,r09a79474t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.644681,4.508075,0.136606,ia,0
+r09a79474t_dalle2,r09a79474t,dalle2,ia,principal,0,validacao,ref,A,1,65280,6.424127,5.822940,0.601187,ia,0
+r09c8e042t_foto,r09c8e042t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.438741,4.524224,-0.085482,foto,0
+r09c8e042t_sdxl,r09c8e042t,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.328219,5.103608,0.224611,ia,0
+r09dc6407t_foto,r09dc6407t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.602695,3.867973,-0.265278,foto,0
+r09dc6407t_dalle2,r09dc6407t,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.863220,4.663710,0.199510,ia,0
+r09f764ect_foto,r09f764ect,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.778786,4.082288,-0.303501,foto,0
+r09f764ect_dalle2,r09f764ect,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.914797,5.442194,0.472603,ia,0
+r0a72568ct_foto,r0a72568ct,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.455746,4.651013,-0.195268,foto,0
+r0a72568ct_sdxl,r0a72568ct,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.170065,4.941016,0.229050,ia,0
+r0a776764t_foto,r0a776764t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.766191,3.971476,-0.205285,foto,0
+r0a776764t_sdxl,r0a776764t,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.139892,4.931037,0.208855,ia,0
+r0adac68bt_foto,r0adac68bt,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.824839,4.140541,-0.315702,foto,0
+r0adac68bt_sdxl,r0adac68bt,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.830046,4.720215,0.109831,ia,0
+r0b755540t_foto,r0b755540t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.138097,4.304304,-0.166206,foto,0
+r0b755540t_dalle2,r0b755540t,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.149560,4.794096,0.355463,ia,0
+r0d796d4ft_foto,r0d796d4ft,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.338367,3.701282,-0.362915,foto,0
+r0d796d4ft_sdxl,r0d796d4ft,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.350679,5.132444,0.218235,ia,0
+r0e965ba7t_foto,r0e965ba7t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.252326,4.322586,-0.070260,foto,0
+r0e965ba7t_dalle2,r0e965ba7t,dalle2,ia,principal,0,validacao,ref,A,1,65280,6.620504,6.035190,0.585314,ia,0
+r0ea0825ft_foto,r0ea0825ft,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.103027,3.482784,-0.379758,foto,0
+r0ea0825ft_sdxl,r0ea0825ft,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.480039,5.318883,0.161156,ia,0
+r0eba1984t_foto,r0eba1984t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.319286,3.836161,-0.516875,foto,0
+r0eba1984t_sdxl,r0eba1984t,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.317041,5.114400,0.202641,ia,0
+r0ebb5ca2t_foto,r0ebb5ca2t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.449338,3.818097,-0.368759,foto,0
+r0ebb5ca2t_sdxl,r0ebb5ca2t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.585393,4.578962,0.006431,ia,0
+r0ed019a4t_foto,r0ed019a4t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.961106,4.156984,-0.195878,foto,0
+r0ed019a4t_sdxl,r0ed019a4t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.510146,4.467387,0.042759,ia,0
+r0f22c43ct_foto,r0f22c43ct,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.187111,3.559058,-0.371948,foto,0
+r0f22c43ct_sdxl,r0f22c43ct,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.222979,5.012738,0.210242,ia,0
+r0fef53bft_foto,r0fef53bft,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.708028,4.625158,0.082870,ia,0
+r0fef53bft_dalle2,r0fef53bft,dalle2,ia,principal,0,validacao,ref,A,1,65280,7.521670,6.737682,0.783988,ia,0
+r107730b5t_foto,r107730b5t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,4.060158,4.249489,-0.189331,foto,0
+r107730b5t_sdxl,r107730b5t,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.444030,5.079544,0.364486,ia,0
+r10c5fc29t_foto,r10c5fc29t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.432472,3.553881,-0.121409,foto,0
+r10c5fc29t_sdxl,r10c5fc29t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.257779,4.429532,-0.171754,foto,0
+r11bf0779t_foto,r11bf0779t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.137404,3.515801,-0.378397,foto,0
+r11bf0779t_sdxl,r11bf0779t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.256205,4.325018,-0.068813,foto,0
+r11c4de0et_foto,r11c4de0et,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,4.864190,4.788209,0.075981,ia,0
+r11c4de0et_dalle2,r11c4de0et,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.710719,4.664215,0.046504,ia,0
+r1234de87t_foto,r1234de87t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.592467,3.973114,-0.380647,foto,0
+r1234de87t_sdxl,r1234de87t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.352975,4.328140,0.024834,ia,0
+r12a97b08t_foto,r12a97b08t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.701367,4.025700,-0.324333,foto,0
+r12a97b08t_dalle2,r12a97b08t,dalle2,ia,principal,0,validacao,ref,A,1,65280,7.002017,6.330859,0.671158,ia,0
+r12cebbd2t_foto,r12cebbd2t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.102395,3.352576,-0.250181,foto,0
+r12cebbd2t_sdxl,r12cebbd2t,sdxl,ia,principal,0,validacao,ref,A,1,65280,3.865143,4.053503,-0.188360,foto,0
+r12d4cabat_foto,r12d4cabat,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,6.206448,5.736068,0.470380,ia,0
+r12d4cabat_dalle2,r12d4cabat,dalle2,ia,principal,0,validacao,ref,A,1,65280,7.357644,6.652663,0.704981,ia,0
+r132d538et_foto,r132d538et,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,5.217877,5.003524,0.214353,ia,0
+r132d538et_sdxl,r132d538et,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.917558,5.545909,0.371650,ia,0
+r1554cfadt_foto,r1554cfadt,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.102153,3.733842,-0.631689,foto,0
+r1554cfadt_sdxl,r1554cfadt,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.268163,4.370675,-0.102513,foto,0
+r159d3942t_foto,r159d3942t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.348023,4.425673,-0.077650,foto,0
+r159d3942t_dalle2,r159d3942t,dalle2,ia,principal,0,validacao,ref,A,1,65280,6.135285,5.669225,0.466060,ia,0
+r15dfc1b8t_foto,r15dfc1b8t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.543856,3.933329,-0.389473,foto,0
+r15dfc1b8t_dalle2,r15dfc1b8t,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.220238,4.238660,-0.018422,foto,0
+r179ec4e8t_foto,r179ec4e8t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.477418,3.839166,-0.361748,foto,0
+r179ec4e8t_dalle2,r179ec4e8t,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.651378,4.580515,0.070862,ia,0
+r185929e9t_foto,r185929e9t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.803084,4.686315,0.116769,ia,0
+r185929e9t_dalle2,r185929e9t,dalle2,ia,principal,0,validacao,ref,A,1,65280,8.101368,7.263038,0.838330,ia,0
+r1904147dt_foto,r1904147dt,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.651370,4.043147,-0.391777,foto,0
+r1904147dt_dalle2,r1904147dt,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.465784,4.444944,0.020840,ia,0
+r193b12aet_foto,r193b12aet,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.503276,4.556266,-0.052990,foto,0
+r193b12aet_sdxl,r193b12aet,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.860937,4.800746,0.060191,ia,0
+r195a5f44t_foto,r195a5f44t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.855958,4.148766,-0.292808,foto,0
+r195a5f44t_sdxl,r195a5f44t,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.011273,4.877742,0.133531,ia,0
+r19fe3107t_foto,r19fe3107t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.913846,4.176619,-0.262773,foto,0
+r19fe3107t_sdxl,r19fe3107t,sdxl,ia,principal,0,validacao,ref,A,1,65280,3.415042,3.750892,-0.335850,foto,0
+r1a2d8b02t_foto,r1a2d8b02t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.158894,3.521512,-0.362618,foto,0
+r1a2d8b02t_dalle2,r1a2d8b02t,dalle2,ia,principal,0,validacao,ref,A,1,65280,6.033241,5.515332,0.517909,ia,0
+r1aa4db16t_foto,r1aa4db16t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,5.519585,5.250887,0.268698,ia,0
+r1aa4db16t_dalle2,r1aa4db16t,dalle2,ia,principal,0,validacao,ref,A,1,65280,7.622164,6.952897,0.669267,ia,0
+r1bc4e4act_foto,r1bc4e4act,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.048059,3.461114,-0.413055,foto,0
+r1bc4e4act_dalle2,r1bc4e4act,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.272756,4.986901,0.285855,ia,0
+r1bf7ff83t_foto,r1bf7ff83t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.515600,3.914032,-0.398432,foto,0
+r1bf7ff83t_sdxl,r1bf7ff83t,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.511028,5.290060,0.220968,ia,0
+r1c5ec853t_foto,r1c5ec853t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.043593,4.208803,-0.165210,foto,0
+r1c5ec853t_dalle2,r1c5ec853t,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.631998,4.330547,0.301451,ia,0
+r1c717a46t_foto,r1c717a46t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.252358,3.855289,-0.602931,foto,0
+r1c717a46t_dalle2,r1c717a46t,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.559665,5.195761,0.363904,ia,0
+r1e698e5dt_foto,r1e698e5dt,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.163656,3.245757,-0.082101,foto,0
+r1e698e5dt_dalle2,r1e698e5dt,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.083978,3.794719,0.289259,ia,0
+r1e9c8a5dt_foto,r1e9c8a5dt,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.302149,4.351896,-0.049746,foto,0
+r1e9c8a5dt_dalle2,r1e9c8a5dt,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.100161,4.760005,0.340155,ia,0
+r012d1dbet_foto_wa,r012d1dbet,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,5.379764,5.150068,0.229696,ia,0
+r012d1dbet_sdxl_wa,r012d1dbet,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.318040,4.406417,-0.088377,foto,0
+r01d0b83bt_foto_wa,r01d0b83bt,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,5.309762,5.025415,0.284347,ia,0
+r01d0b83bt_sdxl_wa,r01d0b83bt,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.702689,5.415130,0.287559,ia,0
+r0207a52ct_foto_wa,r0207a52ct,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,6.008120,5.712661,0.295459,ia,0
+r0207a52ct_dalle2_wa,r0207a52ct,dalle2,ia,principal,0,validacao,ref,A,1,65280,2.802744,3.322286,-0.519542,foto,0
+r02210c2at_foto_wa,r02210c2at,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,2.439323,3.421656,-0.982333,foto,0
+r02210c2at_sdxl_wa,r02210c2at,sdxl,ia,principal,0,validacao,ref,A,1,65280,3.867274,4.128569,-0.261295,foto,0
+r0287344at_foto_wa,r0287344at,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,5.828947,5.450777,0.378170,ia,0
+r0287344at_dalle2_wa,r0287344at,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.433060,5.112138,0.320922,ia,0
+r02a21f6ct_foto_wa,r02a21f6ct,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.340346,4.453624,-0.113278,foto,0
+r02a21f6ct_dalle2_wa,r02a21f6ct,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.696352,4.596062,0.100290,ia,0
+r03995a8ct_foto_wa,r03995a8ct,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.926400,4.197001,-0.270601,foto,0
+r03995a8ct_dalle2_wa,r03995a8ct,dalle2,ia,principal,0,validacao,ref,A,1,65280,2.715187,2.537242,0.177945,ia,0
+r050e1024t_foto_wa,r050e1024t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,4.148087,4.123620,0.024467,ia,0
+r050e1024t_dalle2_wa,r050e1024t,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.131447,4.155466,-0.024019,foto,0
+r056c0ee6t_foto_wa,r056c0ee6t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.459549,3.936467,-0.476918,foto,0
+r056c0ee6t_dalle2_wa,r056c0ee6t,dalle2,ia,principal,0,validacao,ref,A,1,65280,6.032909,5.628398,0.404511,ia,0
+r05718fd6t_foto_wa,r05718fd6t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.401360,4.476334,-0.074974,foto,0
+r05718fd6t_sdxl_wa,r05718fd6t,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.203738,5.030636,0.173102,ia,0
+r0589558at_foto_wa,r0589558at,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.930357,4.174936,-0.244579,foto,0
+r0589558at_dalle2_wa,r0589558at,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.149855,4.956772,0.193083,ia,0
+r059ce7d0t_foto_wa,r059ce7d0t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.697965,4.068306,-0.370341,foto,0
+r059ce7d0t_sdxl_wa,r059ce7d0t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.119878,4.290303,-0.170425,foto,0
+r06691aa5t_foto_wa,r06691aa5t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.783010,4.114712,-0.331702,foto,0
+r06691aa5t_sdxl_wa,r06691aa5t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.405331,4.449732,-0.044400,foto,0
+r08079988t_foto_wa,r08079988t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.819711,3.940348,-0.120637,foto,0
+r08079988t_dalle2_wa,r08079988t,dalle2,ia,principal,0,validacao,ref,A,1,65280,3.837525,3.969734,-0.132209,foto,0
+r08307e1at_foto_wa,r08307e1at,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.788255,3.880055,-0.091800,foto,0
+r08307e1at_sdxl_wa,r08307e1at,sdxl,ia,principal,0,validacao,ref,A,1,65280,2.549532,3.489231,-0.939699,foto,0
+r09445479t_foto_wa,r09445479t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.916740,4.867141,0.049599,ia,0
+r09445479t_dalle2_wa,r09445479t,dalle2,ia,principal,0,validacao,ref,A,1,65280,2.812300,3.102147,-0.289847,foto,0
+r097088c1t_foto_wa,r097088c1t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,4.366738,4.362770,0.003968,ia,0
+r097088c1t_sdxl_wa,r097088c1t,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.450539,5.136669,0.313870,ia,0
+r097555c4t_foto_wa,r097555c4t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.013347,4.180309,-0.166962,foto,0
+r097555c4t_sdxl_wa,r097555c4t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.704175,4.623465,0.080710,ia,0
+r09a79474t_foto_wa,r09a79474t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.199841,4.339442,-0.139601,foto,0
+r09a79474t_dalle2_wa,r09a79474t,dalle2,ia,principal,0,validacao,ref,A,1,65280,6.191332,5.665912,0.525420,ia,0
+r09c8e042t_foto_wa,r09c8e042t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,5.224897,5.061584,0.163313,ia,0
+r09c8e042t_sdxl_wa,r09c8e042t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.802749,4.814234,-0.011486,foto,0
+r09dc6407t_foto_wa,r09dc6407t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,4.440157,4.484253,-0.044096,foto,0
+r09dc6407t_dalle2_wa,r09dc6407t,dalle2,ia,principal,0,validacao,ref,A,1,65280,3.876081,4.100482,-0.224401,foto,0
+r09f764ect_foto_wa,r09f764ect,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,5.359218,5.150828,0.208389,ia,0
+r09f764ect_dalle2_wa,r09f764ect,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.560347,5.165922,0.394424,ia,0
+r0a72568ct_foto_wa,r0a72568ct,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.244094,4.691694,-0.447600,foto,0
+r0a72568ct_sdxl_wa,r0a72568ct,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.184528,4.959091,0.225437,ia,0
+r0a776764t_foto_wa,r0a776764t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,5.142240,4.950533,0.191707,ia,0
+r0a776764t_sdxl_wa,r0a776764t,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.066495,4.884101,0.182394,ia,0
+r0adac68bt_foto_wa,r0adac68bt,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.263011,4.397546,-0.134534,foto,0
+r0adac68bt_sdxl_wa,r0adac68bt,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.747769,4.663899,0.083871,ia,0
+r0b755540t_foto_wa,r0b755540t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,5.528174,5.259650,0.268524,ia,0
+r0b755540t_dalle2_wa,r0b755540t,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.571879,4.383070,0.188809,ia,0
+r0d796d4ft_foto_wa,r0d796d4ft,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,2.888013,3.452409,-0.564396,foto,0
+r0d796d4ft_sdxl_wa,r0d796d4ft,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.394092,5.173465,0.220627,ia,0
+r0e965ba7t_foto_wa,r0e965ba7t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.213924,4.289979,-0.076054,foto,0
+r0e965ba7t_dalle2_wa,r0e965ba7t,dalle2,ia,principal,0,validacao,ref,A,1,65280,6.443247,5.910074,0.533173,ia,0
+r0ea0825ft_foto_wa,r0ea0825ft,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.431545,3.730029,-0.298484,foto,0
+r0ea0825ft_sdxl_wa,r0ea0825ft,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.653504,5.460879,0.192625,ia,0
+r0eba1984t_foto_wa,r0eba1984t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.197855,4.372567,-0.174711,foto,0
+r0eba1984t_sdxl_wa,r0eba1984t,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.201186,5.052865,0.148321,ia,0
+r0ebb5ca2t_foto_wa,r0ebb5ca2t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.191211,4.332017,-0.140806,foto,0
+r0ebb5ca2t_sdxl_wa,r0ebb5ca2t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.543319,4.557487,-0.014168,foto,0
+r0ed019a4t_foto_wa,r0ed019a4t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.600265,4.554940,0.045326,ia,0
+r0ed019a4t_sdxl_wa,r0ed019a4t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.782084,4.696755,0.085329,ia,0
+r0f22c43ct_foto_wa,r0f22c43ct,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,2.782325,3.285518,-0.503193,foto,0
+r0f22c43ct_sdxl_wa,r0f22c43ct,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.967523,4.863215,0.104308,ia,0
+r0fef53bft_foto_wa,r0fef53bft,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,6.322669,5.812626,0.510044,ia,0
+r0fef53bft_dalle2_wa,r0fef53bft,dalle2,ia,principal,0,validacao,ref,A,1,65280,7.524829,6.759410,0.765419,ia,0
+r107730b5t_foto_wa,r107730b5t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,4.742989,4.703422,0.039568,ia,0
+r107730b5t_sdxl_wa,r107730b5t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.762791,4.687056,0.075735,ia,0
+r10c5fc29t_foto_wa,r10c5fc29t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,2.985574,3.528686,-0.543112,foto,0
+r10c5fc29t_sdxl_wa,r10c5fc29t,sdxl,ia,principal,0,validacao,ref,A,1,65280,3.312352,3.869254,-0.556902,foto,0
+r11bf0779t_foto_wa,r11bf0779t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,2.842089,3.373388,-0.531299,foto,0
+r11bf0779t_sdxl_wa,r11bf0779t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.054513,4.203760,-0.149247,foto,0
+r11c4de0et_foto_wa,r11c4de0et,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,4.244219,4.329991,-0.085772,foto,0
+r11c4de0et_dalle2_wa,r11c4de0et,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.048373,4.298168,-0.249795,foto,0
+r1234de87t_foto_wa,r1234de87t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.460471,4.492926,-0.032455,foto,0
+r1234de87t_sdxl_wa,r1234de87t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.131687,4.177956,-0.046269,foto,0
+r12a97b08t_foto_wa,r12a97b08t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.402117,3.989538,-0.587421,foto,0
+r12a97b08t_dalle2_wa,r12a97b08t,dalle2,ia,principal,0,validacao,ref,A,1,65280,6.857697,6.231626,0.626071,ia,0
+r12cebbd2t_foto_wa,r12cebbd2t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,3.118192,3.467617,-0.349425,foto,0
+r12cebbd2t_sdxl_wa,r12cebbd2t,sdxl,ia,principal,0,validacao,ref,A,1,65280,3.642929,3.900403,-0.257473,foto,0
+r12d4cabat_foto_wa,r12d4cabat,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,7.456764,6.702605,0.754158,ia,0
+r12d4cabat_dalle2_wa,r12d4cabat,dalle2,ia,principal,0,validacao,ref,A,1,65280,7.385984,6.705275,0.680709,ia,0
+r132d538et_foto_wa,r132d538et,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,6.786875,6.165960,0.620915,ia,0
+r132d538et_sdxl_wa,r132d538et,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.926195,5.556021,0.370174,ia,0
+r1554cfadt_foto_wa,r1554cfadt,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,2.974640,3.698958,-0.724318,foto,0
+r1554cfadt_sdxl_wa,r1554cfadt,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.016911,4.212474,-0.195563,foto,0
+r159d3942t_foto_wa,r159d3942t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,5.073036,4.913394,0.159642,ia,0
+r159d3942t_dalle2_wa,r159d3942t,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.830497,5.454763,0.375735,ia,0
+r15dfc1b8t_foto_wa,r15dfc1b8t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.066113,3.617308,-0.551195,foto,0
+r15dfc1b8t_dalle2_wa,r15dfc1b8t,dalle2,ia,principal,0,validacao,ref,A,1,65280,2.739125,3.460124,-0.720999,foto,0
+r179ec4e8t_foto_wa,r179ec4e8t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.263884,4.360308,-0.096424,foto,0
+r179ec4e8t_dalle2_wa,r179ec4e8t,dalle2,ia,principal,0,validacao,ref,A,1,65280,3.610650,4.016750,-0.406100,foto,0
+r185929e9t_foto_wa,r185929e9t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,6.096861,5.648987,0.447874,ia,0
+r185929e9t_dalle2_wa,r185929e9t,dalle2,ia,principal,0,validacao,ref,A,1,65280,8.340252,7.502707,0.837545,ia,0
+r1904147dt_foto_wa,r1904147dt,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,2.828458,3.575238,-0.746780,foto,0
+r1904147dt_dalle2_wa,r1904147dt,dalle2,ia,principal,0,validacao,ref,A,1,65280,3.291954,3.855366,-0.563412,foto,0
+r193b12aet_foto_wa,r193b12aet,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,6.342404,5.813600,0.528804,ia,0
+r193b12aet_sdxl_wa,r193b12aet,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.103597,4.334082,-0.230486,foto,0
+r195a5f44t_foto_wa,r195a5f44t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,4.681587,4.599683,0.081904,ia,0
+r195a5f44t_sdxl_wa,r195a5f44t,sdxl,ia,principal,0,validacao,ref,A,1,65280,4.814910,4.755034,0.059876,ia,0
+r19fe3107t_foto_wa,r19fe3107t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,5.446947,5.247107,0.199840,ia,0
+r19fe3107t_sdxl_wa,r19fe3107t,sdxl,ia,principal,0,validacao,ref,A,1,65280,3.252016,3.677192,-0.425176,foto,0
+r1a2d8b02t_foto_wa,r1a2d8b02t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.277710,3.584174,-0.306465,foto,0
+r1a2d8b02t_dalle2_wa,r1a2d8b02t,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.739838,5.299464,0.440374,ia,0
+r1aa4db16t_foto_wa,r1aa4db16t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,7.384900,6.624665,0.760235,ia,0
+r1aa4db16t_dalle2_wa,r1aa4db16t,dalle2,ia,principal,0,validacao,ref,A,1,65280,7.641624,6.980818,0.660806,ia,0
+r1bc4e4act_foto_wa,r1bc4e4act,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,2.531403,3.177950,-0.646547,foto,0
+r1bc4e4act_dalle2_wa,r1bc4e4act,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.573896,4.525209,0.048687,ia,0
+r1bf7ff83t_foto_wa,r1bf7ff83t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,2.959664,3.725298,-0.765634,foto,0
+r1bf7ff83t_sdxl_wa,r1bf7ff83t,sdxl,ia,principal,0,validacao,ref,A,1,65280,5.200901,5.137085,0.063817,ia,0
+r1c5ec853t_foto_wa,r1c5ec853t,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,6.313587,5.847828,0.465760,ia,0
+r1c5ec853t_dalle2_wa,r1c5ec853t,dalle2,ia,principal,0,validacao,ref,A,1,65280,3.646945,3.550936,0.096009,ia,0
+r1c717a46t_foto_wa,r1c717a46t,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.805067,4.187327,-0.382260,foto,0
+r1c717a46t_dalle2_wa,r1c717a46t,dalle2,ia,principal,0,validacao,ref,A,1,65280,5.161632,4.939351,0.222281,ia,0
+r1e698e5dt_foto_wa,r1e698e5dt,Nikon D90,foto,principal,0,validacao,ref,A,1,65280,3.575499,3.665253,-0.089754,foto,0
+r1e698e5dt_dalle2_wa,r1e698e5dt,dalle2,ia,principal,0,validacao,ref,A,1,65280,3.065667,3.094093,-0.028426,foto,0
+r1e9c8a5dt_foto_wa,r1e9c8a5dt,Nikon D7000,foto,principal,0,validacao,ref,A,1,65280,5.676617,5.311481,0.365136,ia,0
+r1e9c8a5dt_dalle2_wa,r1e9c8a5dt,dalle2,ia,principal,0,validacao,ref,A,1,65280,4.773115,4.522165,0.250949,ia,0
+r012d1dbet_foto,r012d1dbet,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.316165,4.424374,-0.108209,foto,0
+r012d1dbet_sdxl,r012d1dbet,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.669556,4.512403,0.157153,ia,0
+r01d0b83bt_foto,r01d0b83bt,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.882617,3.979673,-0.097057,foto,0
+r01d0b83bt_sdxl,r01d0b83bt,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.702700,5.446714,0.255986,ia,0
+r0207a52ct_foto,r0207a52ct,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.908920,4.079494,-0.170575,foto,0
+r0207a52ct_dalle2,r0207a52ct,dalle2,ia,principal,0,validacao,ref,A,2,65280,3.383341,3.471530,-0.088189,foto,0
+r02210c2at_foto,r02210c2at,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.472489,3.539063,-0.066575,foto,0
+r02210c2at_sdxl,r02210c2at,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.289134,4.191484,0.097650,ia,0
+r0287344at_foto,r0287344at,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.985696,4.124534,-0.138839,foto,0
+r0287344at_dalle2,r0287344at,dalle2,ia,principal,0,validacao,ref,A,2,65280,5.511029,5.254658,0.256370,ia,0
+r02a21f6ct_foto,r02a21f6ct,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.466063,3.646948,-0.180885,foto,0
+r02a21f6ct_dalle2,r02a21f6ct,dalle2,ia,principal,0,validacao,ref,A,2,65280,5.230199,4.980392,0.249807,ia,0
+r03995a8ct_foto,r03995a8ct,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,2.990742,3.220812,-0.230071,foto,0
+r03995a8ct_dalle2,r03995a8ct,dalle2,ia,principal,0,validacao,ref,A,2,65280,3.946352,3.466674,0.479678,ia,0
+r050e1024t_foto,r050e1024t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,2.645212,2.749286,-0.104074,foto,0
+r050e1024t_dalle2,r050e1024t,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.488276,4.355673,0.132603,ia,0
+r056c0ee6t_foto,r056c0ee6t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,2.939347,3.153110,-0.213763,foto,0
+r056c0ee6t_dalle2,r056c0ee6t,dalle2,ia,principal,0,validacao,ref,A,2,65280,6.401975,6.014739,0.387237,ia,0
+r05718fd6t_foto,r05718fd6t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.378527,3.585516,-0.206989,foto,0
+r05718fd6t_sdxl,r05718fd6t,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.101905,4.953764,0.148141,ia,0
+r0589558at_foto,r0589558at,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.637695,3.819614,-0.181919,foto,0
+r0589558at_dalle2,r0589558at,dalle2,ia,principal,0,validacao,ref,A,2,65280,5.575749,5.240661,0.335087,ia,0
+r059ce7d0t_foto,r059ce7d0t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.595055,3.745459,-0.150404,foto,0
+r059ce7d0t_sdxl,r059ce7d0t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.354879,4.273530,0.081349,ia,0
+r06691aa5t_foto,r06691aa5t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.334600,3.507541,-0.172941,foto,0
+r06691aa5t_sdxl,r06691aa5t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.164944,4.114103,0.050840,ia,0
+r08079988t_foto,r08079988t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.798419,4.607955,0.190464,ia,0
+r08079988t_dalle2,r08079988t,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.293064,4.215132,0.077932,ia,0
+r08307e1at_foto,r08307e1at,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.177045,3.334879,-0.157834,foto,0
+r08307e1at_sdxl,r08307e1at,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.329691,4.184342,0.145349,ia,0
+r09445479t_foto,r09445479t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,5.172291,4.916570,0.255721,ia,0
+r09445479t_dalle2,r09445479t,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.147389,3.995494,0.151895,ia,0
+r097088c1t_foto,r097088c1t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.412750,3.462575,-0.049826,foto,0
+r097088c1t_sdxl,r097088c1t,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.145645,5.006393,0.139253,ia,0
+r097555c4t_foto,r097555c4t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.484201,3.651894,-0.167693,foto,0
+r097555c4t_sdxl,r097555c4t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.913785,4.712850,0.200935,ia,0
+r09a79474t_foto,r09a79474t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.774868,4.481268,0.293600,ia,0
+r09a79474t_dalle2,r09a79474t,dalle2,ia,principal,0,validacao,ref,A,2,65280,6.194141,5.818654,0.375487,ia,0
+r09c8e042t_foto,r09c8e042t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.205573,4.356123,-0.150550,foto,0
+r09c8e042t_sdxl,r09c8e042t,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.292061,5.050730,0.241331,ia,0
+r09dc6407t_foto,r09dc6407t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.264526,3.508908,-0.244382,foto,0
+r09dc6407t_dalle2,r09dc6407t,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.958986,4.647554,0.311433,ia,0
+r09f764ect_foto,r09f764ect,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.662961,3.836585,-0.173624,foto,0
+r09f764ect_dalle2,r09f764ect,dalle2,ia,principal,0,validacao,ref,A,2,65280,5.821032,5.494677,0.326355,ia,0
+r0a72568ct_foto,r0a72568ct,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.206583,4.337524,-0.130941,foto,0
+r0a72568ct_sdxl,r0a72568ct,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.859573,4.782909,0.076665,ia,0
+r0a776764t_foto,r0a776764t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.607170,3.788739,-0.181569,foto,0
+r0a776764t_sdxl,r0a776764t,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.061775,4.851891,0.209885,ia,0
+r0adac68bt_foto,r0adac68bt,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.816594,3.918871,-0.102277,foto,0
+r0adac68bt_sdxl,r0adac68bt,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.581042,4.546133,0.034908,ia,0
+r0b755540t_foto,r0b755540t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.949083,4.079654,-0.130570,foto,0
+r0b755540t_dalle2,r0b755540t,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.989343,4.704502,0.284841,ia,0
+r0d796d4ft_foto,r0d796d4ft,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.282378,3.443485,-0.161107,foto,0
+r0d796d4ft_sdxl,r0d796d4ft,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.042188,4.962699,0.079489,ia,0
+r0e965ba7t_foto,r0e965ba7t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.374925,4.329414,0.045511,ia,0
+r0e965ba7t_dalle2,r0e965ba7t,dalle2,ia,principal,0,validacao,ref,A,2,65280,6.340095,5.983643,0.356452,ia,0
+r0ea0825ft_foto,r0ea0825ft,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,2.848762,3.065460,-0.216698,foto,0
+r0ea0825ft_sdxl,r0ea0825ft,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.319337,5.154937,0.164400,ia,0
+r0eba1984t_foto,r0eba1984t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.103737,3.323872,-0.220135,foto,0
+r0eba1984t_sdxl,r0eba1984t,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.163295,4.998597,0.164697,ia,0
+r0ebb5ca2t_foto,r0ebb5ca2t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.376696,3.557121,-0.180425,foto,0
+r0ebb5ca2t_sdxl,r0ebb5ca2t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.424350,4.372296,0.052054,ia,0
+r0ed019a4t_foto,r0ed019a4t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.475539,3.720082,-0.244543,foto,0
+r0ed019a4t_sdxl,r0ed019a4t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.289241,4.240595,0.048646,ia,0
+r0f22c43ct_foto,r0f22c43ct,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.072141,3.257584,-0.185443,foto,0
+r0f22c43ct_sdxl,r0f22c43ct,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.062247,4.930063,0.132184,ia,0
+r0fef53bft_foto,r0fef53bft,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.587248,4.624060,-0.036812,foto,0
+r0fef53bft_dalle2,r0fef53bft,dalle2,ia,principal,0,validacao,ref,A,2,65280,7.061618,6.594184,0.467434,ia,0
+r107730b5t_foto,r107730b5t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.905151,4.061771,-0.156620,foto,0
+r107730b5t_sdxl,r107730b5t,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.480516,5.056980,0.423537,ia,0
+r10c5fc29t_foto,r10c5fc29t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.409862,3.385448,0.024413,ia,0
+r10c5fc29t_sdxl,r10c5fc29t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.166123,4.149272,0.016851,ia,0
+r11bf0779t_foto,r11bf0779t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.008465,3.198783,-0.190317,foto,0
+r11bf0779t_sdxl,r11bf0779t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.162193,4.142003,0.020190,ia,0
+r11c4de0et_foto,r11c4de0et,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,4.915951,4.806036,0.109916,ia,0
+r11c4de0et_dalle2,r11c4de0et,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.651811,4.535800,0.116011,ia,0
+r1234de87t_foto,r1234de87t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.514118,3.675469,-0.161350,foto,0
+r1234de87t_sdxl,r1234de87t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.164506,4.145912,0.018593,ia,0
+r12a97b08t_foto,r12a97b08t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.687949,3.794447,-0.106499,foto,0
+r12a97b08t_dalle2,r12a97b08t,dalle2,ia,principal,0,validacao,ref,A,2,65280,6.746474,6.322771,0.423702,ia,0
+r12cebbd2t_foto,r12cebbd2t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.072416,3.181520,-0.109104,foto,0
+r12cebbd2t_sdxl,r12cebbd2t,sdxl,ia,principal,0,validacao,ref,A,2,65280,3.611577,3.710174,-0.098597,foto,0
+r12d4cabat_foto,r12d4cabat,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,5.971087,5.827585,0.143501,ia,0
+r12d4cabat_dalle2,r12d4cabat,dalle2,ia,principal,0,validacao,ref,A,2,65280,6.941321,6.405308,0.536013,ia,0
+r132d538et_foto,r132d538et,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.626419,4.823056,-0.196637,foto,0
+r132d538et_sdxl,r132d538et,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.805680,5.504438,0.301242,ia,0
+r1554cfadt_foto,r1554cfadt,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,2.893758,3.142102,-0.248344,foto,0
+r1554cfadt_sdxl,r1554cfadt,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.116841,4.101907,0.014933,ia,0
+r159d3942t_foto,r159d3942t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.121085,4.253890,-0.132804,foto,0
+r159d3942t_dalle2,r159d3942t,dalle2,ia,principal,0,validacao,ref,A,2,65280,6.129985,5.735842,0.394142,ia,0
+r15dfc1b8t_foto,r15dfc1b8t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.456482,3.611794,-0.155312,foto,0
+r15dfc1b8t_dalle2,r15dfc1b8t,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.240556,4.080078,0.160478,ia,0
+r179ec4e8t_foto,r179ec4e8t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.314460,3.518336,-0.203876,foto,0
+r179ec4e8t_dalle2,r179ec4e8t,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.694853,4.497206,0.197647,ia,0
+r185929e9t_foto,r185929e9t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.514286,4.582301,-0.068015,foto,0
+r185929e9t_dalle2,r185929e9t,dalle2,ia,principal,0,validacao,ref,A,2,65280,7.541591,6.993880,0.547711,ia,0
+r1904147dt_foto,r1904147dt,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.629567,3.741400,-0.111833,foto,0
+r1904147dt_dalle2,r1904147dt,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.483592,4.284995,0.198597,ia,0
+r193b12aet_foto,r193b12aet,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.262333,4.369392,-0.107060,foto,0
+r193b12aet_sdxl,r193b12aet,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.888242,4.685373,0.202870,ia,0
+r195a5f44t_foto,r195a5f44t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.476238,3.753419,-0.277182,foto,0
+r195a5f44t_sdxl,r195a5f44t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.990863,4.834341,0.156522,ia,0
+r19fe3107t_foto,r19fe3107t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.620141,3.840425,-0.220284,foto,0
+r19fe3107t_sdxl,r19fe3107t,sdxl,ia,principal,0,validacao,ref,A,2,65280,3.221741,3.359271,-0.137530,foto,0
+r1a2d8b02t_foto,r1a2d8b02t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.041245,3.253521,-0.212276,foto,0
+r1a2d8b02t_dalle2,r1a2d8b02t,dalle2,ia,principal,0,validacao,ref,A,2,65280,5.870800,5.507754,0.363046,ia,0
+r1aa4db16t_foto,r1aa4db16t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.997629,5.089807,-0.092178,foto,0
+r1aa4db16t_dalle2,r1aa4db16t,dalle2,ia,principal,0,validacao,ref,A,2,65280,7.266492,6.776855,0.489637,ia,0
+r1bc4e4act_foto,r1bc4e4act,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,2.878060,3.081989,-0.203929,foto,0
+r1bc4e4act_dalle2,r1bc4e4act,dalle2,ia,principal,0,validacao,ref,A,2,65280,5.256212,4.963493,0.292719,ia,0
+r1bf7ff83t_foto,r1bf7ff83t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.471462,3.536263,-0.064801,foto,0
+r1bf7ff83t_sdxl,r1bf7ff83t,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.350726,5.083486,0.267240,ia,0
+r1c5ec853t_foto,r1c5ec853t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.892471,3.997123,-0.104652,foto,0
+r1c5ec853t_dalle2,r1c5ec853t,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.666168,4.330846,0.335322,ia,0
+r1c717a46t_foto,r1c717a46t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.035526,3.309874,-0.274348,foto,0
+r1c717a46t_dalle2,r1c717a46t,dalle2,ia,principal,0,validacao,ref,A,2,65280,5.520578,5.220893,0.299685,ia,0
+r1e698e5dt_foto,r1e698e5dt,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.181527,3.196206,-0.014679,foto,0
+r1e698e5dt_dalle2,r1e698e5dt,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.021215,3.698666,0.322549,ia,0
+r1e9c8a5dt_foto,r1e9c8a5dt,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.191591,4.196401,-0.004810,foto,0
+r1e9c8a5dt_dalle2,r1e9c8a5dt,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.746690,4.644275,0.102415,ia,0
+r012d1dbet_foto_wa,r012d1dbet,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,5.126660,4.992941,0.133719,ia,0
+r012d1dbet_sdxl_wa,r012d1dbet,sdxl,ia,principal,0,validacao,ref,A,2,65280,3.988470,3.932255,0.056216,ia,0
+r01d0b83bt_foto_wa,r01d0b83bt,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.971822,4.880277,0.091545,ia,0
+r01d0b83bt_sdxl_wa,r01d0b83bt,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.512477,5.325995,0.186482,ia,0
+r0207a52ct_foto_wa,r0207a52ct,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,5.563533,5.476810,0.086723,ia,0
+r0207a52ct_dalle2_wa,r0207a52ct,dalle2,ia,principal,0,validacao,ref,A,2,65280,2.434199,2.633946,-0.199747,foto,0
+r02210c2at_foto_wa,r02210c2at,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,1.892499,2.315258,-0.422759,foto,0
+r02210c2at_sdxl_wa,r02210c2at,sdxl,ia,principal,0,validacao,ref,A,2,65280,3.476023,3.498602,-0.022579,foto,0
+r0287344at_foto_wa,r0287344at,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,5.497939,5.328963,0.168976,ia,0
+r0287344at_dalle2_wa,r0287344at,dalle2,ia,principal,0,validacao,ref,A,2,65280,5.044379,4.919700,0.124679,ia,0
+r02a21f6ct_foto_wa,r02a21f6ct,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.083641,4.188775,-0.105133,foto,0
+r02a21f6ct_dalle2_wa,r02a21f6ct,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.422052,4.419410,0.002642,ia,0
+r03995a8ct_foto_wa,r03995a8ct,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.587426,3.618868,-0.031442,foto,0
+r03995a8ct_dalle2_wa,r03995a8ct,dalle2,ia,principal,0,validacao,ref,A,2,65280,2.448360,2.305013,0.143347,ia,0
+r050e1024t_foto_wa,r050e1024t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.890310,3.756304,0.134006,ia,0
+r050e1024t_dalle2_wa,r050e1024t,dalle2,ia,principal,0,validacao,ref,A,2,65280,3.834803,3.815465,0.019337,ia,0
+r056c0ee6t_foto_wa,r056c0ee6t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.080582,3.284107,-0.203525,foto,0
+r056c0ee6t_dalle2_wa,r056c0ee6t,dalle2,ia,principal,0,validacao,ref,A,2,65280,5.965848,5.690942,0.274906,ia,0
+r05718fd6t_foto_wa,r05718fd6t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.180810,4.259920,-0.079109,foto,0
+r05718fd6t_sdxl_wa,r05718fd6t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.999822,4.891819,0.108003,ia,0
+r0589558at_foto_wa,r0589558at,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.572017,3.734527,-0.162510,foto,0
+r0589558at_dalle2_wa,r0589558at,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.927924,4.783107,0.144816,ia,0
+r059ce7d0t_foto_wa,r059ce7d0t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.430342,3.583484,-0.153143,foto,0
+r059ce7d0t_sdxl_wa,r059ce7d0t,sdxl,ia,principal,0,validacao,ref,A,2,65280,3.811720,3.852728,-0.041008,foto,0
+r06691aa5t_foto_wa,r06691aa5t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.258534,3.328503,-0.069970,foto,0
+r06691aa5t_sdxl_wa,r06691aa5t,sdxl,ia,principal,0,validacao,ref,A,2,65280,3.981450,3.929363,0.052088,ia,0
+r08079988t_foto_wa,r08079988t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.592849,3.720323,-0.127474,foto,0
+r08079988t_dalle2_wa,r08079988t,dalle2,ia,principal,0,validacao,ref,A,2,65280,3.481162,3.575171,-0.094008,foto,0
+r08307e1at_foto_wa,r08307e1at,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.619874,3.705578,-0.085705,foto,0
+r08307e1at_sdxl_wa,r08307e1at,sdxl,ia,principal,0,validacao,ref,A,2,65280,2.170284,2.499098,-0.328814,foto,0
+r09445479t_foto_wa,r09445479t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.722049,4.609482,0.112567,ia,0
+r09445479t_dalle2_wa,r09445479t,dalle2,ia,principal,0,validacao,ref,A,2,65280,2.603070,2.702052,-0.098982,foto,0
+r097088c1t_foto_wa,r097088c1t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,4.106252,4.080874,0.025378,ia,0
+r097088c1t_sdxl_wa,r097088c1t,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.055549,4.952954,0.102595,ia,0
+r097555c4t_foto_wa,r097555c4t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.799460,3.906972,-0.107511,foto,0
+r097555c4t_sdxl_wa,r097555c4t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.472863,4.360633,0.112230,ia,0
+r09a79474t_foto_wa,r09a79474t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.963999,3.989783,-0.025783,foto,0
+r09a79474t_dalle2_wa,r09a79474t,dalle2,ia,principal,0,validacao,ref,A,2,65280,5.878564,5.584496,0.294068,ia,0
+r09c8e042t_foto_wa,r09c8e042t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,5.046503,4.984893,0.061610,ia,0
+r09c8e042t_sdxl_wa,r09c8e042t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.556552,4.507440,0.049112,ia,0
+r09dc6407t_foto_wa,r09dc6407t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,4.067270,4.165611,-0.098341,foto,0
+r09dc6407t_dalle2_wa,r09dc6407t,dalle2,ia,principal,0,validacao,ref,A,2,65280,3.690635,3.734589,-0.043954,foto,0
+r09f764ect_foto_wa,r09f764ect,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,5.132376,5.034065,0.098311,ia,0
+r09f764ect_dalle2_wa,r09f764ect,dalle2,ia,principal,0,validacao,ref,A,2,65280,5.357669,5.103084,0.254585,ia,0
+r0a72568ct_foto_wa,r0a72568ct,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.604242,3.858406,-0.254164,foto,0
+r0a72568ct_sdxl_wa,r0a72568ct,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.707785,4.670568,0.037216,ia,0
+r0a776764t_foto_wa,r0a776764t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.992671,4.951975,0.040696,ia,0
+r0a776764t_sdxl_wa,r0a776764t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.824117,4.686702,0.137415,ia,0
+r0adac68bt_foto_wa,r0adac68bt,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.986559,4.127020,-0.140461,foto,0
+r0adac68bt_sdxl_wa,r0adac68bt,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.263415,4.299653,-0.036238,foto,0
+r0b755540t_foto_wa,r0b755540t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,5.195181,5.084729,0.110452,ia,0
+r0b755540t_dalle2_wa,r0b755540t,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.250187,4.166160,0.084027,ia,0
+r0d796d4ft_foto_wa,r0d796d4ft,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,2.476587,2.759177,-0.282589,foto,0
+r0d796d4ft_sdxl_wa,r0d796d4ft,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.908926,4.868310,0.040617,ia,0
+r0e965ba7t_foto_wa,r0e965ba7t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.849815,4.016654,-0.166838,foto,0
+r0e965ba7t_dalle2_wa,r0e965ba7t,dalle2,ia,principal,0,validacao,ref,A,2,65280,6.060322,5.805357,0.254965,ia,0
+r0ea0825ft_foto_wa,r0ea0825ft,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.115691,3.301037,-0.185346,foto,0
+r0ea0825ft_sdxl_wa,r0ea0825ft,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.371072,5.200282,0.170790,ia,0
+r0eba1984t_foto_wa,r0eba1984t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.929507,4.019975,-0.090467,foto,0
+r0eba1984t_sdxl_wa,r0eba1984t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.925008,4.814999,0.110010,ia,0
+r0ebb5ca2t_foto_wa,r0ebb5ca2t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.789553,3.982009,-0.192456,foto,0
+r0ebb5ca2t_sdxl_wa,r0ebb5ca2t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.268359,4.220926,0.047433,ia,0
+r0ed019a4t_foto_wa,r0ed019a4t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.053524,4.176792,-0.123267,foto,0
+r0ed019a4t_sdxl_wa,r0ed019a4t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.465361,4.377668,0.087692,ia,0
+r0f22c43ct_foto_wa,r0f22c43ct,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,2.316018,2.522588,-0.206570,foto,0
+r0f22c43ct_sdxl_wa,r0f22c43ct,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.600535,4.618066,-0.017531,foto,0
+r0fef53bft_foto_wa,r0fef53bft,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,6.004868,5.791979,0.212889,ia,0
+r0fef53bft_dalle2_wa,r0fef53bft,dalle2,ia,principal,0,validacao,ref,A,2,65280,7.020374,6.582956,0.437417,ia,0
+r107730b5t_foto_wa,r107730b5t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,4.592167,4.504169,0.087997,ia,0
+r107730b5t_sdxl_wa,r107730b5t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.601024,4.433149,0.167875,ia,0
+r10c5fc29t_foto_wa,r10c5fc29t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,2.552618,2.785984,-0.233366,foto,0
+r10c5fc29t_sdxl_wa,r10c5fc29t,sdxl,ia,principal,0,validacao,ref,A,2,65280,2.863296,3.068183,-0.204887,foto,0
+r11bf0779t_foto_wa,r11bf0779t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,2.372254,2.604454,-0.232200,foto,0
+r11bf0779t_sdxl_wa,r11bf0779t,sdxl,ia,principal,0,validacao,ref,A,2,65280,3.783676,3.836469,-0.052793,foto,0
+r11c4de0et_foto_wa,r11c4de0et,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,4.000762,4.060924,-0.060162,foto,0
+r11c4de0et_dalle2_wa,r11c4de0et,dalle2,ia,principal,0,validacao,ref,A,2,65280,3.751402,3.830597,-0.079195,foto,0
+r1234de87t_foto_wa,r1234de87t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.043401,4.140458,-0.097057,foto,0
+r1234de87t_sdxl_wa,r1234de87t,sdxl,ia,principal,0,validacao,ref,A,2,65280,3.728706,3.778802,-0.050096,foto,0
+r12a97b08t_foto_wa,r12a97b08t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,2.945627,3.293016,-0.347389,foto,0
+r12a97b08t_dalle2_wa,r12a97b08t,dalle2,ia,principal,0,validacao,ref,A,2,65280,6.574359,6.198528,0.375831,ia,0
+r12cebbd2t_foto_wa,r12cebbd2t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,2.732244,2.917833,-0.185589,foto,0
+r12cebbd2t_sdxl_wa,r12cebbd2t,sdxl,ia,principal,0,validacao,ref,A,2,65280,3.214479,3.357544,-0.143065,foto,0
+r12d4cabat_foto_wa,r12d4cabat,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,6.895114,6.546569,0.348545,ia,0
+r12d4cabat_dalle2_wa,r12d4cabat,dalle2,ia,principal,0,validacao,ref,A,2,65280,6.864493,6.349127,0.515366,ia,0
+r132d538et_foto_wa,r132d538et,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,6.232190,5.936742,0.295448,ia,0
+r132d538et_sdxl_wa,r132d538et,sdxl,ia,principal,0,validacao,ref,A,2,65280,5.692041,5.425626,0.266415,ia,0
+r1554cfadt_foto_wa,r1554cfadt,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,2.551804,2.861148,-0.309344,foto,0
+r1554cfadt_sdxl_wa,r1554cfadt,sdxl,ia,principal,0,validacao,ref,A,2,65280,3.647604,3.694288,-0.046684,foto,0
+r159d3942t_foto_wa,r159d3942t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.814272,4.746873,0.067400,ia,0
+r159d3942t_dalle2_wa,r159d3942t,dalle2,ia,principal,0,validacao,ref,A,2,65280,5.696905,5.441995,0.254910,ia,0
+r15dfc1b8t_foto_wa,r15dfc1b8t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,2.581242,2.845780,-0.264538,foto,0
+r15dfc1b8t_dalle2_wa,r15dfc1b8t,dalle2,ia,principal,0,validacao,ref,A,2,65280,2.431211,2.671835,-0.240624,foto,0
+r179ec4e8t_foto_wa,r179ec4e8t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,3.999370,4.071167,-0.071797,foto,0
+r179ec4e8t_dalle2_wa,r179ec4e8t,dalle2,ia,principal,0,validacao,ref,A,2,65280,3.393972,3.517767,-0.123796,foto,0
+r185929e9t_foto_wa,r185929e9t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,5.389863,5.380967,0.008895,ia,0
+r185929e9t_dalle2_wa,r185929e9t,dalle2,ia,principal,0,validacao,ref,A,2,65280,7.691629,7.166181,0.525448,ia,0
+r1904147dt_foto_wa,r1904147dt,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,2.387308,2.708974,-0.321665,foto,0
+r1904147dt_dalle2_wa,r1904147dt,dalle2,ia,principal,0,validacao,ref,A,2,65280,3.037293,3.179744,-0.142452,foto,0
+r193b12aet_foto_wa,r193b12aet,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,6.069906,5.838390,0.231516,ia,0
+r193b12aet_sdxl_wa,r193b12aet,sdxl,ia,principal,0,validacao,ref,A,2,65280,3.962955,3.981015,-0.018060,foto,0
+r195a5f44t_foto_wa,r195a5f44t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,4.342544,4.322624,0.019920,ia,0
+r195a5f44t_sdxl_wa,r195a5f44t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.563132,4.526595,0.036537,ia,0
+r19fe3107t_foto_wa,r19fe3107t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,5.187797,5.166766,0.021031,ia,0
+r19fe3107t_sdxl_wa,r19fe3107t,sdxl,ia,principal,0,validacao,ref,A,2,65280,2.858653,3.033576,-0.174923,foto,0
+r1a2d8b02t_foto_wa,r1a2d8b02t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.012776,3.195267,-0.182491,foto,0
+r1a2d8b02t_dalle2_wa,r1a2d8b02t,dalle2,ia,principal,0,validacao,ref,A,2,65280,5.492241,5.215000,0.277241,ia,0
+r1aa4db16t_foto_wa,r1aa4db16t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,6.882030,6.527727,0.354303,ia,0
+r1aa4db16t_dalle2_wa,r1aa4db16t,dalle2,ia,principal,0,validacao,ref,A,2,65280,7.269862,6.790068,0.479795,ia,0
+r1bc4e4act_foto_wa,r1bc4e4act,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,1.935012,2.190456,-0.255445,foto,0
+r1bc4e4act_dalle2_wa,r1bc4e4act,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.242705,4.231644,0.011061,ia,0
+r1bf7ff83t_foto_wa,r1bf7ff83t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,2.522802,2.847387,-0.324584,foto,0
+r1bf7ff83t_sdxl_wa,r1bf7ff83t,sdxl,ia,principal,0,validacao,ref,A,2,65280,4.890344,4.747789,0.142555,ia,0
+r1c5ec853t_foto_wa,r1c5ec853t,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,5.928536,5.692212,0.236324,ia,0
+r1c5ec853t_dalle2_wa,r1c5ec853t,dalle2,ia,principal,0,validacao,ref,A,2,65280,3.363801,3.344346,0.019455,ia,0
+r1c717a46t_foto_wa,r1c717a46t,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.542131,3.724910,-0.182779,foto,0
+r1c717a46t_dalle2_wa,r1c717a46t,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.930495,4.808270,0.122224,ia,0
+r1e698e5dt_foto_wa,r1e698e5dt,Nikon D90,foto,principal,0,validacao,ref,A,2,65280,3.314274,3.350406,-0.036132,foto,0
+r1e698e5dt_dalle2_wa,r1e698e5dt,dalle2,ia,principal,0,validacao,ref,A,2,65280,2.803074,2.765516,0.037558,ia,0
+r1e9c8a5dt_foto_wa,r1e9c8a5dt,Nikon D7000,foto,principal,0,validacao,ref,A,2,65280,5.390187,5.200629,0.189558,ia,0
+r1e9c8a5dt_dalle2_wa,r1e9c8a5dt,dalle2,ia,principal,0,validacao,ref,A,2,65280,4.040861,4.162012,-0.121151,foto,0
+r012d1dbet_foto,r012d1dbet,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.581155,4.558569,0.022586,ia,0
+r012d1dbet_sdxl,r012d1dbet,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.708949,4.678607,0.030342,ia,0
+r01d0b83bt_foto,r01d0b83bt,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.161646,4.261487,-0.099840,foto,0
+r01d0b83bt_sdxl,r01d0b83bt,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.869671,5.528308,0.341363,ia,0
+r0207a52ct_foto,r0207a52ct,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,4.283020,4.352087,-0.069067,foto,0
+r0207a52ct_dalle2,r0207a52ct,dalle2,ia,principal,0,validacao,ref,B,0,65280,3.451798,3.756286,-0.304488,foto,0
+r02210c2at_foto,r02210c2at,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.377156,3.697616,-0.320461,foto,0
+r02210c2at_sdxl,r02210c2at,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.404117,4.462198,-0.058081,foto,0
+r0287344at_foto,r0287344at,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.284133,4.347877,-0.063744,foto,0
+r0287344at_dalle2,r0287344at,dalle2,ia,principal,0,validacao,ref,B,0,65280,5.699259,5.400856,0.298403,ia,0
+r02a21f6ct_foto,r02a21f6ct,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.525002,3.802805,-0.277803,foto,0
+r02a21f6ct_dalle2,r02a21f6ct,dalle2,ia,principal,0,validacao,ref,B,0,65280,5.247467,5.048079,0.199387,ia,0
+r03995a8ct_foto,r03995a8ct,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.189517,3.569813,-0.380295,foto,0
+r03995a8ct_dalle2,r03995a8ct,dalle2,ia,principal,0,validacao,ref,B,0,65280,3.887272,4.070667,-0.183395,foto,0
+r050e1024t_foto,r050e1024t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.237928,3.594068,-0.356140,foto,0
+r050e1024t_dalle2,r050e1024t,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.500218,4.521641,-0.021423,foto,0
+r056c0ee6t_foto,r056c0ee6t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.065323,3.475374,-0.410052,foto,0
+r056c0ee6t_dalle2,r056c0ee6t,dalle2,ia,principal,0,validacao,ref,B,0,65280,6.624934,6.057637,0.567297,ia,0
+r05718fd6t_foto,r05718fd6t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.518171,3.797533,-0.279362,foto,0
+r05718fd6t_sdxl,r05718fd6t,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.171086,5.009325,0.161762,ia,0
+r0589558at_foto,r0589558at,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.837561,4.027616,-0.190055,foto,0
+r0589558at_dalle2,r0589558at,dalle2,ia,principal,0,validacao,ref,B,0,65280,5.414708,5.173893,0.240815,ia,0
+r059ce7d0t_foto,r059ce7d0t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.687667,3.917927,-0.230260,foto,0
+r059ce7d0t_sdxl,r059ce7d0t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.416907,4.460055,-0.043149,foto,0
+r06691aa5t_foto,r06691aa5t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.547445,3.823952,-0.276507,foto,0
+r06691aa5t_sdxl,r06691aa5t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.448926,4.508308,-0.059382,foto,0
+r08079988t_foto,r08079988t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.610844,4.575044,0.035800,ia,0
+r08079988t_dalle2,r08079988t,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.297153,4.362238,-0.065085,foto,0
+r08307e1at_foto,r08307e1at,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.398287,3.711698,-0.313411,foto,0
+r08307e1at_sdxl,r08307e1at,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.168627,4.263419,-0.094791,foto,0
+r09445479t_foto,r09445479t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.978720,4.842292,0.136427,ia,0
+r09445479t_dalle2,r09445479t,dalle2,ia,principal,0,validacao,ref,B,0,65280,3.967526,4.120310,-0.152784,foto,0
+r097088c1t_foto,r097088c1t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.793129,4.013973,-0.220844,foto,0
+r097088c1t_sdxl,r097088c1t,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.371438,5.158215,0.213223,ia,0
+r097555c4t_foto,r097555c4t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.636461,3.881521,-0.245060,foto,0
+r097555c4t_sdxl,r097555c4t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.881107,4.789803,0.091304,ia,0
+r09a79474t_foto,r09a79474t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.394634,4.420151,-0.025517,foto,0
+r09a79474t_dalle2,r09a79474t,dalle2,ia,principal,0,validacao,ref,B,0,65280,6.506224,6.008959,0.497265,ia,0
+r09c8e042t_foto,r09c8e042t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.479414,4.483109,-0.003696,foto,0
+r09c8e042t_sdxl,r09c8e042t,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.329263,5.123910,0.205352,ia,0
+r09dc6407t_foto,r09dc6407t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.630469,3.879671,-0.249202,foto,0
+r09dc6407t_dalle2,r09dc6407t,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.654598,4.604934,0.049664,ia,0
+r09f764ect_foto,r09f764ect,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.741153,3.955250,-0.214097,foto,0
+r09f764ect_dalle2,r09f764ect,dalle2,ia,principal,0,validacao,ref,B,0,65280,5.966043,5.578467,0.387576,ia,0
+r0a72568ct_foto,r0a72568ct,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.549570,4.563490,-0.013920,foto,0
+r0a72568ct_sdxl,r0a72568ct,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.115524,4.972109,0.143415,ia,0
+r0a776764t_foto,r0a776764t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.815416,4.008027,-0.192611,foto,0
+r0a776764t_sdxl,r0a776764t,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.116317,4.977605,0.138711,ia,0
+r0adac68bt_foto,r0adac68bt,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.767966,3.974606,-0.206640,foto,0
+r0adac68bt_sdxl,r0adac68bt,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.800810,4.741234,0.059576,ia,0
+r0b755540t_foto,r0b755540t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.151188,4.254873,-0.103685,foto,0
+r0b755540t_dalle2,r0b755540t,dalle2,ia,principal,0,validacao,ref,B,0,65280,5.103397,4.987009,0.116388,ia,0
+r0d796d4ft_foto,r0d796d4ft,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.346034,3.675507,-0.329474,foto,0
+r0d796d4ft_sdxl,r0d796d4ft,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.358921,5.165982,0.192939,ia,0
+r0e965ba7t_foto,r0e965ba7t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.312498,4.362008,-0.049510,foto,0
+r0e965ba7t_dalle2,r0e965ba7t,dalle2,ia,principal,0,validacao,ref,B,0,65280,6.612886,6.081965,0.530921,ia,0
+r0ea0825ft_foto,r0ea0825ft,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.096927,3.497684,-0.400757,foto,0
+r0ea0825ft_sdxl,r0ea0825ft,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.590352,5.381033,0.209320,ia,0
+r0eba1984t_foto,r0eba1984t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.284832,3.629948,-0.345115,foto,0
+r0eba1984t_sdxl,r0eba1984t,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.290475,5.103759,0.186716,ia,0
+r0ebb5ca2t_foto,r0ebb5ca2t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.461419,3.756725,-0.295307,foto,0
+r0ebb5ca2t_sdxl,r0ebb5ca2t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.539797,4.552952,-0.013155,foto,0
+r0ed019a4t_foto,r0ed019a4t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.919278,4.085086,-0.165808,foto,0
+r0ed019a4t_sdxl,r0ed019a4t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.562875,4.622577,-0.059702,foto,0
+r0f22c43ct_foto,r0f22c43ct,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.168901,3.549282,-0.380381,foto,0
+r0f22c43ct_sdxl,r0f22c43ct,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.274617,5.075769,0.198848,ia,0
+r0fef53bft_foto,r0fef53bft,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.798469,4.717476,0.080993,ia,0
+r0fef53bft_dalle2,r0fef53bft,dalle2,ia,principal,0,validacao,ref,B,0,65280,7.519214,6.792003,0.727212,ia,0
+r107730b5t_foto,r107730b5t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,4.100072,4.211360,-0.111288,foto,0
+r107730b5t_sdxl,r107730b5t,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.284151,5.070888,0.213263,ia,0
+r10c5fc29t_foto,r10c5fc29t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.348550,3.676189,-0.327639,foto,0
+r10c5fc29t_sdxl,r10c5fc29t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.250587,4.335314,-0.084727,foto,0
+r11bf0779t_foto,r11bf0779t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.112045,3.508988,-0.396944,foto,0
+r11bf0779t_sdxl,r11bf0779t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.211645,4.302889,-0.091245,foto,0
+r11c4de0et_foto,r11c4de0et,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,4.883578,4.776558,0.107020,ia,0
+r11c4de0et_dalle2,r11c4de0et,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.661111,4.636531,0.024580,ia,0
+r1234de87t_foto,r1234de87t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.552166,3.821618,-0.269451,foto,0
+r1234de87t_sdxl,r1234de87t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.232029,4.322435,-0.090406,foto,0
+r12a97b08t_foto,r12a97b08t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.692335,3.921208,-0.228873,foto,0
+r12a97b08t_dalle2,r12a97b08t,dalle2,ia,principal,0,validacao,ref,B,0,65280,7.126325,6.470392,0.655932,ia,0
+r12cebbd2t_foto,r12cebbd2t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.184308,3.559963,-0.375655,foto,0
+r12cebbd2t_sdxl,r12cebbd2t,sdxl,ia,principal,0,validacao,ref,B,0,65280,3.759475,3.977095,-0.217620,foto,0
+r12d4cabat_foto,r12d4cabat,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,6.335174,5.854783,0.480390,ia,0
+r12d4cabat_dalle2,r12d4cabat,dalle2,ia,principal,0,validacao,ref,B,0,65280,7.505723,6.852595,0.653129,ia,0
+r132d538et_foto,r132d538et,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,5.317629,5.089535,0.228094,ia,0
+r132d538et_sdxl,r132d538et,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.965489,5.623225,0.342264,ia,0
+r1554cfadt_foto,r1554cfadt,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.015383,3.439313,-0.423930,foto,0
+r1554cfadt_sdxl,r1554cfadt,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.137415,4.247220,-0.109805,foto,0
+r159d3942t_foto,r159d3942t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.352703,4.396581,-0.043879,foto,0
+r159d3942t_dalle2,r159d3942t,dalle2,ia,principal,0,validacao,ref,B,0,65280,6.181612,5.733773,0.447839,ia,0
+r15dfc1b8t_foto,r15dfc1b8t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.451219,3.750695,-0.299476,foto,0
+r15dfc1b8t_dalle2,r15dfc1b8t,dalle2,ia,principal,0,validacao,ref,B,0,65280,3.997253,4.138264,-0.141011,foto,0
+r179ec4e8t_foto,r179ec4e8t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.419558,3.726693,-0.307134,foto,0
+r179ec4e8t_dalle2,r179ec4e8t,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.503252,4.500130,0.003122,ia,0
+r185929e9t_foto,r185929e9t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.773835,4.692390,0.081445,ia,0
+r185929e9t_dalle2,r185929e9t,dalle2,ia,principal,0,validacao,ref,B,0,65280,7.875842,7.090161,0.785682,ia,0
+r1904147dt_foto,r1904147dt,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.571338,3.835416,-0.264078,foto,0
+r1904147dt_dalle2,r1904147dt,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.223977,4.310640,-0.086663,foto,0
+r193b12aet_foto,r193b12aet,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.456522,4.466950,-0.010427,foto,0
+r193b12aet_sdxl,r193b12aet,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.741646,4.675453,0.066192,ia,0
+r195a5f44t_foto,r195a5f44t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.853048,4.034749,-0.181701,foto,0
+r195a5f44t_sdxl,r195a5f44t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.998083,4.877987,0.120096,ia,0
+r19fe3107t_foto,r19fe3107t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.849141,4.034310,-0.185169,foto,0
+r19fe3107t_sdxl,r19fe3107t,sdxl,ia,principal,0,validacao,ref,B,0,65280,3.398449,3.728735,-0.330286,foto,0
+r1a2d8b02t_foto,r1a2d8b02t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.207632,3.576521,-0.368889,foto,0
+r1a2d8b02t_dalle2,r1a2d8b02t,dalle2,ia,principal,0,validacao,ref,B,0,65280,6.094764,5.697125,0.397639,ia,0
+r1aa4db16t_foto,r1aa4db16t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,5.606974,5.306313,0.300661,ia,0
+r1aa4db16t_dalle2,r1aa4db16t,dalle2,ia,principal,0,validacao,ref,B,0,65280,7.677929,6.904098,0.773831,ia,0
+r1bc4e4act_foto,r1bc4e4act,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.001960,3.430928,-0.428968,foto,0
+r1bc4e4act_dalle2,r1bc4e4act,dalle2,ia,principal,0,validacao,ref,B,0,65280,5.168379,4.987894,0.180484,ia,0
+r1bf7ff83t_foto,r1bf7ff83t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.371016,3.692835,-0.321819,foto,0
+r1bf7ff83t_sdxl,r1bf7ff83t,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.555865,5.293382,0.262483,ia,0
+r1c5ec853t_foto,r1c5ec853t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.029432,4.166697,-0.137265,foto,0
+r1c5ec853t_dalle2,r1c5ec853t,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.360547,4.401137,-0.040590,foto,0
+r1c717a46t_foto,r1c717a46t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.203918,3.574036,-0.370117,foto,0
+r1c717a46t_dalle2,r1c717a46t,dalle2,ia,principal,0,validacao,ref,B,0,65280,5.480493,5.217483,0.263010,ia,0
+r1e698e5dt_foto,r1e698e5dt,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.313910,3.653643,-0.339734,foto,0
+r1e698e5dt_dalle2,r1e698e5dt,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.041960,4.189695,-0.147735,foto,0
+r1e9c8a5dt_foto,r1e9c8a5dt,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.229224,4.307963,-0.078739,foto,0
+r1e9c8a5dt_dalle2,r1e9c8a5dt,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.946792,4.822885,0.123907,ia,0
+r012d1dbet_foto_wa,r012d1dbet,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,5.471147,5.244737,0.226410,ia,0
+r012d1dbet_sdxl_wa,r012d1dbet,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.191823,4.299628,-0.107805,foto,0
+r01d0b83bt_foto_wa,r01d0b83bt,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,5.281027,5.100642,0.180385,ia,0
+r01d0b83bt_sdxl_wa,r01d0b83bt,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.803806,5.477800,0.326006,ia,0
+r0207a52ct_foto_wa,r0207a52ct,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,5.871961,5.537507,0.334454,ia,0
+r0207a52ct_dalle2_wa,r0207a52ct,dalle2,ia,principal,0,validacao,ref,B,0,65280,2.784164,3.267878,-0.483714,foto,0
+r02210c2at_foto_wa,r02210c2at,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,2.556790,3.094040,-0.537250,foto,0
+r02210c2at_sdxl_wa,r02210c2at,sdxl,ia,principal,0,validacao,ref,B,0,65280,3.902490,4.093075,-0.190585,foto,0
+r0287344at_foto_wa,r0287344at,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,5.821442,5.489069,0.332373,ia,0
+r0287344at_dalle2_wa,r0287344at,dalle2,ia,principal,0,validacao,ref,B,0,65280,5.453239,5.222499,0.230739,ia,0
+r02a21f6ct_foto_wa,r02a21f6ct,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.361649,4.407998,-0.046348,foto,0
+r02a21f6ct_dalle2_wa,r02a21f6ct,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.714069,4.665318,0.048751,ia,0
+r03995a8ct_foto_wa,r03995a8ct,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.893490,4.104243,-0.210753,foto,0
+r03995a8ct_dalle2_wa,r03995a8ct,dalle2,ia,principal,0,validacao,ref,B,0,65280,3.154548,3.528735,-0.374188,foto,0
+r050e1024t_foto_wa,r050e1024t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,4.511419,4.549816,-0.038397,foto,0
+r050e1024t_dalle2_wa,r050e1024t,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.117392,4.243542,-0.126150,foto,0
+r056c0ee6t_foto_wa,r056c0ee6t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.396478,3.710104,-0.313626,foto,0
+r056c0ee6t_dalle2_wa,r056c0ee6t,dalle2,ia,principal,0,validacao,ref,B,0,65280,6.193834,5.737977,0.455858,ia,0
+r05718fd6t_foto_wa,r05718fd6t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.434260,4.457109,-0.022850,foto,0
+r05718fd6t_sdxl_wa,r05718fd6t,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.190890,5.019280,0.171610,ia,0
+r0589558at_foto_wa,r0589558at,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.926005,4.105576,-0.179571,foto,0
+r0589558at_dalle2_wa,r0589558at,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.986708,4.866949,0.119759,ia,0
+r059ce7d0t_foto_wa,r059ce7d0t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.680102,3.916695,-0.236593,foto,0
+r059ce7d0t_sdxl_wa,r059ce7d0t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.138002,4.254130,-0.116128,foto,0
+r06691aa5t_foto_wa,r06691aa5t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.643889,3.916853,-0.272964,foto,0
+r06691aa5t_sdxl_wa,r06691aa5t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.390776,4.461396,-0.070620,foto,0
+r08079988t_foto_wa,r08079988t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.850008,4.033478,-0.183470,foto,0
+r08079988t_dalle2_wa,r08079988t,dalle2,ia,principal,0,validacao,ref,B,0,65280,3.762786,3.975324,-0.212538,foto,0
+r08307e1at_foto_wa,r08307e1at,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.846694,4.030329,-0.183635,foto,0
+r08307e1at_sdxl_wa,r08307e1at,sdxl,ia,principal,0,validacao,ref,B,0,65280,2.637202,3.153635,-0.516433,foto,0
+r09445479t_foto_wa,r09445479t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.894417,4.820665,0.073751,ia,0
+r09445479t_dalle2_wa,r09445479t,dalle2,ia,principal,0,validacao,ref,B,0,65280,2.960809,3.394627,-0.433818,foto,0
+r097088c1t_foto_wa,r097088c1t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,4.524601,4.552791,-0.028190,foto,0
+r097088c1t_sdxl_wa,r097088c1t,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.422024,5.191455,0.230570,ia,0
+r097555c4t_foto_wa,r097555c4t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.032127,4.164032,-0.131906,foto,0
+r097555c4t_sdxl_wa,r097555c4t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.623664,4.602086,0.021578,ia,0
+r09a79474t_foto_wa,r09a79474t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.078837,4.202171,-0.123335,foto,0
+r09a79474t_dalle2_wa,r09a79474t,dalle2,ia,principal,0,validacao,ref,B,0,65280,6.273031,5.840158,0.432873,ia,0
+r09c8e042t_foto_wa,r09c8e042t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,5.317406,5.098687,0.218718,ia,0
+r09c8e042t_sdxl_wa,r09c8e042t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.823203,4.761384,0.061819,ia,0
+r09dc6407t_foto_wa,r09dc6407t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,4.456067,4.477668,-0.021601,foto,0
+r09dc6407t_dalle2_wa,r09dc6407t,dalle2,ia,principal,0,validacao,ref,B,0,65280,3.725332,3.945628,-0.220295,foto,0
+r09f764ect_foto_wa,r09f764ect,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,5.423142,5.195302,0.227840,ia,0
+r09f764ect_dalle2_wa,r09f764ect,dalle2,ia,principal,0,validacao,ref,B,0,65280,5.628047,5.327349,0.300698,ia,0
+r0a72568ct_foto_wa,r0a72568ct,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.409270,4.469962,-0.060692,foto,0
+r0a72568ct_sdxl_wa,r0a72568ct,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.134006,4.985099,0.148907,ia,0
+r0a776764t_foto_wa,r0a776764t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,5.240601,5.030041,0.210560,ia,0
+r0a776764t_sdxl_wa,r0a776764t,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.046880,4.923954,0.122926,ia,0
+r0adac68bt_foto_wa,r0adac68bt,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.265160,4.333521,-0.068361,foto,0
+r0adac68bt_sdxl_wa,r0adac68bt,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.691995,4.660581,0.031414,ia,0
+r0b755540t_foto_wa,r0b755540t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,5.508785,5.268645,0.240140,ia,0
+r0b755540t_dalle2_wa,r0b755540t,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.712442,4.702826,0.009616,ia,0
+r0d796d4ft_foto_wa,r0d796d4ft,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,2.800732,3.276848,-0.476116,foto,0
+r0d796d4ft_sdxl_wa,r0d796d4ft,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.356302,5.161720,0.194582,ia,0
+r0e965ba7t_foto_wa,r0e965ba7t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.248856,4.319237,-0.070382,foto,0
+r0e965ba7t_dalle2_wa,r0e965ba7t,dalle2,ia,principal,0,validacao,ref,B,0,65280,6.457130,5.967115,0.490016,ia,0
+r0ea0825ft_foto_wa,r0ea0825ft,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.429282,3.737521,-0.308239,foto,0
+r0ea0825ft_sdxl_wa,r0ea0825ft,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.726527,5.479259,0.247268,ia,0
+r0eba1984t_foto_wa,r0eba1984t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.145762,4.249618,-0.103856,foto,0
+r0eba1984t_sdxl_wa,r0eba1984t,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.170675,5.017318,0.153358,ia,0
+r0ebb5ca2t_foto_wa,r0ebb5ca2t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.223773,4.308128,-0.084356,foto,0
+r0ebb5ca2t_sdxl_wa,r0ebb5ca2t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.493682,4.515447,-0.021766,foto,0
+r0ed019a4t_foto_wa,r0ed019a4t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.636363,4.615332,0.021031,ia,0
+r0ed019a4t_sdxl_wa,r0ed019a4t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.804044,4.792764,0.011280,ia,0
+r0f22c43ct_foto_wa,r0f22c43ct,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,2.607850,3.137065,-0.529215,foto,0
+r0f22c43ct_sdxl_wa,r0f22c43ct,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.976693,4.863422,0.113271,ia,0
+r0fef53bft_foto_wa,r0fef53bft,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,6.394491,5.903518,0.490972,ia,0
+r0fef53bft_dalle2_wa,r0fef53bft,dalle2,ia,principal,0,validacao,ref,B,0,65280,7.524633,6.795247,0.729386,ia,0
+r107730b5t_foto_wa,r107730b5t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,4.772957,4.702552,0.070405,ia,0
+r107730b5t_sdxl_wa,r107730b5t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.631826,4.603690,0.028135,ia,0
+r10c5fc29t_foto_wa,r10c5fc29t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,2.911185,3.362645,-0.451460,foto,0
+r10c5fc29t_sdxl_wa,r10c5fc29t,sdxl,ia,principal,0,validacao,ref,B,0,65280,3.317183,3.653495,-0.336313,foto,0
+r11bf0779t_foto_wa,r11bf0779t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,2.702595,3.204284,-0.501689,foto,0
+r11bf0779t_sdxl_wa,r11bf0779t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.018853,4.163551,-0.144698,foto,0
+r11c4de0et_foto_wa,r11c4de0et,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,4.232653,4.317089,-0.084436,foto,0
+r11c4de0et_dalle2_wa,r11c4de0et,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.071935,4.211962,-0.140027,foto,0
+r1234de87t_foto_wa,r1234de87t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.432780,4.464997,-0.032217,foto,0
+r1234de87t_sdxl_wa,r1234de87t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.041044,4.184963,-0.143919,foto,0
+r12a97b08t_foto_wa,r12a97b08t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.517029,3.786896,-0.269867,foto,0
+r12a97b08t_dalle2_wa,r12a97b08t,dalle2,ia,principal,0,validacao,ref,B,0,65280,6.975875,6.357353,0.618522,ia,0
+r12cebbd2t_foto_wa,r12cebbd2t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.067366,3.465642,-0.398276,foto,0
+r12cebbd2t_sdxl_wa,r12cebbd2t,sdxl,ia,principal,0,validacao,ref,B,0,65280,3.524721,3.804781,-0.280060,foto,0
+r12d4cabat_foto_wa,r12d4cabat,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,7.589734,6.841166,0.748568,ia,0
+r12d4cabat_dalle2_wa,r12d4cabat,dalle2,ia,principal,0,validacao,ref,B,0,65280,7.532566,6.877586,0.654981,ia,0
+r132d538et_foto_wa,r132d538et,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,6.871529,6.294020,0.577509,ia,0
+r132d538et_sdxl_wa,r132d538et,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.960685,5.618756,0.341929,ia,0
+r1554cfadt_foto_wa,r1554cfadt,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,2.992723,3.413933,-0.421210,foto,0
+r1554cfadt_sdxl_wa,r1554cfadt,sdxl,ia,principal,0,validacao,ref,B,0,65280,3.874332,4.052610,-0.178279,foto,0
+r159d3942t_foto_wa,r159d3942t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,5.161037,4.998258,0.162779,ia,0
+r159d3942t_dalle2_wa,r159d3942t,dalle2,ia,principal,0,validacao,ref,B,0,65280,5.851513,5.493224,0.358289,ia,0
+r15dfc1b8t_foto_wa,r15dfc1b8t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,2.861802,3.324832,-0.463030,foto,0
+r15dfc1b8t_dalle2_wa,r15dfc1b8t,dalle2,ia,principal,0,validacao,ref,B,0,65280,2.757404,3.246899,-0.489496,foto,0
+r179ec4e8t_foto_wa,r179ec4e8t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.272303,4.349136,-0.076833,foto,0
+r179ec4e8t_dalle2_wa,r179ec4e8t,dalle2,ia,principal,0,validacao,ref,B,0,65280,3.529488,3.807300,-0.277812,foto,0
+r185929e9t_foto_wa,r185929e9t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,6.181404,5.743938,0.437466,ia,0
+r185929e9t_dalle2_wa,r185929e9t,dalle2,ia,principal,0,validacao,ref,B,0,65280,8.064538,7.231990,0.832548,ia,0
+r1904147dt_foto_wa,r1904147dt,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,2.769826,3.254466,-0.484640,foto,0
+r1904147dt_dalle2_wa,r1904147dt,dalle2,ia,principal,0,validacao,ref,B,0,65280,3.279750,3.634319,-0.354569,foto,0
+r193b12aet_foto_wa,r193b12aet,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,6.455924,5.943356,0.512568,ia,0
+r193b12aet_sdxl_wa,r193b12aet,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.015173,4.151181,-0.136008,foto,0
+r195a5f44t_foto_wa,r195a5f44t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,4.788785,4.722134,0.066651,ia,0
+r195a5f44t_sdxl_wa,r195a5f44t,sdxl,ia,principal,0,validacao,ref,B,0,65280,4.785981,4.722542,0.063438,ia,0
+r19fe3107t_foto_wa,r19fe3107t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,5.579137,5.292998,0.286140,ia,0
+r19fe3107t_sdxl_wa,r19fe3107t,sdxl,ia,principal,0,validacao,ref,B,0,65280,3.232843,3.603469,-0.370626,foto,0
+r1a2d8b02t_foto_wa,r1a2d8b02t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.280973,3.626080,-0.345107,foto,0
+r1a2d8b02t_dalle2_wa,r1a2d8b02t,dalle2,ia,principal,0,validacao,ref,B,0,65280,5.839660,5.509728,0.329932,ia,0
+r1aa4db16t_foto_wa,r1aa4db16t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,7.559824,6.805844,0.753980,ia,0
+r1aa4db16t_dalle2_wa,r1aa4db16t,dalle2,ia,principal,0,validacao,ref,B,0,65280,7.694372,6.915481,0.778890,ia,0
+r1bc4e4act_foto_wa,r1bc4e4act,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,2.298748,2.909756,-0.611008,foto,0
+r1bc4e4act_dalle2_wa,r1bc4e4act,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.455663,4.479484,-0.023821,foto,0
+r1bf7ff83t_foto_wa,r1bf7ff83t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,3.035187,3.442697,-0.407510,foto,0
+r1bf7ff83t_sdxl_wa,r1bf7ff83t,sdxl,ia,principal,0,validacao,ref,B,0,65280,5.312443,5.111819,0.200624,ia,0
+r1c5ec853t_foto_wa,r1c5ec853t,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,6.354523,5.911001,0.443522,ia,0
+r1c5ec853t_dalle2_wa,r1c5ec853t,dalle2,ia,principal,0,validacao,ref,B,0,65280,3.609356,3.863186,-0.253830,foto,0
+r1c717a46t_foto_wa,r1c717a46t,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.799522,4.000351,-0.200829,foto,0
+r1c717a46t_dalle2_wa,r1c717a46t,dalle2,ia,principal,0,validacao,ref,B,0,65280,5.077118,4.927097,0.150022,ia,0
+r1e698e5dt_foto_wa,r1e698e5dt,Nikon D90,foto,principal,0,validacao,ref,B,0,65280,3.685586,3.925362,-0.239776,foto,0
+r1e698e5dt_dalle2_wa,r1e698e5dt,dalle2,ia,principal,0,validacao,ref,B,0,65280,3.389352,3.710917,-0.321565,foto,0
+r1e9c8a5dt_foto_wa,r1e9c8a5dt,Nikon D7000,foto,principal,0,validacao,ref,B,0,65280,5.616929,5.339188,0.277741,ia,0
+r1e9c8a5dt_dalle2_wa,r1e9c8a5dt,dalle2,ia,principal,0,validacao,ref,B,0,65280,4.679174,4.629193,0.049980,ia,0
+r012d1dbet_foto,r012d1dbet,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.294353,4.383335,-0.088981,foto,0
+r012d1dbet_sdxl,r012d1dbet,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.557236,4.414124,0.143112,ia,0
+r01d0b83bt_foto,r01d0b83bt,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.862512,4.011523,-0.149011,foto,0
+r01d0b83bt_sdxl,r01d0b83bt,sdxl,ia,principal,0,validacao,ref,C,1,65280,5.675820,5.416682,0.259138,ia,0
+r0207a52ct_foto,r0207a52ct,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,3.890357,4.040848,-0.150491,foto,0
+r0207a52ct_dalle2,r0207a52ct,dalle2,ia,principal,0,validacao,ref,C,1,65280,3.337416,3.436626,-0.099210,foto,0
+r02210c2at_foto,r02210c2at,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.341439,3.431015,-0.089576,foto,0
+r02210c2at_sdxl,r02210c2at,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.176413,4.142390,0.034023,ia,0
+r0287344at_foto,r0287344at,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.928989,4.089920,-0.160931,foto,0
+r0287344at_dalle2,r0287344at,dalle2,ia,principal,0,validacao,ref,C,1,65280,5.278239,5.191547,0.086693,ia,0
+r02a21f6ct_foto,r02a21f6ct,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.442827,3.565055,-0.122229,foto,0
+r02a21f6ct_dalle2,r02a21f6ct,dalle2,ia,principal,0,validacao,ref,C,1,65280,5.109435,4.968502,0.140933,ia,0
+r03995a8ct_foto,r03995a8ct,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,2.923442,3.089820,-0.166379,foto,0
+r03995a8ct_dalle2,r03995a8ct,dalle2,ia,principal,0,validacao,ref,C,1,65280,3.721106,3.745848,-0.024742,foto,0
+r050e1024t_foto,r050e1024t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,2.656757,2.797277,-0.140519,foto,0
+r050e1024t_dalle2,r050e1024t,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.333462,4.324836,0.008625,ia,0
+r056c0ee6t_foto,r056c0ee6t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,2.869438,3.041131,-0.171693,foto,0
+r056c0ee6t_dalle2,r056c0ee6t,dalle2,ia,principal,0,validacao,ref,C,1,65280,6.393620,5.959496,0.434124,ia,0
+r05718fd6t_foto,r05718fd6t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.374825,3.514476,-0.139651,foto,0
+r05718fd6t_sdxl,r05718fd6t,sdxl,ia,principal,0,validacao,ref,C,1,65280,5.024926,4.907003,0.117923,ia,0
+r0589558at_foto,r0589558at,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.627792,3.747762,-0.119969,foto,0
+r0589558at_dalle2,r0589558at,dalle2,ia,principal,0,validacao,ref,C,1,65280,5.291072,5.112667,0.178405,ia,0
+r059ce7d0t_foto,r059ce7d0t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.588747,3.704812,-0.116064,foto,0
+r059ce7d0t_sdxl,r059ce7d0t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.259370,4.221710,0.037660,ia,0
+r06691aa5t_foto,r06691aa5t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.197659,3.359070,-0.161410,foto,0
+r06691aa5t_sdxl,r06691aa5t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.050302,4.060180,-0.009878,foto,0
+r08079988t_foto,r08079988t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.729693,4.592157,0.137536,ia,0
+r08079988t_dalle2,r08079988t,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.181461,4.187937,-0.006476,foto,0
+r08307e1at_foto,r08307e1at,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.232914,3.393064,-0.160150,foto,0
+r08307e1at_sdxl,r08307e1at,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.187746,4.085683,0.102063,ia,0
+r09445479t_foto,r09445479t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,5.022900,4.878938,0.143962,ia,0
+r09445479t_dalle2,r09445479t,dalle2,ia,principal,0,validacao,ref,C,1,65280,3.989660,3.960080,0.029580,ia,0
+r097088c1t_foto,r097088c1t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,3.342652,3.490469,-0.147817,foto,0
+r097088c1t_sdxl,r097088c1t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.991428,4.962389,0.029039,ia,0
+r097555c4t_foto,r097555c4t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.499738,3.635248,-0.135510,foto,0
+r097555c4t_sdxl,r097555c4t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.776582,4.663661,0.112921,ia,0
+r09a79474t_foto,r09a79474t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.515886,4.420488,0.095398,ia,0
+r09a79474t_dalle2,r09a79474t,dalle2,ia,principal,0,validacao,ref,C,1,65280,6.118106,5.789595,0.328511,ia,0
+r09c8e042t_foto,r09c8e042t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.205105,4.326472,-0.121366,foto,0
+r09c8e042t_sdxl,r09c8e042t,sdxl,ia,principal,0,validacao,ref,C,1,65280,5.210138,5.014413,0.195725,ia,0
+r09dc6407t_foto,r09dc6407t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,3.268530,3.473276,-0.204746,foto,0
+r09dc6407t_dalle2,r09dc6407t,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.753869,4.585921,0.167948,ia,0
+r09f764ect_foto,r09f764ect,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.656512,3.783540,-0.127027,foto,0
+r09f764ect_dalle2,r09f764ect,dalle2,ia,principal,0,validacao,ref,C,1,65280,5.772918,5.464408,0.308510,ia,0
+r0a72568ct_foto,r0a72568ct,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.217058,4.265771,-0.048713,foto,0
+r0a72568ct_sdxl,r0a72568ct,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.703008,4.734308,-0.031300,foto,0
+r0a776764t_foto,r0a776764t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.646791,3.802870,-0.156079,foto,0
+r0a776764t_sdxl,r0a776764t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.953061,4.828611,0.124451,ia,0
+r0adac68bt_foto,r0adac68bt,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.784057,3.844764,-0.060706,foto,0
+r0adac68bt_sdxl,r0adac68bt,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.434067,4.480076,-0.046009,foto,0
+r0b755540t_foto,r0b755540t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.920883,4.042402,-0.121519,foto,0
+r0b755540t_dalle2,r0b755540t,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.804929,4.732416,0.072514,ia,0
+r0d796d4ft_foto,r0d796d4ft,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,3.289637,3.392260,-0.102623,foto,0
+r0d796d4ft_sdxl,r0d796d4ft,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.882451,4.891134,-0.008684,foto,0
+r0e965ba7t_foto,r0e965ba7t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.397103,4.344995,0.052108,ia,0
+r0e965ba7t_dalle2,r0e965ba7t,dalle2,ia,principal,0,validacao,ref,C,1,65280,6.144265,5.885153,0.259112,ia,0
+r0ea0825ft_foto,r0ea0825ft,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,2.823470,3.003533,-0.180063,foto,0
+r0ea0825ft_sdxl,r0ea0825ft,sdxl,ia,principal,0,validacao,ref,C,1,65280,5.160931,5.044071,0.116860,ia,0
+r0eba1984t_foto,r0eba1984t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.044341,3.235383,-0.191042,foto,0
+r0eba1984t_sdxl,r0eba1984t,sdxl,ia,principal,0,validacao,ref,C,1,65280,5.029480,4.938640,0.090840,ia,0
+r0ebb5ca2t_foto,r0ebb5ca2t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.383935,3.506488,-0.122553,foto,0
+r0ebb5ca2t_sdxl,r0ebb5ca2t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.324163,4.312076,0.012088,ia,0
+r0ed019a4t_foto,r0ed019a4t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.408463,3.642036,-0.233574,foto,0
+r0ed019a4t_sdxl,r0ed019a4t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.054626,4.132394,-0.077768,foto,0
+r0f22c43ct_foto,r0f22c43ct,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.072686,3.203713,-0.131027,foto,0
+r0f22c43ct_sdxl,r0f22c43ct,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.965704,4.902586,0.063118,ia,0
+r0fef53bft_foto,r0fef53bft,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.607309,4.646996,-0.039686,foto,0
+r0fef53bft_dalle2,r0fef53bft,dalle2,ia,principal,0,validacao,ref,C,1,65280,6.871495,6.483606,0.387889,ia,0
+r107730b5t_foto,r107730b5t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,3.929216,4.030407,-0.101191,foto,0
+r107730b5t_sdxl,r107730b5t,sdxl,ia,principal,0,validacao,ref,C,1,65280,5.289399,4.983121,0.306278,ia,0
+r10c5fc29t_foto,r10c5fc29t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.282522,3.378905,-0.096383,foto,0
+r10c5fc29t_sdxl,r10c5fc29t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.132510,4.048511,0.083999,ia,0
+r11bf0779t_foto,r11bf0779t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.004809,3.136891,-0.132082,foto,0
+r11bf0779t_sdxl,r11bf0779t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.069469,4.091938,-0.022468,foto,0
+r11c4de0et_foto,r11c4de0et,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,4.888853,4.768182,0.120671,ia,0
+r11c4de0et_dalle2,r11c4de0et,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.540371,4.480923,0.059448,ia,0
+r1234de87t_foto,r1234de87t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.491698,3.603980,-0.112282,foto,0
+r1234de87t_sdxl,r1234de87t,sdxl,ia,principal,0,validacao,ref,C,1,65280,3.985036,4.082482,-0.097447,foto,0
+r12a97b08t_foto,r12a97b08t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.680809,3.746101,-0.065292,foto,0
+r12a97b08t_dalle2,r12a97b08t,dalle2,ia,principal,0,validacao,ref,C,1,65280,6.645134,6.263758,0.381376,ia,0
+r12cebbd2t_foto,r12cebbd2t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.095914,3.219320,-0.123406,foto,0
+r12cebbd2t_sdxl,r12cebbd2t,sdxl,ia,principal,0,validacao,ref,C,1,65280,3.463568,3.597947,-0.134379,foto,0
+r12d4cabat_foto,r12d4cabat,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,5.940491,5.808155,0.132336,ia,0
+r12d4cabat_dalle2,r12d4cabat,dalle2,ia,principal,0,validacao,ref,C,1,65280,6.628665,6.337643,0.291023,ia,0
+r132d538et_foto,r132d538et,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.632727,4.815306,-0.182579,foto,0
+r132d538et_sdxl,r132d538et,sdxl,ia,principal,0,validacao,ref,C,1,65280,5.696613,5.483697,0.212916,ia,0
+r1554cfadt_foto,r1554cfadt,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,2.834896,2.996107,-0.161211,foto,0
+r1554cfadt_sdxl,r1554cfadt,sdxl,ia,principal,0,validacao,ref,C,1,65280,3.978749,4.003953,-0.025203,foto,0
+r159d3942t_foto,r159d3942t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.080080,4.214128,-0.134048,foto,0
+r159d3942t_dalle2,r159d3942t,dalle2,ia,principal,0,validacao,ref,C,1,65280,6.012785,5.676726,0.336059,ia,0
+r15dfc1b8t_foto,r15dfc1b8t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,3.416195,3.509180,-0.092985,foto,0
+r15dfc1b8t_dalle2,r15dfc1b8t,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.063044,4.005006,0.058038,ia,0
+r179ec4e8t_foto,r179ec4e8t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.300076,3.447554,-0.147477,foto,0
+r179ec4e8t_dalle2,r179ec4e8t,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.556896,4.431981,0.124915,ia,0
+r185929e9t_foto,r185929e9t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.427190,4.549315,-0.122126,foto,0
+r185929e9t_dalle2,r185929e9t,dalle2,ia,principal,0,validacao,ref,C,1,65280,7.148312,6.727575,0.420737,ia,0
+r1904147dt_foto,r1904147dt,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.587837,3.639727,-0.051890,foto,0
+r1904147dt_dalle2,r1904147dt,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.251433,4.182881,0.068552,ia,0
+r193b12aet_foto,r193b12aet,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.163255,4.316681,-0.153426,foto,0
+r193b12aet_sdxl,r193b12aet,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.755411,4.573719,0.181692,ia,0
+r195a5f44t_foto,r195a5f44t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.481448,3.690459,-0.209011,foto,0
+r195a5f44t_sdxl,r195a5f44t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.924235,4.792795,0.131440,ia,0
+r19fe3107t_foto,r19fe3107t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.595408,3.763303,-0.167896,foto,0
+r19fe3107t_sdxl,r19fe3107t,sdxl,ia,principal,0,validacao,ref,C,1,65280,3.127634,3.287683,-0.160048,foto,0
+r1a2d8b02t_foto,r1a2d8b02t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,3.070957,3.235612,-0.164655,foto,0
+r1a2d8b02t_dalle2,r1a2d8b02t,dalle2,ia,principal,0,validacao,ref,C,1,65280,5.778015,5.491779,0.286237,ia,0
+r1aa4db16t_foto,r1aa4db16t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.912135,5.059055,-0.146920,foto,0
+r1aa4db16t_dalle2,r1aa4db16t,dalle2,ia,principal,0,validacao,ref,C,1,65280,7.030121,6.619090,0.411031,ia,0
+r1bc4e4act_foto,r1bc4e4act,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,2.852742,2.996654,-0.143912,foto,0
+r1bc4e4act_dalle2,r1bc4e4act,dalle2,ia,principal,0,validacao,ref,C,1,65280,5.043240,4.900482,0.142758,ia,0
+r1bf7ff83t_foto,r1bf7ff83t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.333026,3.427924,-0.094898,foto,0
+r1bf7ff83t_sdxl,r1bf7ff83t,sdxl,ia,principal,0,validacao,ref,C,1,65280,5.266794,4.993346,0.273448,ia,0
+r1c5ec853t_foto,r1c5ec853t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.842037,3.955205,-0.113168,foto,0
+r1c5ec853t_dalle2,r1c5ec853t,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.326988,4.279025,0.047963,ia,0
+r1c717a46t_foto,r1c717a46t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,2.990535,3.173773,-0.183238,foto,0
+r1c717a46t_dalle2,r1c717a46t,dalle2,ia,principal,0,validacao,ref,C,1,65280,5.349890,5.160399,0.189492,ia,0
+r1e698e5dt_foto,r1e698e5dt,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,3.201792,3.315825,-0.114033,foto,0
+r1e698e5dt_dalle2,r1e698e5dt,dalle2,ia,principal,0,validacao,ref,C,1,65280,3.873375,3.888470,-0.015094,foto,0
+r1e9c8a5dt_foto,r1e9c8a5dt,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.076689,4.147557,-0.070868,foto,0
+r1e9c8a5dt_dalle2,r1e9c8a5dt,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.487749,4.592511,-0.104762,foto,0
+r012d1dbet_foto_wa,r012d1dbet,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,5.053402,4.948776,0.104625,ia,0
+r012d1dbet_sdxl_wa,r012d1dbet,sdxl,ia,principal,0,validacao,ref,C,1,65280,3.797259,3.760051,0.037208,ia,0
+r01d0b83bt_foto_wa,r01d0b83bt,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.824018,4.801876,0.022143,ia,0
+r01d0b83bt_sdxl_wa,r01d0b83bt,sdxl,ia,principal,0,validacao,ref,C,1,65280,5.480266,5.288376,0.191890,ia,0
+r0207a52ct_foto_wa,r0207a52ct,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,5.421774,5.277247,0.144528,ia,0
+r0207a52ct_dalle2_wa,r0207a52ct,dalle2,ia,principal,0,validacao,ref,C,1,65280,2.350682,2.522549,-0.171867,foto,0
+r02210c2at_foto_wa,r02210c2at,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,1.956071,2.121222,-0.165152,foto,0
+r02210c2at_sdxl_wa,r02210c2at,sdxl,ia,principal,0,validacao,ref,C,1,65280,3.391365,3.427176,-0.035810,foto,0
+r0287344at_foto_wa,r0287344at,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,5.350391,5.262135,0.088256,ia,0
+r0287344at_dalle2_wa,r0287344at,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.831114,4.849534,-0.018420,foto,0
+r02a21f6ct_foto_wa,r02a21f6ct,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.063716,4.133448,-0.069732,foto,0
+r02a21f6ct_dalle2_wa,r02a21f6ct,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.335798,4.389542,-0.053744,foto,0
+r03995a8ct_foto_wa,r03995a8ct,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.374764,3.470866,-0.096102,foto,0
+r03995a8ct_dalle2_wa,r03995a8ct,dalle2,ia,principal,0,validacao,ref,C,1,65280,2.499126,2.625703,-0.126577,foto,0
+r050e1024t_foto_wa,r050e1024t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,3.901461,3.870404,0.031057,ia,0
+r050e1024t_dalle2_wa,r050e1024t,dalle2,ia,principal,0,validacao,ref,C,1,65280,3.706074,3.779021,-0.072946,foto,0
+r056c0ee6t_foto_wa,r056c0ee6t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,2.986218,3.155188,-0.168970,foto,0
+r056c0ee6t_dalle2_wa,r056c0ee6t,dalle2,ia,principal,0,validacao,ref,C,1,65280,5.965661,5.661100,0.304561,ia,0
+r05718fd6t_foto_wa,r05718fd6t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.170991,4.211945,-0.040954,foto,0
+r05718fd6t_sdxl_wa,r05718fd6t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.898388,4.832766,0.065622,ia,0
+r0589558at_foto_wa,r0589558at,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.522293,3.629819,-0.107526,foto,0
+r0589558at_dalle2_wa,r0589558at,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.660287,4.652398,0.007890,ia,0
+r059ce7d0t_foto_wa,r059ce7d0t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.381639,3.489627,-0.107989,foto,0
+r059ce7d0t_sdxl_wa,r059ce7d0t,sdxl,ia,principal,0,validacao,ref,C,1,65280,3.746668,3.795054,-0.048386,foto,0
+r06691aa5t_foto_wa,r06691aa5t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,2.971070,3.066546,-0.095476,foto,0
+r06691aa5t_sdxl_wa,r06691aa5t,sdxl,ia,principal,0,validacao,ref,C,1,65280,3.855149,3.862504,-0.007355,foto,0
+r08079988t_foto_wa,r08079988t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.581382,3.714599,-0.133216,foto,0
+r08079988t_dalle2_wa,r08079988t,dalle2,ia,principal,0,validacao,ref,C,1,65280,3.342077,3.468943,-0.126867,foto,0
+r08307e1at_foto_wa,r08307e1at,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.613846,3.718259,-0.104414,foto,0
+r08307e1at_sdxl_wa,r08307e1at,sdxl,ia,principal,0,validacao,ref,C,1,65280,2.187499,2.323941,-0.136441,foto,0
+r09445479t_foto_wa,r09445479t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.519440,4.511434,0.008006,ia,0
+r09445479t_dalle2_wa,r09445479t,dalle2,ia,principal,0,validacao,ref,C,1,65280,2.611899,2.758645,-0.146746,foto,0
+r097088c1t_foto_wa,r097088c1t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,4.077257,4.041772,0.035485,ia,0
+r097088c1t_sdxl_wa,r097088c1t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.889554,4.893053,-0.003499,foto,0
+r097555c4t_foto_wa,r097555c4t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.778858,3.839048,-0.060190,foto,0
+r097555c4t_sdxl_wa,r097555c4t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.335024,4.305216,0.029807,ia,0
+r09a79474t_foto_wa,r09a79474t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.815662,3.905389,-0.089727,foto,0
+r09a79474t_dalle2_wa,r09a79474t,dalle2,ia,principal,0,validacao,ref,C,1,65280,5.789586,5.528115,0.261471,ia,0
+r09c8e042t_foto_wa,r09c8e042t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,5.030298,4.945335,0.084962,ia,0
+r09c8e042t_sdxl_wa,r09c8e042t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.464118,4.438968,0.025150,ia,0
+r09dc6407t_foto_wa,r09dc6407t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,4.003758,4.086200,-0.082442,foto,0
+r09dc6407t_dalle2_wa,r09dc6407t,dalle2,ia,principal,0,validacao,ref,C,1,65280,3.534436,3.652655,-0.118219,foto,0
+r09f764ect_foto_wa,r09f764ect,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,5.093546,4.999985,0.093561,ia,0
+r09f764ect_dalle2_wa,r09f764ect,dalle2,ia,principal,0,validacao,ref,C,1,65280,5.299392,5.082435,0.216957,ia,0
+r0a72568ct_foto_wa,r0a72568ct,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.654169,3.618846,0.035323,ia,0
+r0a72568ct_sdxl_wa,r0a72568ct,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.538526,4.612799,-0.074273,foto,0
+r0a776764t_foto_wa,r0a776764t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,5.003859,4.952897,0.050962,ia,0
+r0a776764t_sdxl_wa,r0a776764t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.703968,4.649502,0.054466,ia,0
+r0adac68bt_foto_wa,r0adac68bt,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.957399,4.069734,-0.112335,foto,0
+r0adac68bt_sdxl_wa,r0adac68bt,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.097583,4.206512,-0.108929,foto,0
+r0b755540t_foto_wa,r0b755540t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.993224,4.972247,0.020977,ia,0
+r0b755540t_dalle2_wa,r0b755540t,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.151989,4.161368,-0.009379,foto,0
+r0d796d4ft_foto_wa,r0d796d4ft,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,2.389488,2.558196,-0.168708,foto,0
+r0d796d4ft_sdxl_wa,r0d796d4ft,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.712355,4.754781,-0.042426,foto,0
+r0e965ba7t_foto_wa,r0e965ba7t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.845142,4.001040,-0.155899,foto,0
+r0e965ba7t_dalle2_wa,r0e965ba7t,dalle2,ia,principal,0,validacao,ref,C,1,65280,5.876583,5.699319,0.177264,ia,0
+r0ea0825ft_foto_wa,r0ea0825ft,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,3.081585,3.236877,-0.155292,foto,0
+r0ea0825ft_sdxl_wa,r0ea0825ft,sdxl,ia,principal,0,validacao,ref,C,1,65280,5.168823,5.040434,0.128388,ia,0
+r0eba1984t_foto_wa,r0eba1984t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.836771,3.949593,-0.112822,foto,0
+r0eba1984t_sdxl_wa,r0eba1984t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.782239,4.743395,0.038844,ia,0
+r0ebb5ca2t_foto_wa,r0ebb5ca2t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.771795,3.928484,-0.156689,foto,0
+r0ebb5ca2t_sdxl_wa,r0ebb5ca2t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.148642,4.147051,0.001590,ia,0
+r0ed019a4t_foto_wa,r0ed019a4t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.954003,4.102170,-0.148167,foto,0
+r0ed019a4t_sdxl_wa,r0ed019a4t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.178610,4.201141,-0.022531,foto,0
+r0f22c43ct_foto_wa,r0f22c43ct,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,2.137186,2.313267,-0.176081,foto,0
+r0f22c43ct_sdxl_wa,r0f22c43ct,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.487603,4.555304,-0.067701,foto,0
+r0fef53bft_foto_wa,r0fef53bft,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,5.957537,5.733708,0.223829,ia,0
+r0fef53bft_dalle2_wa,r0fef53bft,dalle2,ia,principal,0,validacao,ref,C,1,65280,6.826186,6.453650,0.372537,ia,0
+r107730b5t_foto_wa,r107730b5t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,4.536565,4.430016,0.106549,ia,0
+r107730b5t_sdxl_wa,r107730b5t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.438925,4.350118,0.088806,ia,0
+r10c5fc29t_foto_wa,r10c5fc29t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,2.447838,2.652628,-0.204790,foto,0
+r10c5fc29t_sdxl_wa,r10c5fc29t,sdxl,ia,principal,0,validacao,ref,C,1,65280,2.834045,2.885638,-0.051593,foto,0
+r11bf0779t_foto_wa,r11bf0779t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,2.229747,2.388457,-0.158710,foto,0
+r11bf0779t_sdxl_wa,r11bf0779t,sdxl,ia,principal,0,validacao,ref,C,1,65280,3.695806,3.781059,-0.085252,foto,0
+r11c4de0et_foto_wa,r11c4de0et,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,3.957848,3.996093,-0.038246,foto,0
+r11c4de0et_dalle2_wa,r11c4de0et,dalle2,ia,principal,0,validacao,ref,C,1,65280,3.686203,3.743625,-0.057422,foto,0
+r1234de87t_foto_wa,r1234de87t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.948519,4.074687,-0.126168,foto,0
+r1234de87t_sdxl_wa,r1234de87t,sdxl,ia,principal,0,validacao,ref,C,1,65280,3.567602,3.713132,-0.145529,foto,0
+r12a97b08t_foto_wa,r12a97b08t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,2.993951,3.114771,-0.120820,foto,0
+r12a97b08t_dalle2_wa,r12a97b08t,dalle2,ia,principal,0,validacao,ref,C,1,65280,6.456228,6.137180,0.319048,ia,0
+r12cebbd2t_foto_wa,r12cebbd2t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,2.605618,2.759595,-0.153977,foto,0
+r12cebbd2t_sdxl_wa,r12cebbd2t,sdxl,ia,principal,0,validacao,ref,C,1,65280,3.047864,3.221411,-0.173547,foto,0
+r12d4cabat_foto_wa,r12d4cabat,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,6.829625,6.479835,0.349790,ia,0
+r12d4cabat_dalle2_wa,r12d4cabat,dalle2,ia,principal,0,validacao,ref,C,1,65280,6.518238,6.214706,0.303531,ia,0
+r132d538et_foto_wa,r132d538et,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,6.117591,5.872267,0.245323,ia,0
+r132d538et_sdxl_wa,r132d538et,sdxl,ia,principal,0,validacao,ref,C,1,65280,5.565967,5.388362,0.177605,ia,0
+r1554cfadt_foto_wa,r1554cfadt,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,2.548394,2.701937,-0.153542,foto,0
+r1554cfadt_sdxl_wa,r1554cfadt,sdxl,ia,principal,0,validacao,ref,C,1,65280,3.496152,3.585965,-0.089812,foto,0
+r159d3942t_foto_wa,r159d3942t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.766636,4.706046,0.060589,ia,0
+r159d3942t_dalle2_wa,r159d3942t,dalle2,ia,principal,0,validacao,ref,C,1,65280,5.574973,5.381611,0.193362,ia,0
+r15dfc1b8t_foto_wa,r15dfc1b8t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,2.468057,2.650351,-0.182294,foto,0
+r15dfc1b8t_dalle2_wa,r15dfc1b8t,dalle2,ia,principal,0,validacao,ref,C,1,65280,2.395129,2.560917,-0.165788,foto,0
+r179ec4e8t_foto_wa,r179ec4e8t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,3.960458,4.007724,-0.047266,foto,0
+r179ec4e8t_dalle2_wa,r179ec4e8t,dalle2,ia,principal,0,validacao,ref,C,1,65280,3.280003,3.411460,-0.131457,foto,0
+r185929e9t_foto_wa,r185929e9t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,5.196981,5.315465,-0.118484,foto,0
+r185929e9t_dalle2_wa,r185929e9t,dalle2,ia,principal,0,validacao,ref,C,1,65280,7.244500,6.816370,0.428131,ia,0
+r1904147dt_foto_wa,r1904147dt,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,2.354784,2.520831,-0.166047,foto,0
+r1904147dt_dalle2_wa,r1904147dt,dalle2,ia,principal,0,validacao,ref,C,1,65280,2.960337,3.081218,-0.120881,foto,0
+r193b12aet_foto_wa,r193b12aet,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,6.004129,5.794702,0.209427,ia,0
+r193b12aet_sdxl_wa,r193b12aet,sdxl,ia,principal,0,validacao,ref,C,1,65280,3.825547,3.860100,-0.034552,foto,0
+r195a5f44t_foto_wa,r195a5f44t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,4.285391,4.308249,-0.022859,foto,0
+r195a5f44t_sdxl_wa,r195a5f44t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.479687,4.465571,0.014117,ia,0
+r19fe3107t_foto_wa,r19fe3107t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,5.182207,5.124502,0.057705,ia,0
+r19fe3107t_sdxl_wa,r19fe3107t,sdxl,ia,principal,0,validacao,ref,C,1,65280,2.714914,2.869182,-0.154268,foto,0
+r1a2d8b02t_foto_wa,r1a2d8b02t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,2.988653,3.146258,-0.157604,foto,0
+r1a2d8b02t_dalle2_wa,r1a2d8b02t,dalle2,ia,principal,0,validacao,ref,C,1,65280,5.414984,5.195168,0.219816,ia,0
+r1aa4db16t_foto_wa,r1aa4db16t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,6.750399,6.469285,0.281114,ia,0
+r1aa4db16t_dalle2_wa,r1aa4db16t,dalle2,ia,principal,0,validacao,ref,C,1,65280,6.995792,6.607003,0.388789,ia,0
+r1bc4e4act_foto_wa,r1bc4e4act,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,1.682174,1.861727,-0.179553,foto,0
+r1bc4e4act_dalle2_wa,r1bc4e4act,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.057471,4.156865,-0.099395,foto,0
+r1bf7ff83t_foto_wa,r1bf7ff83t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,2.540790,2.678487,-0.137697,foto,0
+r1bf7ff83t_sdxl_wa,r1bf7ff83t,sdxl,ia,principal,0,validacao,ref,C,1,65280,4.849435,4.637539,0.211896,ia,0
+r1c5ec853t_foto_wa,r1c5ec853t,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,5.691726,5.591209,0.100517,ia,0
+r1c5ec853t_dalle2_wa,r1c5ec853t,dalle2,ia,principal,0,validacao,ref,C,1,65280,3.207285,3.368813,-0.161528,foto,0
+r1c717a46t_foto_wa,r1c717a46t,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,3.496649,3.624081,-0.127432,foto,0
+r1c717a46t_dalle2_wa,r1c717a46t,dalle2,ia,principal,0,validacao,ref,C,1,65280,4.758421,4.743243,0.015177,ia,0
+r1e698e5dt_foto_wa,r1e698e5dt,Nikon D90,foto,principal,0,validacao,ref,C,1,65280,3.265817,3.329556,-0.063740,foto,0
+r1e698e5dt_dalle2_wa,r1e698e5dt,dalle2,ia,principal,0,validacao,ref,C,1,65280,2.813006,2.927761,-0.114754,foto,0
+r1e9c8a5dt_foto_wa,r1e9c8a5dt,Nikon D7000,foto,principal,0,validacao,ref,C,1,65280,5.198721,5.125744,0.072976,ia,0
+r1e9c8a5dt_dalle2_wa,r1e9c8a5dt,dalle2,ia,principal,0,validacao,ref,C,1,65280,3.852979,4.115321,-0.262342,foto,0
+r012d1dbet_foto,r012d1dbet,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.197708,4.336437,-0.138730,foto,0
+r012d1dbet_sdxl,r012d1dbet,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.506032,4.344315,0.161717,ia,0
+r01d0b83bt_foto,r01d0b83bt,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.870386,4.003891,-0.133505,foto,0
+r01d0b83bt_sdxl,r01d0b83bt,sdxl,ia,principal,0,validacao,ref,C,2,65280,5.657604,5.441497,0.216106,ia,0
+r0207a52ct_foto,r0207a52ct,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.843086,4.007461,-0.164374,foto,0
+r0207a52ct_dalle2,r0207a52ct,dalle2,ia,principal,0,validacao,ref,C,2,65280,3.321159,3.349352,-0.028193,foto,0
+r02210c2at_foto,r02210c2at,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.270589,3.309012,-0.038422,foto,0
+r02210c2at_sdxl,r02210c2at,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.091893,4.027685,0.064208,ia,0
+r0287344at_foto,r0287344at,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.879093,4.053480,-0.174388,foto,0
+r0287344at_dalle2,r0287344at,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.249972,5.185861,0.064111,ia,0
+r02a21f6ct_foto,r02a21f6ct,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.420408,3.505205,-0.084797,foto,0
+r02a21f6ct_dalle2,r02a21f6ct,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.083946,4.949560,0.134386,ia,0
+r03995a8ct_foto,r03995a8ct,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,2.901658,2.991197,-0.089539,foto,0
+r03995a8ct_dalle2,r03995a8ct,dalle2,ia,principal,0,validacao,ref,C,2,65280,3.681033,3.648385,0.032648,ia,0
+r050e1024t_foto,r050e1024t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,2.446910,2.532976,-0.086067,foto,0
+r050e1024t_dalle2,r050e1024t,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.302782,4.275949,0.026833,ia,0
+r056c0ee6t_foto,r056c0ee6t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,2.832634,2.928873,-0.096239,foto,0
+r056c0ee6t_dalle2,r056c0ee6t,dalle2,ia,principal,0,validacao,ref,C,2,65280,6.257846,5.881316,0.376530,ia,0
+r05718fd6t_foto,r05718fd6t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.322576,3.429945,-0.107368,foto,0
+r05718fd6t_sdxl,r05718fd6t,sdxl,ia,principal,0,validacao,ref,C,2,65280,5.022421,4.926014,0.096407,ia,0
+r0589558at_foto,r0589558at,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.574032,3.668326,-0.094294,foto,0
+r0589558at_dalle2,r0589558at,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.257332,5.096333,0.160999,ia,0
+r059ce7d0t_foto,r059ce7d0t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.557783,3.644137,-0.086354,foto,0
+r059ce7d0t_sdxl,r059ce7d0t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.244866,4.183689,0.061177,ia,0
+r06691aa5t_foto,r06691aa5t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.149148,3.254667,-0.105519,foto,0
+r06691aa5t_sdxl,r06691aa5t,sdxl,ia,principal,0,validacao,ref,C,2,65280,3.981637,3.955223,0.026414,ia,0
+r08079988t_foto,r08079988t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.662423,4.533755,0.128668,ia,0
+r08079988t_dalle2,r08079988t,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.152223,4.128599,0.023624,ia,0
+r08307e1at_foto,r08307e1at,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.201375,3.316632,-0.115257,foto,0
+r08307e1at_sdxl,r08307e1at,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.156677,4.005637,0.151040,ia,0
+r09445479t_foto,r09445479t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.967945,4.848673,0.119272,ia,0
+r09445479t_dalle2,r09445479t,dalle2,ia,principal,0,validacao,ref,C,2,65280,3.938068,3.861649,0.076419,ia,0
+r097088c1t_foto,r097088c1t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.301701,3.402064,-0.100364,foto,0
+r097088c1t_sdxl,r097088c1t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.967767,4.965650,0.002117,ia,0
+r097555c4t_foto,r097555c4t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.447347,3.561359,-0.114012,foto,0
+r097555c4t_sdxl,r097555c4t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.748664,4.637127,0.111537,ia,0
+r09a79474t_foto,r09a79474t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.446751,4.352199,0.094552,ia,0
+r09a79474t_dalle2,r09a79474t,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.963219,5.709692,0.253527,ia,0
+r09c8e042t_foto,r09c8e042t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.115062,4.278719,-0.163658,foto,0
+r09c8e042t_sdxl,r09c8e042t,sdxl,ia,principal,0,validacao,ref,C,2,65280,5.155229,4.970193,0.185036,ia,0
+r09dc6407t_foto,r09dc6407t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.248771,3.408131,-0.159361,foto,0
+r09dc6407t_dalle2,r09dc6407t,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.715351,4.530606,0.184745,ia,0
+r09f764ect_foto,r09f764ect,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.600710,3.720203,-0.119492,foto,0
+r09f764ect_dalle2,r09f764ect,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.659114,5.394987,0.264127,ia,0
+r0a72568ct_foto,r0a72568ct,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.146819,4.225535,-0.078716,foto,0
+r0a72568ct_sdxl,r0a72568ct,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.679490,4.714710,-0.035221,foto,0
+r0a776764t_foto,r0a776764t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.621861,3.764945,-0.143085,foto,0
+r0a776764t_sdxl,r0a776764t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.940379,4.822030,0.118348,ia,0
+r0adac68bt_foto,r0adac68bt,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.760413,3.796974,-0.036561,foto,0
+r0adac68bt_sdxl,r0adac68bt,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.423146,4.454210,-0.031064,foto,0
+r0b755540t_foto,r0b755540t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.888200,4.010002,-0.121801,foto,0
+r0b755540t_dalle2,r0b755540t,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.770195,4.690743,0.079452,ia,0
+r0d796d4ft_foto,r0d796d4ft,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.222354,3.272988,-0.050634,foto,0
+r0d796d4ft_sdxl,r0d796d4ft,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.918135,4.918513,-0.000378,foto,0
+r0e965ba7t_foto,r0e965ba7t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.392262,4.333480,0.058782,ia,0
+r0e965ba7t_dalle2,r0e965ba7t,dalle2,ia,principal,0,validacao,ref,C,2,65280,6.039229,5.850944,0.188285,ia,0
+r0ea0825ft_foto,r0ea0825ft,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,2.787510,2.894383,-0.106873,foto,0
+r0ea0825ft_sdxl,r0ea0825ft,sdxl,ia,principal,0,validacao,ref,C,2,65280,5.164372,5.035177,0.129194,ia,0
+r0eba1984t_foto,r0eba1984t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.007840,3.149622,-0.141782,foto,0
+r0eba1984t_sdxl,r0eba1984t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.958669,4.894758,0.063912,ia,0
+r0ebb5ca2t_foto,r0ebb5ca2t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.354792,3.430213,-0.075421,foto,0
+r0ebb5ca2t_sdxl,r0ebb5ca2t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.311580,4.282321,0.029259,ia,0
+r0ed019a4t_foto,r0ed019a4t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.389192,3.575497,-0.186305,foto,0
+r0ed019a4t_sdxl,r0ed019a4t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.085756,4.116825,-0.031069,foto,0
+r0f22c43ct_foto,r0f22c43ct,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.015439,3.083929,-0.068489,foto,0
+r0f22c43ct_sdxl,r0f22c43ct,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.932725,4.877313,0.055412,ia,0
+r0fef53bft_foto,r0fef53bft,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.513687,4.611521,-0.097835,foto,0
+r0fef53bft_dalle2,r0fef53bft,dalle2,ia,principal,0,validacao,ref,C,2,65280,6.697929,6.415243,0.282686,ia,0
+r107730b5t_foto,r107730b5t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.858843,3.989673,-0.130830,foto,0
+r107730b5t_sdxl,r107730b5t,sdxl,ia,principal,0,validacao,ref,C,2,65280,5.297000,4.990883,0.306117,ia,0
+r10c5fc29t_foto,r10c5fc29t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.227549,3.271796,-0.044247,foto,0
+r10c5fc29t_sdxl,r10c5fc29t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.066888,3.947723,0.119165,ia,0
+r11bf0779t_foto,r11bf0779t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,2.930466,2.996253,-0.065787,foto,0
+r11bf0779t_sdxl,r11bf0779t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.013897,4.015768,-0.001871,foto,0
+r11c4de0et_foto,r11c4de0et,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,4.806913,4.713112,0.093801,ia,0
+r11c4de0et_dalle2,r11c4de0et,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.501737,4.429330,0.072407,ia,0
+r1234de87t_foto,r1234de87t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.479518,3.551652,-0.072134,foto,0
+r1234de87t_sdxl,r1234de87t,sdxl,ia,principal,0,validacao,ref,C,2,65280,3.988387,4.060680,-0.072293,foto,0
+r12a97b08t_foto,r12a97b08t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.628868,3.663708,-0.034839,foto,0
+r12a97b08t_dalle2,r12a97b08t,dalle2,ia,principal,0,validacao,ref,C,2,65280,6.515107,6.224188,0.290919,ia,0
+r12cebbd2t_foto,r12cebbd2t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.024920,3.088865,-0.063945,foto,0
+r12cebbd2t_sdxl,r12cebbd2t,sdxl,ia,principal,0,validacao,ref,C,2,65280,3.437104,3.508960,-0.071856,foto,0
+r12d4cabat_foto,r12d4cabat,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,5.751626,5.768501,-0.016875,foto,0
+r12d4cabat_dalle2,r12d4cabat,dalle2,ia,principal,0,validacao,ref,C,2,65280,6.519447,6.249915,0.269532,ia,0
+r132d538et_foto,r132d538et,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.570564,4.821631,-0.251067,foto,0
+r132d538et_sdxl,r132d538et,sdxl,ia,principal,0,validacao,ref,C,2,65280,5.640474,5.454907,0.185567,ia,0
+r1554cfadt_foto,r1554cfadt,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,2.775166,2.863140,-0.087974,foto,0
+r1554cfadt_sdxl,r1554cfadt,sdxl,ia,principal,0,validacao,ref,C,2,65280,3.930263,3.931176,-0.000913,foto,0
+r159d3942t_foto,r159d3942t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.006788,4.177579,-0.170791,foto,0
+r159d3942t_dalle2,r159d3942t,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.920657,5.627978,0.292679,ia,0
+r15dfc1b8t_foto,r15dfc1b8t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.368799,3.417036,-0.048237,foto,0
+r15dfc1b8t_dalle2,r15dfc1b8t,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.015302,3.909693,0.105609,ia,0
+r179ec4e8t_foto,r179ec4e8t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.262003,3.376164,-0.114161,foto,0
+r179ec4e8t_dalle2,r179ec4e8t,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.508983,4.362543,0.146440,ia,0
+r185929e9t_foto,r185929e9t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.435524,4.574377,-0.138853,foto,0
+r185929e9t_dalle2,r185929e9t,dalle2,ia,principal,0,validacao,ref,C,2,65280,7.013808,6.667043,0.346765,ia,0
+r1904147dt_foto,r1904147dt,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.523888,3.533354,-0.009466,foto,0
+r1904147dt_dalle2,r1904147dt,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.207137,4.101922,0.105215,ia,0
+r193b12aet_foto,r193b12aet,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.096929,4.292692,-0.195763,foto,0
+r193b12aet_sdxl,r193b12aet,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.714065,4.512556,0.201509,ia,0
+r195a5f44t_foto,r195a5f44t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.464679,3.644974,-0.180294,foto,0
+r195a5f44t_sdxl,r195a5f44t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.921318,4.797669,0.123649,ia,0
+r19fe3107t_foto,r19fe3107t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.578186,3.729050,-0.150863,foto,0
+r19fe3107t_sdxl,r19fe3107t,sdxl,ia,principal,0,validacao,ref,C,2,65280,3.093084,3.177156,-0.084071,foto,0
+r1a2d8b02t_foto,r1a2d8b02t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.026909,3.139025,-0.112116,foto,0
+r1a2d8b02t_dalle2,r1a2d8b02t,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.651768,5.417838,0.233930,ia,0
+r1aa4db16t_foto,r1aa4db16t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.816309,5.048620,-0.232311,foto,0
+r1aa4db16t_dalle2,r1aa4db16t,dalle2,ia,principal,0,validacao,ref,C,2,65280,6.845770,6.559438,0.286332,ia,0
+r1bc4e4act_foto,r1bc4e4act,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,2.765423,2.836243,-0.070820,foto,0
+r1bc4e4act_dalle2,r1bc4e4act,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.018221,4.874572,0.143649,ia,0
+r1bf7ff83t_foto,r1bf7ff83t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.264473,3.309124,-0.044651,foto,0
+r1bf7ff83t_sdxl,r1bf7ff83t,sdxl,ia,principal,0,validacao,ref,C,2,65280,5.177596,4.919782,0.257813,ia,0
+r1c5ec853t_foto,r1c5ec853t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.842725,3.935405,-0.092680,foto,0
+r1c5ec853t_dalle2,r1c5ec853t,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.309992,4.234041,0.075951,ia,0
+r1c717a46t_foto,r1c717a46t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,2.953098,3.075487,-0.122389,foto,0
+r1c717a46t_dalle2,r1c717a46t,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.294367,5.132092,0.162275,ia,0
+r1e698e5dt_foto,r1e698e5dt,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.144606,3.204863,-0.060257,foto,0
+r1e698e5dt_dalle2,r1e698e5dt,dalle2,ia,principal,0,validacao,ref,C,2,65280,3.841887,3.803461,0.038427,ia,0
+r1e9c8a5dt_foto,r1e9c8a5dt,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.032548,4.107908,-0.075360,foto,0
+r1e9c8a5dt_dalle2,r1e9c8a5dt,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.519456,4.596321,-0.076866,foto,0
+r012d1dbet_foto_wa,r012d1dbet,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.899236,4.834205,0.065031,ia,0
+r012d1dbet_sdxl_wa,r012d1dbet,sdxl,ia,principal,0,validacao,ref,C,2,65280,3.645059,3.577778,0.067281,ia,0
+r01d0b83bt_foto_wa,r01d0b83bt,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.662092,4.685449,-0.023357,foto,0
+r01d0b83bt_sdxl_wa,r01d0b83bt,sdxl,ia,principal,0,validacao,ref,C,2,65280,5.369951,5.235665,0.134286,ia,0
+r0207a52ct_foto_wa,r0207a52ct,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,5.241699,5.178118,0.063581,ia,0
+r0207a52ct_dalle2_wa,r0207a52ct,dalle2,ia,principal,0,validacao,ref,C,2,65280,2.264510,2.304750,-0.040240,foto,0
+r02210c2at_foto_wa,r02210c2at,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,1.735217,1.781767,-0.046550,foto,0
+r02210c2at_sdxl_wa,r02210c2at,sdxl,ia,principal,0,validacao,ref,C,2,65280,3.215941,3.195835,0.020107,ia,0
+r0287344at_foto_wa,r0287344at,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,5.224148,5.189244,0.034904,ia,0
+r0287344at_dalle2_wa,r0287344at,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.719397,4.770304,-0.050907,foto,0
+r02a21f6ct_foto_wa,r02a21f6ct,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.955573,4.024105,-0.068532,foto,0
+r02a21f6ct_dalle2_wa,r02a21f6ct,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.218891,4.281321,-0.062430,foto,0
+r03995a8ct_foto_wa,r03995a8ct,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.269657,3.292260,-0.022603,foto,0
+r03995a8ct_dalle2_wa,r03995a8ct,dalle2,ia,principal,0,validacao,ref,C,2,65280,2.246974,2.293628,-0.046654,foto,0
+r050e1024t_foto_wa,r050e1024t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.673747,3.619827,0.053921,ia,0
+r050e1024t_dalle2_wa,r050e1024t,dalle2,ia,principal,0,validacao,ref,C,2,65280,3.610650,3.645994,-0.035344,foto,0
+r056c0ee6t_foto_wa,r056c0ee6t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,2.879024,2.969675,-0.090651,foto,0
+r056c0ee6t_dalle2_wa,r056c0ee6t,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.719664,5.508623,0.211041,ia,0
+r05718fd6t_foto_wa,r05718fd6t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.045499,4.091782,-0.046282,foto,0
+r05718fd6t_sdxl_wa,r05718fd6t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.787009,4.761570,0.025439,ia,0
+r0589558at_foto_wa,r0589558at,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.421586,3.482523,-0.060937,foto,0
+r0589558at_dalle2_wa,r0589558at,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.549683,4.565704,-0.016021,foto,0
+r059ce7d0t_foto_wa,r059ce7d0t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.237799,3.302302,-0.064503,foto,0
+r059ce7d0t_sdxl_wa,r059ce7d0t,sdxl,ia,principal,0,validacao,ref,C,2,65280,3.633468,3.648590,-0.015123,foto,0
+r06691aa5t_foto_wa,r06691aa5t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,2.803707,2.800613,0.003094,ia,0
+r06691aa5t_sdxl_wa,r06691aa5t,sdxl,ia,principal,0,validacao,ref,C,2,65280,3.719633,3.673784,0.045849,ia,0
+r08079988t_foto_wa,r08079988t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.449544,3.556801,-0.107257,foto,0
+r08079988t_dalle2_wa,r08079988t,dalle2,ia,principal,0,validacao,ref,C,2,65280,3.216103,3.285924,-0.069821,foto,0
+r08307e1at_foto_wa,r08307e1at,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.473193,3.551218,-0.078026,foto,0
+r08307e1at_sdxl_wa,r08307e1at,sdxl,ia,principal,0,validacao,ref,C,2,65280,2.053265,2.067632,-0.014366,foto,0
+r09445479t_foto_wa,r09445479t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.375046,4.371008,0.004038,ia,0
+r09445479t_dalle2_wa,r09445479t,dalle2,ia,principal,0,validacao,ref,C,2,65280,2.461339,2.516999,-0.055661,foto,0
+r097088c1t_foto_wa,r097088c1t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.936980,3.879387,0.057593,ia,0
+r097088c1t_sdxl_wa,r097088c1t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.790291,4.831431,-0.041140,foto,0
+r097555c4t_foto_wa,r097555c4t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.681559,3.706991,-0.025433,foto,0
+r097555c4t_sdxl_wa,r097555c4t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.234023,4.205421,0.028603,ia,0
+r09a79474t_foto_wa,r09a79474t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.697418,3.765717,-0.068299,foto,0
+r09a79474t_dalle2_wa,r09a79474t,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.572523,5.396097,0.176425,ia,0
+r09c8e042t_foto_wa,r09c8e042t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.828158,4.804713,0.023445,ia,0
+r09c8e042t_sdxl_wa,r09c8e042t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.341089,4.318069,0.023020,ia,0
+r09dc6407t_foto_wa,r09dc6407t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.860725,3.943805,-0.083080,foto,0
+r09dc6407t_dalle2_wa,r09dc6407t,dalle2,ia,principal,0,validacao,ref,C,2,65280,3.420070,3.494128,-0.074058,foto,0
+r09f764ect_foto_wa,r09f764ect,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.893263,4.851025,0.042238,ia,0
+r09f764ect_dalle2_wa,r09f764ect,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.059372,4.903991,0.155381,ia,0
+r0a72568ct_foto_wa,r0a72568ct,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.366927,3.303977,0.062950,ia,0
+r0a72568ct_sdxl_wa,r0a72568ct,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.461872,4.536114,-0.074241,foto,0
+r0a776764t_foto_wa,r0a776764t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.771106,4.798085,-0.026980,foto,0
+r0a776764t_sdxl_wa,r0a776764t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.600140,4.558147,0.041993,ia,0
+r0adac68bt_foto_wa,r0adac68bt,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.839871,3.944044,-0.104173,foto,0
+r0adac68bt_sdxl_wa,r0adac68bt,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.019853,4.102488,-0.082635,foto,0
+r0b755540t_foto_wa,r0b755540t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.905216,4.908829,-0.003613,foto,0
+r0b755540t_dalle2_wa,r0b755540t,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.029618,4.019669,0.009949,ia,0
+r0d796d4ft_foto_wa,r0d796d4ft,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,2.263892,2.325880,-0.061988,foto,0
+r0d796d4ft_sdxl_wa,r0d796d4ft,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.666791,4.704546,-0.037755,foto,0
+r0e965ba7t_foto_wa,r0e965ba7t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.720069,3.868814,-0.148745,foto,0
+r0e965ba7t_dalle2_wa,r0e965ba7t,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.702959,5.610489,0.092470,ia,0
+r0ea0825ft_foto_wa,r0ea0825ft,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,2.991593,3.072676,-0.081083,foto,0
+r0ea0825ft_sdxl_wa,r0ea0825ft,sdxl,ia,principal,0,validacao,ref,C,2,65280,5.099805,4.969742,0.130063,ia,0
+r0eba1984t_foto_wa,r0eba1984t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.752418,3.838968,-0.086550,foto,0
+r0eba1984t_sdxl_wa,r0eba1984t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.661173,4.645738,0.015435,ia,0
+r0ebb5ca2t_foto_wa,r0ebb5ca2t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.660204,3.805613,-0.145409,foto,0
+r0ebb5ca2t_sdxl_wa,r0ebb5ca2t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.064004,4.047145,0.016859,ia,0
+r0ed019a4t_foto_wa,r0ed019a4t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.851310,3.985271,-0.133961,foto,0
+r0ed019a4t_sdxl_wa,r0ed019a4t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.138976,4.114283,0.024693,ia,0
+r0f22c43ct_foto_wa,r0f22c43ct,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,1.978626,2.036478,-0.057852,foto,0
+r0f22c43ct_sdxl_wa,r0f22c43ct,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.359979,4.438567,-0.078588,foto,0
+r0fef53bft_foto_wa,r0fef53bft,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,5.719094,5.609506,0.109587,ia,0
+r0fef53bft_dalle2_wa,r0fef53bft,dalle2,ia,principal,0,validacao,ref,C,2,65280,6.614593,6.353271,0.261322,ia,0
+r107730b5t_foto_wa,r107730b5t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,4.418898,4.310506,0.108392,ia,0
+r107730b5t_sdxl_wa,r107730b5t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.371094,4.268910,0.102184,ia,0
+r10c5fc29t_foto_wa,r10c5fc29t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,2.338750,2.422045,-0.083295,foto,0
+r10c5fc29t_sdxl_wa,r10c5fc29t,sdxl,ia,principal,0,validacao,ref,C,2,65280,2.639892,2.619134,0.020758,ia,0
+r11bf0779t_foto_wa,r11bf0779t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,2.061255,2.108263,-0.047008,foto,0
+r11bf0779t_sdxl_wa,r11bf0779t,sdxl,ia,principal,0,validacao,ref,C,2,65280,3.568467,3.616885,-0.048418,foto,0
+r11c4de0et_foto_wa,r11c4de0et,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.827794,3.850379,-0.022585,foto,0
+r11c4de0et_dalle2_wa,r11c4de0et,dalle2,ia,principal,0,validacao,ref,C,2,65280,3.570014,3.596519,-0.026506,foto,0
+r1234de87t_foto_wa,r1234de87t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.851962,3.963128,-0.111166,foto,0
+r1234de87t_sdxl_wa,r1234de87t,sdxl,ia,principal,0,validacao,ref,C,2,65280,3.501269,3.595540,-0.094271,foto,0
+r12a97b08t_foto_wa,r12a97b08t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,2.766671,2.841669,-0.074998,foto,0
+r12a97b08t_dalle2_wa,r12a97b08t,dalle2,ia,principal,0,validacao,ref,C,2,65280,6.263275,6.050404,0.212871,ia,0
+r12cebbd2t_foto_wa,r12cebbd2t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,2.436414,2.511834,-0.075420,foto,0
+r12cebbd2t_sdxl_wa,r12cebbd2t,sdxl,ia,principal,0,validacao,ref,C,2,65280,2.946135,3.029946,-0.083811,foto,0
+r12d4cabat_foto_wa,r12d4cabat,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,6.580744,6.370518,0.210225,ia,0
+r12d4cabat_dalle2_wa,r12d4cabat,dalle2,ia,principal,0,validacao,ref,C,2,65280,6.358726,6.076180,0.282546,ia,0
+r132d538et_foto_wa,r132d538et,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,5.869547,5.737614,0.131932,ia,0
+r132d538et_sdxl_wa,r132d538et,sdxl,ia,principal,0,validacao,ref,C,2,65280,5.447440,5.304503,0.142937,ia,0
+r1554cfadt_foto_wa,r1554cfadt,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,2.386994,2.450117,-0.063122,foto,0
+r1554cfadt_sdxl_wa,r1554cfadt,sdxl,ia,principal,0,validacao,ref,C,2,65280,3.352062,3.407143,-0.055081,foto,0
+r159d3942t_foto_wa,r159d3942t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.561958,4.545862,0.016096,ia,0
+r159d3942t_dalle2_wa,r159d3942t,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.386375,5.258239,0.128136,ia,0
+r15dfc1b8t_foto_wa,r15dfc1b8t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,2.363293,2.433908,-0.070616,foto,0
+r15dfc1b8t_dalle2_wa,r15dfc1b8t,dalle2,ia,principal,0,validacao,ref,C,2,65280,2.260939,2.321856,-0.060917,foto,0
+r179ec4e8t_foto_wa,r179ec4e8t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,3.857000,3.887169,-0.030169,foto,0
+r179ec4e8t_dalle2_wa,r179ec4e8t,dalle2,ia,principal,0,validacao,ref,C,2,65280,3.157418,3.233858,-0.076440,foto,0
+r185929e9t_foto_wa,r185929e9t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,5.087116,5.276144,-0.189028,foto,0
+r185929e9t_dalle2_wa,r185929e9t,dalle2,ia,principal,0,validacao,ref,C,2,65280,7.065455,6.725817,0.339637,ia,0
+r1904147dt_foto_wa,r1904147dt,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,2.204809,2.264287,-0.059477,foto,0
+r1904147dt_dalle2_wa,r1904147dt,dalle2,ia,principal,0,validacao,ref,C,2,65280,2.846894,2.889133,-0.042240,foto,0
+r193b12aet_foto_wa,r193b12aet,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,5.734977,5.653998,0.080979,ia,0
+r193b12aet_sdxl_wa,r193b12aet,sdxl,ia,principal,0,validacao,ref,C,2,65280,3.659056,3.667795,-0.008738,foto,0
+r195a5f44t_foto_wa,r195a5f44t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.091027,4.138324,-0.047297,foto,0
+r195a5f44t_sdxl_wa,r195a5f44t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.388480,4.386535,0.001945,ia,0
+r19fe3107t_foto_wa,r19fe3107t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,4.959326,4.983448,-0.024122,foto,0
+r19fe3107t_sdxl_wa,r19fe3107t,sdxl,ia,principal,0,validacao,ref,C,2,65280,2.576539,2.623802,-0.047263,foto,0
+r1a2d8b02t_foto_wa,r1a2d8b02t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,2.877645,2.962227,-0.084582,foto,0
+r1a2d8b02t_dalle2_wa,r1a2d8b02t,dalle2,ia,principal,0,validacao,ref,C,2,65280,5.213214,5.045692,0.167523,ia,0
+r1aa4db16t_foto_wa,r1aa4db16t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,6.473994,6.334417,0.139577,ia,0
+r1aa4db16t_dalle2_wa,r1aa4db16t,dalle2,ia,principal,0,validacao,ref,C,2,65280,6.782517,6.516058,0.266459,ia,0
+r1bc4e4act_foto_wa,r1bc4e4act,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,1.468270,1.505202,-0.036932,foto,0
+r1bc4e4act_dalle2_wa,r1bc4e4act,dalle2,ia,principal,0,validacao,ref,C,2,65280,3.942178,4.034161,-0.091983,foto,0
+r1bf7ff83t_foto_wa,r1bf7ff83t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,2.360309,2.409236,-0.048927,foto,0
+r1bf7ff83t_sdxl_wa,r1bf7ff83t,sdxl,ia,principal,0,validacao,ref,C,2,65280,4.648730,4.459487,0.189244,ia,0
+r1c5ec853t_foto_wa,r1c5ec853t,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,5.552865,5.524106,0.028759,ia,0
+r1c5ec853t_dalle2_wa,r1c5ec853t,dalle2,ia,principal,0,validacao,ref,C,2,65280,3.103190,3.203647,-0.100458,foto,0
+r1c717a46t_foto_wa,r1c717a46t,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.380275,3.471646,-0.091371,foto,0
+r1c717a46t_dalle2_wa,r1c717a46t,dalle2,ia,principal,0,validacao,ref,C,2,65280,4.584760,4.610354,-0.025594,foto,0
+r1e698e5dt_foto_wa,r1e698e5dt,Nikon D90,foto,principal,0,validacao,ref,C,2,65280,3.135863,3.150878,-0.015015,foto,0
+r1e698e5dt_dalle2_wa,r1e698e5dt,dalle2,ia,principal,0,validacao,ref,C,2,65280,2.616111,2.655374,-0.039264,foto,0
+r1e9c8a5dt_foto_wa,r1e9c8a5dt,Nikon D7000,foto,principal,0,validacao,ref,C,2,65280,5.077593,5.048644,0.028949,ia,0
+r1e9c8a5dt_dalle2_wa,r1e9c8a5dt,dalle2,ia,principal,0,validacao,ref,C,2,65280,3.818344,4.039084,-0.220740,foto,0
+r012d1dbet_foto,r012d1dbet,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.581149,4.558563,0.022587,ia,0
+r012d1dbet_sdxl,r012d1dbet,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.708966,4.678608,0.030359,ia,0
+r01d0b83bt_foto,r01d0b83bt,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.161641,4.261480,-0.099839,foto,0
+r01d0b83bt_sdxl,r01d0b83bt,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.869703,5.528313,0.341390,ia,0
+r0207a52ct_foto,r0207a52ct,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,4.283016,4.352081,-0.069065,foto,0
+r0207a52ct_dalle2,r0207a52ct,dalle2,ia,principal,0,validacao,ref,C0,0,65280,3.451791,3.756279,-0.304487,foto,0
+r02210c2at_foto,r02210c2at,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.377146,3.697608,-0.320462,foto,0
+r02210c2at_sdxl,r02210c2at,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.404132,4.462198,-0.058065,foto,0
+r0287344at_foto,r0287344at,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.284128,4.347871,-0.063743,foto,0
+r0287344at_dalle2,r0287344at,dalle2,ia,principal,0,validacao,ref,C0,0,65280,5.699285,5.400860,0.298426,ia,0
+r02a21f6ct_foto,r02a21f6ct,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.524993,3.802797,-0.277804,foto,0
+r02a21f6ct_dalle2,r02a21f6ct,dalle2,ia,principal,0,validacao,ref,C0,0,65280,5.247473,5.048077,0.199396,ia,0
+r03995a8ct_foto,r03995a8ct,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.189510,3.569805,-0.380295,foto,0
+r03995a8ct_dalle2,r03995a8ct,dalle2,ia,principal,0,validacao,ref,C0,0,65280,3.887272,4.070662,-0.183390,foto,0
+r050e1024t_foto,r050e1024t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.237949,3.594067,-0.356118,foto,0
+r050e1024t_dalle2,r050e1024t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.500243,4.521642,-0.021400,foto,0
+r056c0ee6t_foto,r056c0ee6t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.065313,3.475366,-0.410053,foto,0
+r056c0ee6t_dalle2,r056c0ee6t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,6.624945,6.057636,0.567309,ia,0
+r05718fd6t_foto,r05718fd6t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.518162,3.797525,-0.279363,foto,0
+r05718fd6t_sdxl,r05718fd6t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.171101,5.009325,0.161776,ia,0
+r0589558at_foto,r0589558at,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.837553,4.027608,-0.190056,foto,0
+r0589558at_dalle2,r0589558at,dalle2,ia,principal,0,validacao,ref,C0,0,65280,5.414717,5.173891,0.240826,ia,0
+r059ce7d0t_foto,r059ce7d0t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.687658,3.917920,-0.230261,foto,0
+r059ce7d0t_sdxl,r059ce7d0t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.416913,4.460052,-0.043140,foto,0
+r06691aa5t_foto,r06691aa5t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.547439,3.823945,-0.276506,foto,0
+r06691aa5t_sdxl,r06691aa5t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.448956,4.508312,-0.059356,foto,0
+r08079988t_foto,r08079988t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.610837,4.575037,0.035800,ia,0
+r08079988t_dalle2,r08079988t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.297150,4.362232,-0.065082,foto,0
+r08307e1at_foto,r08307e1at,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.398278,3.711690,-0.313412,foto,0
+r08307e1at_sdxl,r08307e1at,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.168620,4.263411,-0.094791,foto,0
+r09445479t_foto,r09445479t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.978715,4.842286,0.136428,ia,0
+r09445479t_dalle2,r09445479t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,3.967518,4.120302,-0.152784,foto,0
+r097088c1t_foto,r097088c1t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.793138,4.013971,-0.220833,foto,0
+r097088c1t_sdxl,r097088c1t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.371464,5.158218,0.213245,ia,0
+r097555c4t_foto,r097555c4t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.636452,3.881513,-0.245061,foto,0
+r097555c4t_sdxl,r097555c4t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.881108,4.789799,0.091309,ia,0
+r09a79474t_foto,r09a79474t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.394626,4.420144,-0.025518,foto,0
+r09a79474t_dalle2,r09a79474t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,6.506256,6.008965,0.497291,ia,0
+r09c8e042t_foto,r09c8e042t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.479407,4.483102,-0.003696,foto,0
+r09c8e042t_sdxl,r09c8e042t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.329283,5.123912,0.205371,ia,0
+r09dc6407t_foto,r09dc6407t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.630461,3.879663,-0.249202,foto,0
+r09dc6407t_dalle2,r09dc6407t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.654591,4.604927,0.049663,ia,0
+r09f764ect_foto,r09f764ect,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.741144,3.955242,-0.214098,foto,0
+r09f764ect_dalle2,r09f764ect,dalle2,ia,principal,0,validacao,ref,C0,0,65280,5.966050,5.578466,0.387584,ia,0
+r0a72568ct_foto,r0a72568ct,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.549573,4.563486,-0.013913,foto,0
+r0a72568ct_sdxl,r0a72568ct,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.115549,4.972111,0.143438,ia,0
+r0a776764t_foto,r0a776764t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.815407,4.008019,-0.192612,foto,0
+r0a776764t_sdxl,r0a776764t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.116360,4.977613,0.138747,ia,0
+r0adac68bt_foto,r0adac68bt,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.767957,3.974598,-0.206641,foto,0
+r0adac68bt_sdxl,r0adac68bt,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.800837,4.741237,0.059600,ia,0
+r0b755540t_foto,r0b755540t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.151182,4.254867,-0.103684,foto,0
+r0b755540t_dalle2,r0b755540t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,5.103488,4.987028,0.116460,ia,0
+r0d796d4ft_foto,r0d796d4ft,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.346024,3.675499,-0.329475,foto,0
+r0d796d4ft_sdxl,r0d796d4ft,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.359457,5.166168,0.193289,ia,0
+r0e965ba7t_foto,r0e965ba7t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.312491,4.362001,-0.049511,foto,0
+r0e965ba7t_dalle2,r0e965ba7t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,6.612934,6.081975,0.530959,ia,0
+r0ea0825ft_foto,r0ea0825ft,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.096918,3.497676,-0.400758,foto,0
+r0ea0825ft_sdxl,r0ea0825ft,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.590891,5.381152,0.209740,ia,0
+r0eba1984t_foto,r0eba1984t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.284823,3.629939,-0.345116,foto,0
+r0eba1984t_sdxl,r0eba1984t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.290515,5.103766,0.186750,ia,0
+r0ebb5ca2t_foto,r0ebb5ca2t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.461410,3.756717,-0.295308,foto,0
+r0ebb5ca2t_sdxl,r0ebb5ca2t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.539807,4.552951,-0.013143,foto,0
+r0ed019a4t_foto,r0ed019a4t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.919270,4.085078,-0.165808,foto,0
+r0ed019a4t_sdxl,r0ed019a4t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.563139,4.622640,-0.059502,foto,0
+r0f22c43ct_foto,r0f22c43ct,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.168891,3.549273,-0.380382,foto,0
+r0f22c43ct_sdxl,r0f22c43ct,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.274626,5.075767,0.198859,ia,0
+r0fef53bft_foto,r0fef53bft,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.798465,4.717470,0.080995,ia,0
+r0fef53bft_dalle2,r0fef53bft,dalle2,ia,principal,0,validacao,ref,C0,0,65280,7.519330,6.792032,0.727298,ia,0
+r107730b5t_foto,r107730b5t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,4.100064,4.211352,-0.111288,foto,0
+r107730b5t_sdxl,r107730b5t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.284152,5.070884,0.213268,ia,0
+r10c5fc29t_foto,r10c5fc29t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.348541,3.676181,-0.327640,foto,0
+r10c5fc29t_sdxl,r10c5fc29t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.250585,4.335308,-0.084724,foto,0
+r11bf0779t_foto,r11bf0779t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.112035,3.508980,-0.396945,foto,0
+r11bf0779t_sdxl,r11bf0779t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.211645,4.302884,-0.091240,foto,0
+r11c4de0et_foto,r11c4de0et,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,4.883575,4.776553,0.107022,ia,0
+r11c4de0et_dalle2,r11c4de0et,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.661123,4.636530,0.024594,ia,0
+r1234de87t_foto,r1234de87t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.552157,3.821610,-0.269452,foto,0
+r1234de87t_sdxl,r1234de87t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.232048,4.322433,-0.090385,foto,0
+r12a97b08t_foto,r12a97b08t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.692326,3.921200,-0.228874,foto,0
+r12a97b08t_dalle2,r12a97b08t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,7.126397,6.470410,0.655987,ia,0
+r12cebbd2t_foto,r12cebbd2t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.184299,3.559955,-0.375656,foto,0
+r12cebbd2t_sdxl,r12cebbd2t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,3.759472,3.977089,-0.217616,foto,0
+r12d4cabat_foto,r12d4cabat,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,6.335185,5.854783,0.480401,ia,0
+r12d4cabat_dalle2,r12d4cabat,dalle2,ia,principal,0,validacao,ref,C0,0,65280,7.506088,6.852691,0.653397,ia,0
+r132d538et_foto,r132d538et,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,5.317626,5.089530,0.228096,ia,0
+r132d538et_sdxl,r132d538et,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.965572,5.623244,0.342328,ia,0
+r1554cfadt_foto,r1554cfadt,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.015373,3.439304,-0.423931,foto,0
+r1554cfadt_sdxl,r1554cfadt,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.137409,4.247214,-0.109804,foto,0
+r159d3942t_foto,r159d3942t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.352697,4.396575,-0.043878,foto,0
+r159d3942t_dalle2,r159d3942t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,6.181630,5.733775,0.447855,ia,0
+r15dfc1b8t_foto,r15dfc1b8t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.451209,3.750687,-0.299477,foto,0
+r15dfc1b8t_dalle2,r15dfc1b8t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,3.997245,4.138256,-0.141012,foto,0
+r179ec4e8t_foto,r179ec4e8t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.419549,3.726685,-0.307136,foto,0
+r179ec4e8t_dalle2,r179ec4e8t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.503245,4.500123,0.003122,ia,0
+r185929e9t_foto,r185929e9t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.773829,4.692384,0.081445,ia,0
+r185929e9t_dalle2,r185929e9t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,7.876093,7.090223,0.785870,ia,0
+r1904147dt_foto,r1904147dt,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.571329,3.835408,-0.264079,foto,0
+r1904147dt_dalle2,r1904147dt,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.223981,4.310636,-0.086655,foto,0
+r193b12aet_foto,r193b12aet,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.456516,4.466943,-0.010427,foto,0
+r193b12aet_sdxl,r193b12aet,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.741641,4.675447,0.066193,ia,0
+r195a5f44t_foto,r195a5f44t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.853040,4.034742,-0.181702,foto,0
+r195a5f44t_sdxl,r195a5f44t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.998094,4.877986,0.120108,ia,0
+r19fe3107t_foto,r19fe3107t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.849132,4.034302,-0.185170,foto,0
+r19fe3107t_sdxl,r19fe3107t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,3.398515,3.728748,-0.330232,foto,0
+r1a2d8b02t_foto,r1a2d8b02t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.207623,3.576513,-0.368890,foto,0
+r1a2d8b02t_dalle2,r1a2d8b02t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,6.094793,5.697129,0.397663,ia,0
+r1aa4db16t_foto,r1aa4db16t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,5.606976,5.306309,0.300666,ia,0
+r1aa4db16t_dalle2,r1aa4db16t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,7.678064,6.904133,0.773931,ia,0
+r1bc4e4act_foto,r1bc4e4act,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.001950,3.430919,-0.428969,foto,0
+r1bc4e4act_dalle2,r1bc4e4act,dalle2,ia,principal,0,validacao,ref,C0,0,65280,5.168379,4.987890,0.180489,ia,0
+r1bf7ff83t_foto,r1bf7ff83t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.371007,3.692827,-0.321820,foto,0
+r1bf7ff83t_sdxl,r1bf7ff83t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.555898,5.293386,0.262511,ia,0
+r1c5ec853t_foto,r1c5ec853t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.029425,4.166690,-0.137265,foto,0
+r1c5ec853t_dalle2,r1c5ec853t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.360541,4.401131,-0.040589,foto,0
+r1c717a46t_foto,r1c717a46t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.203909,3.574028,-0.370119,foto,0
+r1c717a46t_dalle2,r1c717a46t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,5.480497,5.217480,0.263017,ia,0
+r1e698e5dt_foto,r1e698e5dt,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.313901,3.653635,-0.339734,foto,0
+r1e698e5dt_dalle2,r1e698e5dt,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.041974,4.189694,-0.147720,foto,0
+r1e9c8a5dt_foto,r1e9c8a5dt,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.229217,4.307956,-0.078739,foto,0
+r1e9c8a5dt_dalle2,r1e9c8a5dt,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.946788,4.822879,0.123908,ia,0
+r012d1dbet_foto_wa,r012d1dbet,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,5.471234,5.244756,0.226478,ia,0
+r012d1dbet_sdxl_wa,r012d1dbet,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.191839,4.299628,-0.107789,foto,0
+r01d0b83bt_foto_wa,r01d0b83bt,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,5.281108,5.100633,0.180474,ia,0
+r01d0b83bt_sdxl_wa,r01d0b83bt,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.803837,5.477805,0.326032,ia,0
+r0207a52ct_foto_wa,r0207a52ct,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,5.871989,5.537512,0.334478,ia,0
+r0207a52ct_dalle2_wa,r0207a52ct,dalle2,ia,principal,0,validacao,ref,C0,0,65280,2.784156,3.267870,-0.483714,foto,0
+r02210c2at_foto_wa,r02210c2at,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,2.556780,3.094032,-0.537251,foto,0
+r02210c2at_sdxl_wa,r02210c2at,sdxl,ia,principal,0,validacao,ref,C0,0,65280,3.902506,4.093074,-0.190568,foto,0
+r0287344at_foto_wa,r0287344at,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,5.821473,5.489074,0.332399,ia,0
+r0287344at_dalle2_wa,r0287344at,dalle2,ia,principal,0,validacao,ref,C0,0,65280,5.453262,5.222502,0.230760,ia,0
+r02a21f6ct_foto_wa,r02a21f6ct,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.361646,4.407992,-0.046346,foto,0
+r02a21f6ct_dalle2_wa,r02a21f6ct,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.714073,4.665314,0.048759,ia,0
+r03995a8ct_foto_wa,r03995a8ct,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.893535,4.104250,-0.210715,foto,0
+r03995a8ct_dalle2_wa,r03995a8ct,dalle2,ia,principal,0,validacao,ref,C0,0,65280,3.154546,3.528730,-0.374183,foto,0
+r050e1024t_foto_wa,r050e1024t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,4.511749,4.549919,-0.038170,foto,0
+r050e1024t_dalle2_wa,r050e1024t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.117416,4.243544,-0.126128,foto,0
+r056c0ee6t_foto_wa,r056c0ee6t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.396470,3.710096,-0.313626,foto,0
+r056c0ee6t_dalle2_wa,r056c0ee6t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,6.193841,5.737975,0.455866,ia,0
+r05718fd6t_foto_wa,r05718fd6t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.434254,4.457103,-0.022849,foto,0
+r05718fd6t_sdxl_wa,r05718fd6t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.190901,5.019279,0.171622,ia,0
+r0589558at_foto_wa,r0589558at,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.926014,4.105574,-0.179559,foto,0
+r0589558at_dalle2_wa,r0589558at,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.986715,4.866947,0.119768,ia,0
+r059ce7d0t_foto_wa,r059ce7d0t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.680096,3.916688,-0.236592,foto,0
+r059ce7d0t_sdxl_wa,r059ce7d0t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.138006,4.254127,-0.116120,foto,0
+r06691aa5t_foto_wa,r06691aa5t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.643960,3.916865,-0.272905,foto,0
+r06691aa5t_sdxl_wa,r06691aa5t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.390806,4.461400,-0.070594,foto,0
+r08079988t_foto_wa,r08079988t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.849999,4.033470,-0.183471,foto,0
+r08079988t_dalle2_wa,r08079988t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,3.762783,3.975318,-0.212535,foto,0
+r08307e1at_foto_wa,r08307e1at,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.846686,4.030322,-0.183636,foto,0
+r08307e1at_sdxl_wa,r08307e1at,sdxl,ia,principal,0,validacao,ref,C0,0,65280,2.637193,3.153627,-0.516434,foto,0
+r09445479t_foto_wa,r09445479t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.894476,4.820676,0.073800,ia,0
+r09445479t_dalle2_wa,r09445479t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,2.960801,3.394619,-0.433819,foto,0
+r097088c1t_foto_wa,r097088c1t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,4.524876,4.552873,-0.027997,foto,0
+r097088c1t_sdxl_wa,r097088c1t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.422048,5.191457,0.230591,ia,0
+r097555c4t_foto_wa,r097555c4t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.032119,4.164025,-0.131906,foto,0
+r097555c4t_sdxl_wa,r097555c4t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.623665,4.602082,0.021583,ia,0
+r09a79474t_foto_wa,r09a79474t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.078830,4.202164,-0.123334,foto,0
+r09a79474t_dalle2_wa,r09a79474t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,6.273064,5.840164,0.432900,ia,0
+r09c8e042t_foto_wa,r09c8e042t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,5.317407,5.098683,0.218724,ia,0
+r09c8e042t_sdxl_wa,r09c8e042t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.823220,4.761384,0.061836,ia,0
+r09dc6407t_foto_wa,r09dc6407t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,4.456067,4.477663,-0.021596,foto,0
+r09dc6407t_dalle2_wa,r09dc6407t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,3.725323,3.945620,-0.220296,foto,0
+r09f764ect_foto_wa,r09f764ect,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,5.423161,5.195303,0.227858,ia,0
+r09f764ect_dalle2_wa,r09f764ect,dalle2,ia,principal,0,validacao,ref,C0,0,65280,5.628052,5.327346,0.300706,ia,0
+r0a72568ct_foto_wa,r0a72568ct,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.409296,4.469965,-0.060669,foto,0
+r0a72568ct_sdxl_wa,r0a72568ct,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.134028,4.985101,0.148927,ia,0
+r0a776764t_foto_wa,r0a776764t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,5.240597,5.030035,0.210561,ia,0
+r0a776764t_sdxl_wa,r0a776764t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.046920,4.923960,0.122960,ia,0
+r0adac68bt_foto_wa,r0adac68bt,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.265154,4.333514,-0.068361,foto,0
+r0adac68bt_sdxl_wa,r0adac68bt,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.692020,4.660583,0.031437,ia,0
+r0b755540t_foto_wa,r0b755540t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,5.508843,5.268657,0.240186,ia,0
+r0b755540t_dalle2_wa,r0b755540t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.712525,4.702843,0.009682,ia,0
+r0d796d4ft_foto_wa,r0d796d4ft,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,2.800723,3.276840,-0.476117,foto,0
+r0d796d4ft_sdxl_wa,r0d796d4ft,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.356760,5.161918,0.194842,ia,0
+r0e965ba7t_foto_wa,r0e965ba7t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.248848,4.319230,-0.070382,foto,0
+r0e965ba7t_dalle2_wa,r0e965ba7t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,6.457179,5.967125,0.490055,ia,0
+r0ea0825ft_foto_wa,r0ea0825ft,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.429280,3.737516,-0.308235,foto,0
+r0ea0825ft_sdxl_wa,r0ea0825ft,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.727149,5.479444,0.247705,ia,0
+r0eba1984t_foto_wa,r0eba1984t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.145756,4.249611,-0.103855,foto,0
+r0eba1984t_sdxl_wa,r0eba1984t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.170710,5.017323,0.153387,ia,0
+r0ebb5ca2t_foto_wa,r0ebb5ca2t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.223768,4.308122,-0.084354,foto,0
+r0ebb5ca2t_sdxl_wa,r0ebb5ca2t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.493690,4.515445,-0.021755,foto,0
+r0ed019a4t_foto_wa,r0ed019a4t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.636371,4.615330,0.021041,ia,0
+r0ed019a4t_sdxl_wa,r0ed019a4t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.804302,4.792825,0.011477,ia,0
+r0f22c43ct_foto_wa,r0f22c43ct,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,2.607840,3.137057,-0.529216,foto,0
+r0f22c43ct_sdxl_wa,r0f22c43ct,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.976701,4.863419,0.113281,ia,0
+r0fef53bft_foto_wa,r0fef53bft,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,6.394510,5.903520,0.490989,ia,0
+r0fef53bft_dalle2_wa,r0fef53bft,dalle2,ia,principal,0,validacao,ref,C0,0,65280,7.524752,6.795278,0.729474,ia,0
+r107730b5t_foto_wa,r107730b5t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,4.772956,4.702547,0.070409,ia,0
+r107730b5t_sdxl_wa,r107730b5t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.631824,4.603685,0.028139,ia,0
+r10c5fc29t_foto_wa,r10c5fc29t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,2.911175,3.362637,-0.451462,foto,0
+r10c5fc29t_sdxl_wa,r10c5fc29t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,3.317179,3.653489,-0.336310,foto,0
+r11bf0779t_foto_wa,r11bf0779t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,2.702586,3.204276,-0.501690,foto,0
+r11bf0779t_sdxl_wa,r11bf0779t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.018851,4.163545,-0.144694,foto,0
+r11c4de0et_foto_wa,r11c4de0et,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,4.232651,4.317084,-0.084432,foto,0
+r11c4de0et_dalle2_wa,r11c4de0et,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.071947,4.211961,-0.140013,foto,0
+r1234de87t_foto_wa,r1234de87t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.432781,4.464992,-0.032211,foto,0
+r1234de87t_sdxl_wa,r1234de87t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.041055,4.184960,-0.143906,foto,0
+r12a97b08t_foto_wa,r12a97b08t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.517022,3.786889,-0.269867,foto,0
+r12a97b08t_dalle2_wa,r12a97b08t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,6.975941,6.357369,0.618572,ia,0
+r12cebbd2t_foto_wa,r12cebbd2t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.067357,3.465634,-0.398277,foto,0
+r12cebbd2t_sdxl_wa,r12cebbd2t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,3.524717,3.804775,-0.280058,foto,0
+r12d4cabat_foto_wa,r12d4cabat,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,7.589799,6.841183,0.748616,ia,0
+r12d4cabat_dalle2_wa,r12d4cabat,dalle2,ia,principal,0,validacao,ref,C0,0,65280,7.532949,6.877694,0.655254,ia,0
+r132d538et_foto_wa,r132d538et,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,6.871575,6.294031,0.577544,ia,0
+r132d538et_sdxl_wa,r132d538et,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.960769,5.618775,0.341994,ia,0
+r1554cfadt_foto_wa,r1554cfadt,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,2.992714,3.413925,-0.421211,foto,0
+r1554cfadt_sdxl_wa,r1554cfadt,sdxl,ia,principal,0,validacao,ref,C0,0,65280,3.874325,4.052603,-0.178278,foto,0
+r159d3942t_foto_wa,r159d3942t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,5.161049,4.998257,0.162792,ia,0
+r159d3942t_dalle2_wa,r159d3942t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,5.851528,5.493224,0.358304,ia,0
+r15dfc1b8t_foto_wa,r15dfc1b8t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,2.861793,3.324824,-0.463031,foto,0
+r15dfc1b8t_dalle2_wa,r15dfc1b8t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,2.757394,3.246891,-0.489497,foto,0
+r179ec4e8t_foto_wa,r179ec4e8t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.272308,4.349149,-0.076841,foto,0
+r179ec4e8t_dalle2_wa,r179ec4e8t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,3.529480,3.807292,-0.277812,foto,0
+r185929e9t_foto_wa,r185929e9t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,6.181416,5.743938,0.437478,ia,0
+r185929e9t_dalle2_wa,r185929e9t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,8.064805,7.232057,0.832748,ia,0
+r1904147dt_foto_wa,r1904147dt,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,2.769816,3.254457,-0.484641,foto,0
+r1904147dt_dalle2_wa,r1904147dt,dalle2,ia,principal,0,validacao,ref,C0,0,65280,3.279751,3.634313,-0.354562,foto,0
+r193b12aet_foto_wa,r193b12aet,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,6.455948,5.943359,0.512589,ia,0
+r193b12aet_sdxl_wa,r193b12aet,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.015165,4.151174,-0.136008,foto,0
+r195a5f44t_foto_wa,r195a5f44t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,4.788799,4.722133,0.066666,ia,0
+r195a5f44t_sdxl_wa,r195a5f44t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,4.785988,4.722540,0.063448,ia,0
+r19fe3107t_foto_wa,r19fe3107t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,5.579148,5.292996,0.286152,ia,0
+r19fe3107t_sdxl_wa,r19fe3107t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,3.232910,3.603481,-0.370571,foto,0
+r1a2d8b02t_foto_wa,r1a2d8b02t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.280963,3.626072,-0.345108,foto,0
+r1a2d8b02t_dalle2_wa,r1a2d8b02t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,5.839687,5.509732,0.329955,ia,0
+r1aa4db16t_foto_wa,r1aa4db16t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,7.559912,6.805866,0.754046,ia,0
+r1aa4db16t_dalle2_wa,r1aa4db16t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,7.694509,6.915516,0.778992,ia,0
+r1bc4e4act_foto_wa,r1bc4e4act,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,2.298738,2.909747,-0.611009,foto,0
+r1bc4e4act_dalle2_wa,r1bc4e4act,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.455661,4.479479,-0.023817,foto,0
+r1bf7ff83t_foto_wa,r1bf7ff83t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,3.035179,3.442690,-0.407511,foto,0
+r1bf7ff83t_sdxl_wa,r1bf7ff83t,sdxl,ia,principal,0,validacao,ref,C0,0,65280,5.312487,5.111826,0.200661,ia,0
+r1c5ec853t_foto_wa,r1c5ec853t,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,6.354613,5.911022,0.443590,ia,0
+r1c5ec853t_dalle2_wa,r1c5ec853t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,3.609349,3.863179,-0.253830,foto,0
+r1c717a46t_foto_wa,r1c717a46t,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.799514,4.000343,-0.200829,foto,0
+r1c717a46t_dalle2_wa,r1c717a46t,dalle2,ia,principal,0,validacao,ref,C0,0,65280,5.077120,4.927093,0.150027,ia,0
+r1e698e5dt_foto_wa,r1e698e5dt,Nikon D90,foto,principal,0,validacao,ref,C0,0,65280,3.685598,3.925360,-0.239762,foto,0
+r1e698e5dt_dalle2_wa,r1e698e5dt,dalle2,ia,principal,0,validacao,ref,C0,0,65280,3.389364,3.710915,-0.321551,foto,0
+r1e9c8a5dt_foto_wa,r1e9c8a5dt,Nikon D7000,foto,principal,0,validacao,ref,C0,0,65280,5.616958,5.339192,0.277766,ia,0
+r1e9c8a5dt_dalle2_wa,r1e9c8a5dt,dalle2,ia,principal,0,validacao,ref,C0,0,65280,4.679168,4.629187,0.049981,ia,0

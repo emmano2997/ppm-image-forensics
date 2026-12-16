@@ -1,0 +1,47 @@
+{
+  "modo": "principal",
+  "condicao_treino": "ref",
+  "escala_fotos": "nativa",
+  "K_escolhido": {
+    "A": 2,
+    "C": 2
+  },
+  "acuracia_validacao": {
+    "A_K1": 0.7601476014760147,
+    "A_K2": 0.7841328413284133,
+    "C_K1": 0.7656826568265682,
+    "C_K2": 0.8062730627306274
+  },
+  "tempos": {
+    "A_K1": {
+      "treino_s": 10.88,
+      "validacao_img_s": 48.6,
+      "contextos": 257
+    },
+    "A_K2": {
+      "treino_s": 23.71,
+      "validacao_img_s": 32.2,
+      "contextos": 52266
+    },
+    "C_K1": {
+      "treino_s": 7.64,
+      "validacao_img_s": 35.5,
+      "contextos": 381
+    },
+    "C_K2": {
+      "treino_s": 17.84,
+      "validacao_img_s": 31.4,
+      "contextos": 59513
+    }
+  },
+  "teste_segundos": 412.8,
+  "n_treino": 1652,
+  "n_validacao": 542,
+  "pico_memoria_mb": 513.9,
+  "empates_teste": 0,
+  "versoes": {
+    "python": "3.12.10",
+    "numpy": "2.2.6"
+  },
+  "regra": "d = h_foto - h_IA; d > 0 -> IA; d <= 0 -> foto (empate atribuído a foto)"
+}

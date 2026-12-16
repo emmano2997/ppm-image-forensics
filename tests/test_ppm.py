@@ -29,7 +29,23 @@ def test_residuo_sem_estouro():
 
 def test_orcamento_65280_simbolos():
     Y = np.random.default_rng(0).integers(0, 256, (256, 256))
-    assert simbolos.pixels(Y).size == simbolos.residuos(Y).size == 65_280
+    assert simbolos.pixels(Y).size == simbolos.residuos(Y).size == simbolos.residuos_med(Y).size == 65_280
+
+
+@pytest.mark.parametrize("Y, esperado", [
+    ([[10, 20], [30, 35]], [[10], [5]]),    # c <= min(a, b) -> pred = max(a, b) = 30
+    ([[50, 20], [30, 25]], [[-30], [5]]),   # c >= max(a, b) -> pred = min(a, b) = 20
+    ([[25, 20], [30, 28]], [[-5], [3]]),    # caso plano    -> pred = a + b - c = 25
+])
+def test_residuos_med_exemplos(Y, esperado):
+    # 1ª linha: só o vizinho da esquerda (igual a residuos)
+    assert (simbolos.residuos_med(np.array(Y, dtype=np.uint8)) - 255).tolist() == esperado
+
+
+def test_residuos_med_alfabeto():
+    Y = np.random.default_rng(1).integers(0, 256, (64, 64), dtype=np.uint8)
+    r = simbolos.residuos_med(Y)
+    assert r.min() >= 0 and r.max() <= 510
 
 
 # --- Exemplo para conferir à mão (p. 5) ----------------------------------------

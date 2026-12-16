@@ -11,8 +11,9 @@ O protocolo completo está em [`docs/Projeto_PPM_Imagens_e_JPEG.pdf`](docs/Proje
 |---|---|
 | [`docs/Projeto_PPM_Imagens_e_JPEG.pdf`](docs/Projeto_PPM_Imagens_e_JPEG.pdf) | protocolo experimental |
 | [`docs/plano_melhorias.md`](docs/plano_melhorias.md) | melhorias ao protocolo: controle de escala (feito, com resultado), roteiro da amostra maior, ... |
-| [`docs/relatorio/relatorio.md`](docs/relatorio/relatorio.md) | relatório completo com os resultados da amostra 180/60/60 (revisar antes de entregar) |
-| [`docs/apresentacao/roteiro.md`](docs/apresentacao/roteiro.md) | roteiro da apresentação de 10 min, figuras e demonstração ao vivo |
+| [`docs/limitacoes_classificador_geral.md`](docs/limitacoes_classificador_geral.md) | limitações para um classificador geral; experimento com celulares e WhatsApp real (VISION), roteamento por canal, abstenção e método D |
+| [`docs/relatorio/relatorio.md`](docs/relatorio/relatorio.md) | relatório completo com os resultados da amostra 180/60/60 e a extensão para celular, WhatsApp e IA de 2025 (seção 5; revisar antes de entregar) |
+| [`docs/apresentacao/roteiro.md`](docs/apresentacao/roteiro.md) | roteiro da apresentação de 10 min (13 slides, com a extensão), figuras e demonstração ao vivo |
 | [`docs/ppm-c.docx`](docs/ppm-c.docx) | como o PPM-C do projeto anterior foi reaproveitado |
 
 ## Ideia em uma linha
@@ -272,6 +273,29 @@ python src/classificar.py --pasta minhas_imagens/
 ```
 
 Os modelos só viram três câmeras Nikon e dois geradores: fora dessas fontes, é uma demonstração.
+
+### Fotos de celular e WhatsApp (VISION)
+
+```bash
+python scripts/baixar_vision.py                  # 40 pares nat/WhatsApp por celular (~3 GB; servidor lento)
+python scripts/experimento_celular.py tudo       # ~40 min: treinos nat, wa, misto; roteamento; abstenção
+python src/classificar.py --modelo celular foto.jpg   # especialista do canal + "inconclusivo"
+python scripts/experimento_escala.py tudo        # ~45 min: IA ampliada × escala normalizada
+python scripts/baixar_openfake.py core --shards 0             # IA de 2025 (OpenFake, ~5 GB)
+python scripts/baixar_openfake.py reddit --shards 0 --reais   # IA e fotos do Reddit (~5 GB)
+python scripts/experimento_openfake.py tudo      # ~40 min: treino com e sem OpenFake
+python scripts/baixar_openfake.py core-treino --shards 0 3 --so-reais --modelos pexels
+# depois de experimento_fotos.py mistura (abaixo): classificador recomendado para origem desconhecida
+python src/classificar.py --modelo geral foto.jpg imagem_ia.png   # celular + câmera × IA 2022–2025
+python scripts/baixar_openfake.py reddit --shards 1 --so-reais
+python scripts/baixar_openfake.py core --shards 0 --so-reais --modelos docci
+python scripts/experimento_fotos.py tudo         # ~45 min: fotos variadas e dois modelos de foto
+```
+
+Resultados em `resultados/celular_resumo.md`, `resultados/escala_resumo.md` e
+`resultados/openfake_resumo.md` e `resultados/fotos_resumo.md`; leitura em
+[`docs/limitacoes_classificador_geral.md`](docs/limitacoes_classificador_geral.md). O VISION
+(Shullani et al., 2017) tem licença CC BY-SA 4.0.
 
 ### Amostra e resultados
 

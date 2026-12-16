@@ -1,0 +1,9 @@
+cenario,qualidade,metodo,ordem,n,VP,FN,VN,FP,sensibilidade,especificidade,acuracia_balanceada,ic95_inf,ic95_sup,roc_auc,empates
+principal,whatsapp,A,2,120,52,8,48,12,0.8667,0.8000,0.8333,0.7750,0.8917,0.8914,0
+principal,whatsapp,B,0,120,38,22,36,24,0.6333,0.6000,0.6167,0.5417,0.6917,0.6600,0
+principal,whatsapp,C,2,120,36,24,51,9,0.6000,0.8500,0.7250,0.6500,0.8000,0.7956,0
+principal,whatsapp,C0,0,120,38,22,36,24,0.6333,0.6000,0.6167,0.5417,0.6917,0.6600,0
+externo,whatsapp,A,2,120,53,7,48,12,0.8833,0.8000,0.8417,0.7833,0.9000,0.9244,0
+externo,whatsapp,B,0,120,49,11,36,24,0.8167,0.6000,0.7083,0.6417,0.7750,0.8325,0
+externo,whatsapp,C,2,120,53,7,51,9,0.8833,0.8500,0.8667,0.8000,0.9250,0.9347,0
+externo,whatsapp,C0,0,120,49,11,36,24,0.8167,0.6000,0.7083,0.6417,0.7750,0.8325,0

@@ -29,11 +29,12 @@ N_REPLICAS = 2000
 CONDICOES = ["ref"] + [f"q{q}" for q in config.QUALIDADES_JPEG]
 ROTULO_COND = {"ref": "Referência", "q95": "Q95", "q85": "Q85", "q70": "Q70"}
 ROTULO_MET = {"A": "A · PPM de pixels", "B": "B · Histograma de resíduos",
-              "C": "C · PPM de resíduos", "C0": "C0 · PPM de resíduos, ordem 0"}
+              "C": "C · PPM de resíduos", "C0": "C0 · PPM de resíduos, ordem 0",
+              "D": "D · PPM de resíduos 2D (MED)"}
 ROTULO_CEN = {"principal": "Geradores conhecidos", "externo": "Gerador reservado"}
 
 # Paleta (slots 1–3 da paleta categórica validada; C0 é uma referência em cinza tracejado).
-COR = {"A": "#257de0", "B": "#f47230", "C": "#00b894", "C0": "#8c8c8c"}
+COR = {"A": "#257de0", "B": "#f47230", "C": "#00b894", "C0": "#8c8c8c", "D": "#9b59b6"}
 COR_CLASSE = {"foto": "#257de0", "ia": "#f47230"}
 TEXTO, TEXTO2, GRADE = "#191919", "#666666", "#e6e6e6"
 
@@ -140,6 +141,7 @@ def avaliar(pasta: Path, derivados_csv=None, figuras=True):
             comparar(f"C-A ({cond})", (cond, "C"), (cond, "A"))
             comparar(f"C-B ({cond})", (cond, "C"), (cond, "B"))
             comparar(f"C-C0 ({cond})", (cond, "C"), (cond, "C0"))
+            comparar(f"D-C ({cond})", (cond, "D"), (cond, "C"))
         for m in metodos:
             comparar(f"Q70-ref ({m})", ("q70", m), ("ref", m))
 

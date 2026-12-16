@@ -1,0 +1,25 @@
+cenario,comparacao,diferenca,ic95_inf,ic95_sup,cruza_zero
+principal,C-A (nat),0.0018,-0.0257,0.0288,1
+principal,C-B (nat),0.0568,0.0287,0.0856,0
+principal,C-C0 (nat),0.0568,0.0287,0.0856,0
+principal,D-C (nat),-0.0055,-0.0251,0.0148,1
+principal,C-A (wa),0.0769,0.0471,0.1080,0
+principal,C-B (wa),0.1667,0.1328,0.2025,0
+principal,C-C0 (wa),0.1667,0.1328,0.2025,0
+principal,D-C (wa),-0.0110,-0.0345,0.0133,1
+principal,C-A (red),0.0348,0.0033,0.0658,0
+principal,C-B (red),0.0971,0.0647,0.1294,0
+principal,C-C0 (red),0.0971,0.0647,0.1294,0
+principal,D-C (red),0.0073,-0.0164,0.0308,1
+externo,C-A (nat),-0.0165,-0.0449,0.0108,1
+externo,C-B (nat),0.0256,-0.0045,0.0528,1
+externo,C-C0 (nat),0.0256,-0.0045,0.0528,1
+externo,D-C (nat),-0.0110,-0.0312,0.0093,1
+externo,C-A (wa),0.1136,0.0806,0.1486,0
+externo,C-B (wa),0.1886,0.1516,0.2268,0
+externo,C-C0 (wa),0.1886,0.1516,0.2268,0
+externo,D-C (wa),-0.0256,-0.0516,-0.0016,0
+externo,C-A (red),0.0165,-0.0143,0.0478,1
+externo,C-B (red),0.0659,0.0330,0.0992,0
+externo,C-C0 (red),0.0659,0.0330,0.0992,0
+externo,D-C (red),0.0018,-0.0217,0.0254,1

@@ -1,0 +1,145 @@
+qualidade,metodo,classe,fonte,n,erros,taxa_erro
+ref,A,foto,Nikon D40,1,0,0.0000
+ref,A,foto,Nikon D7000,52,5,0.0962
+ref,A,foto,Nikon D90,7,1,0.1429
+ref,A,ia,dalle2,30,2,0.0667
+ref,A,ia,midjourney_v5,60,6,0.1000
+ref,A,ia,sdxl,30,6,0.2000
+ref,B,foto,Nikon D40,1,0,0.0000
+ref,B,foto,Nikon D7000,52,3,0.0577
+ref,B,foto,Nikon D90,7,1,0.1429
+ref,B,ia,dalle2,30,10,0.3333
+ref,B,ia,midjourney_v5,60,9,0.1500
+ref,B,ia,sdxl,30,6,0.2000
+ref,C,foto,Nikon D40,1,0,0.0000
+ref,C,foto,Nikon D7000,52,2,0.0385
+ref,C,foto,Nikon D90,7,1,0.1429
+ref,C,ia,dalle2,30,2,0.0667
+ref,C,ia,midjourney_v5,60,4,0.0667
+ref,C,ia,sdxl,30,2,0.0667
+ref,C0,foto,Nikon D40,1,0,0.0000
+ref,C0,foto,Nikon D7000,52,3,0.0577
+ref,C0,foto,Nikon D90,7,1,0.1429
+ref,C0,ia,dalle2,30,10,0.3333
+ref,C0,ia,midjourney_v5,60,9,0.1500
+ref,C0,ia,sdxl,30,6,0.2000
+q95,A,foto,Nikon D40,1,0,0.0000
+q95,A,foto,Nikon D7000,52,4,0.0769
+q95,A,foto,Nikon D90,7,1,0.1429
+q95,A,ia,dalle2,30,4,0.1333
+q95,A,ia,midjourney_v5,60,6,0.1000
+q95,A,ia,sdxl,30,7,0.2333
+q95,B,foto,Nikon D40,1,0,0.0000
+q95,B,foto,Nikon D7000,52,3,0.0577
+q95,B,foto,Nikon D90,7,1,0.1429
+q95,B,ia,dalle2,30,9,0.3000
+q95,B,ia,midjourney_v5,60,9,0.1500
+q95,B,ia,sdxl,30,6,0.2000
+q95,C,foto,Nikon D40,1,0,0.0000
+q95,C,foto,Nikon D7000,52,4,0.0769
+q95,C,foto,Nikon D90,7,1,0.1429
+q95,C,ia,dalle2,30,6,0.2000
+q95,C,ia,midjourney_v5,60,5,0.0833
+q95,C,ia,sdxl,30,3,0.1000
+q95,C0,foto,Nikon D40,1,0,0.0000
+q95,C0,foto,Nikon D7000,52,3,0.0577
+q95,C0,foto,Nikon D90,7,1,0.1429
+q95,C0,ia,dalle2,30,9,0.3000
+q95,C0,ia,midjourney_v5,60,9,0.1500
+q95,C0,ia,sdxl,30,6,0.2000
+q85,A,foto,Nikon D40,1,0,0.0000
+q85,A,foto,Nikon D7000,52,2,0.0385
+q85,A,foto,Nikon D90,7,1,0.1429
+q85,A,ia,dalle2,30,12,0.4000
+q85,A,ia,midjourney_v5,60,9,0.1500
+q85,A,ia,sdxl,30,7,0.2333
+q85,B,foto,Nikon D40,1,0,0.0000
+q85,B,foto,Nikon D7000,52,3,0.0577
+q85,B,foto,Nikon D90,7,1,0.1429
+q85,B,ia,dalle2,30,12,0.4000
+q85,B,ia,midjourney_v5,60,10,0.1667
+q85,B,ia,sdxl,30,7,0.2333
+q85,C,foto,Nikon D40,1,0,0.0000
+q85,C,foto,Nikon D7000,52,0,0.0000
+q85,C,foto,Nikon D90,7,1,0.1429
+q85,C,ia,dalle2,30,10,0.3333
+q85,C,ia,midjourney_v5,60,9,0.1500
+q85,C,ia,sdxl,30,6,0.2000
+q85,C0,foto,Nikon D40,1,0,0.0000
+q85,C0,foto,Nikon D7000,52,3,0.0577
+q85,C0,foto,Nikon D90,7,1,0.1429
+q85,C0,ia,dalle2,30,12,0.4000
+q85,C0,ia,midjourney_v5,60,10,0.1667
+q85,C0,ia,sdxl,30,7,0.2333
+q70,A,foto,Nikon D40,1,0,0.0000
+q70,A,foto,Nikon D7000,52,1,0.0192
+q70,A,foto,Nikon D90,7,1,0.1429
+q70,A,ia,dalle2,30,14,0.4667
+q70,A,ia,midjourney_v5,60,10,0.1667
+q70,A,ia,sdxl,30,8,0.2667
+q70,B,foto,Nikon D40,1,0,0.0000
+q70,B,foto,Nikon D7000,52,2,0.0385
+q70,B,foto,Nikon D90,7,1,0.1429
+q70,B,ia,dalle2,30,12,0.4000
+q70,B,ia,midjourney_v5,60,11,0.1833
+q70,B,ia,sdxl,30,7,0.2333
+q70,C,foto,Nikon D40,1,0,0.0000
+q70,C,foto,Nikon D7000,52,0,0.0000
+q70,C,foto,Nikon D90,7,0,0.0000
+q70,C,ia,dalle2,30,13,0.4333
+q70,C,ia,midjourney_v5,60,10,0.1667
+q70,C,ia,sdxl,30,10,0.3333
+q70,C0,foto,Nikon D40,1,0,0.0000
+q70,C0,foto,Nikon D7000,52,2,0.0385
+q70,C0,foto,Nikon D90,7,1,0.1429
+q70,C0,ia,dalle2,30,12,0.4000
+q70,C0,ia,midjourney_v5,60,11,0.1833
+q70,C0,ia,sdxl,30,7,0.2333
+wa_redim,A,foto,Nikon D40,1,0,0.0000
+wa_redim,A,foto,Nikon D7000,52,21,0.4038
+wa_redim,A,foto,Nikon D90,7,1,0.1429
+wa_redim,A,ia,dalle2,30,2,0.0667
+wa_redim,A,ia,midjourney_v5,60,6,0.1000
+wa_redim,A,ia,sdxl,30,6,0.2000
+wa_redim,B,foto,Nikon D40,1,0,0.0000
+wa_redim,B,foto,Nikon D7000,52,23,0.4423
+wa_redim,B,foto,Nikon D90,7,1,0.1429
+wa_redim,B,ia,dalle2,30,10,0.3333
+wa_redim,B,ia,midjourney_v5,60,9,0.1500
+wa_redim,B,ia,sdxl,30,6,0.2000
+wa_redim,C,foto,Nikon D40,1,0,0.0000
+wa_redim,C,foto,Nikon D7000,52,25,0.4808
+wa_redim,C,foto,Nikon D90,7,2,0.2857
+wa_redim,C,ia,dalle2,30,2,0.0667
+wa_redim,C,ia,midjourney_v5,60,4,0.0667
+wa_redim,C,ia,sdxl,30,3,0.1000
+wa_redim,C0,foto,Nikon D40,1,0,0.0000
+wa_redim,C0,foto,Nikon D7000,52,24,0.4615
+wa_redim,C0,foto,Nikon D90,7,1,0.1429
+wa_redim,C0,ia,dalle2,30,10,0.3333
+wa_redim,C0,ia,midjourney_v5,60,9,0.1500
+wa_redim,C0,ia,sdxl,30,6,0.2000
+whatsapp,A,foto,Nikon D40,1,0,0.0000
+whatsapp,A,foto,Nikon D7000,52,19,0.3654
+whatsapp,A,foto,Nikon D90,7,1,0.1429
+whatsapp,A,ia,dalle2,30,13,0.4333
+whatsapp,A,ia,midjourney_v5,60,10,0.1667
+whatsapp,A,ia,sdxl,30,6,0.2000
+whatsapp,B,foto,Nikon D40,1,0,0.0000
+whatsapp,B,foto,Nikon D7000,52,21,0.4038
+whatsapp,B,foto,Nikon D90,7,1,0.1429
+whatsapp,B,ia,dalle2,30,12,0.4000
+whatsapp,B,ia,midjourney_v5,60,11,0.1833
+whatsapp,B,ia,sdxl,30,7,0.2333
+whatsapp,C,foto,Nikon D40,1,0,0.0000
+whatsapp,C,foto,Nikon D7000,52,16,0.3077
+whatsapp,C,foto,Nikon D90,7,1,0.1429
+whatsapp,C,ia,dalle2,30,11,0.3667
+whatsapp,C,ia,midjourney_v5,60,10,0.1667
+whatsapp,C,ia,sdxl,30,7,0.2333
+whatsapp,C0,foto,Nikon D40,1,0,0.0000
+whatsapp,C0,foto,Nikon D7000,52,21,0.4038
+whatsapp,C0,foto,Nikon D90,7,1,0.1429
+whatsapp,C0,ia,dalle2,30,12,0.4000
+whatsapp,C0,ia,midjourney_v5,60,11,0.1833
+whatsapp,C0,ia,sdxl,30,7,0.2333

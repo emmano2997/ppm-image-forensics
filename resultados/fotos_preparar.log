@@ -1,0 +1,25 @@
+﻿Fotos novas: Counter({('pexels', 'treino'): 1193, ('docci', 'teste'): 1179, ('reddit_treino', 'treino'): 1107, ('pexels', 'teste'): 464, ('pexels', 'validacao'): 286, ('reddit_treino', 'validacao'): 283})
+  500/4512 (0 erros)
+  1000/4512 (0 erros)
+  1500/4512 (0 erros)
+  2000/4512 (0 erros)
+  2500/4512 (0 erros)
+.\.venv\Scripts\python.exe : C:\Users\CCO2\ppm-image-forensics\.venv\Lib\site-packages\PIL\Image.py:3578: 
+DecompressionBombWarning: Image size (96455205 pixels) exceeds limit of 89478485 pixels, could be decompression bomb 
+DOS attack.
+No linha:2 caractere:1
++ .\.venv\Scripts\python.exe scripts\experimento_fotos.py preparar *> r ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\CCO2\p...omb DOS attack.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+C:\Users\CCO2\ppm-image-forensics\.venv\Lib\site-packages\PIL\Image.py:3578: DecompressionBombWarning: Image size 
+(97087060 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+  3000/4512 (0 erros)
+  3500/4512 (0 erros)
+  4000/4512 (0 erros)
+  4500/4512 (0 erros)
+  4512/4512 (0 erros)
+27722 recortes em data/derivados_fotos.csv; 0 erros
